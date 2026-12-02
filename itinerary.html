@@ -430,7 +430,7 @@ html body main p strong,html body main li strong{font-weight:500!important}
 .lt-tour .lt-honeymoon-hero{background:#222820!important}
 .lt-tour .lt-honeymoon-hero #lt-hero-photo{inset:0 0 0 auto!important;width:58%!important;max-width:1080px!important}
 .lt-tour .lt-honeymoon-hero::after{background:linear-gradient(90deg,#222820 42%,rgba(34,40,32,.65) 49%,transparent 62%)!important}
-.lt-tour .lt-honeymoon-hero .lt-hero-heading h1{max-width:min(57%,850px)!important;font-size:clamp(30px,3.45vw,60px)!important;overflow-wrap:normal!important;word-break:normal!important;text-wrap:wrap!important}
+.lt-tour .lt-honeymoon-hero .lt-hero-heading h1{max-width:min(57%,850px)!important;overflow-wrap:normal!important;word-break:normal!important;text-wrap:wrap!important}
 }
 </style></head><body><header id="lua-page-header">
   <div class="lua-page-header-inner">
@@ -635,7 +635,10 @@ document.querySelector('#lt-route').textContent=isAdventure?'Hanoi · Ha Long Ba
 
 document.querySelector('#lt-hero-photo').src=isAdventure?'Hue.jpg':current.image;
 document.querySelector('#lt-hero-photo').alt=current.title;
-if(selected==='honeymoon'&&!isAdventure)document.querySelector('.lt-hero').classList.add('lt-honeymoon-hero');
+if(selected==='honeymoon'&&!isAdventure){
+ document.querySelector('.lt-hero').classList.add('lt-honeymoon-hero');
+ document.querySelector('#lt-title').style.setProperty('font-size','clamp(26px,3.45vw,60px)','important');
+}
 document.querySelector('#lt-highlights').innerHTML=list(current.highlights);
 
 const serviceSets={
