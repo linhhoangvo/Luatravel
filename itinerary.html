@@ -764,6 +764,9 @@ if(selected==='honeymoon'&&!isAdventure){
   heading.style.setProperty('line-height','1.2','important');
  });
  document.querySelector('#lt-faq h2').style.setProperty('font-size','18px','important');
+ document.querySelectorAll('#lt-days summary').forEach(day=>{
+  day.style.setProperty('font-size','15px','important');
+ });
  document.querySelectorAll('#lt-faq summary').forEach(question=>{
   question.style.setProperty('font-size','12px','important');
  });
