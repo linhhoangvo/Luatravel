@@ -15,7 +15,7 @@ const footerMarkup=`<div class="lua-footer-inner">
 function standardizeTitles(){
   const selector='h1,h2,h3,h4,h5,h6,[role="heading"]';
   const applyTitleSize=title=>{
-    if(title.closest('header, footer, nav'))return;
+    if(title.closest('header, footer, nav, [data-custom-heading-sizes]'))return;
     title.style.setProperty('font-size','22px','important');
   };
   document.querySelectorAll(selector).forEach(applyTitleSize);
