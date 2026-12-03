@@ -3,7 +3,7 @@
 const partnerHref='travel-agents.html';
 const footerMarkup=`<div class="lua-footer-inner">
 <div class="lua-footer-grid">
-<div class="lua-footer-company"><a href="index.html" aria-label="Lua Travel homepage"><img class="lua-footer-logo" src="assets/lua-logo.svg" alt="Lua Travel"></a><p class="lua-footer-brand-line">Lua Travel</p><p class="lua-footer-address">Group 10, Son Pho 1 Block, Hoi An Dong Ward,<br>Da Nang City, Vietnam</p><a href="mailto:info@luawellnesstravel.com">info@luawellnesstravel.com</a><a href="https://wa.me/84988849593" target="_blank" rel="noopener noreferrer">WhatsApp: +84 988 849 593</a><a href="tel:+610474425066">Australia: +61 047 442 5066</a></div>
+<div class="lua-footer-company"><a href="index.html" aria-label="Lua Travel homepage"><img class="lua-footer-logo lua-footer-rice-logo" src="assets/lua-rice-sprig-logo.webp" alt="Lua Travel"></a><p class="lua-footer-address">Group 10, Son Pho 1 Block, Hoi An Dong Ward,<br>Da Nang City, Vietnam</p><a href="mailto:info@luawellnesstravel.com">info@luawellnesstravel.com</a><a href="https://wa.me/84988849593" target="_blank" rel="noopener noreferrer">WhatsApp: +84 988 849 593</a><a href="tel:+610474425066">Australia: +61 047 442 5066</a></div>
 <div><h4>Explore</h4><ul><li><a href="destinations.html">Destinations</a></li><li><a href="tours.html">Our Tours</a></li><li><a href="hotels.html">Hotels</a></li><li><a href="cruise.html">Cruise</a></li></ul></div>
 <div><h4>Company</h4><ul><li><a href="about.html">About Lúa</a></li><li><a href="blogs.html">Travel Journal</a></li><li><a href="contact.html">Contact us</a></li><li><a href="travel-agents.html">For Travel Agents</a></li></ul></div>
 <div><h4>Support</h4><ul><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Send an enquiry</a></li><li><a href="tel:+84388855913">Hotline / Zalo: +84 388 855 913</a></li></ul></div></div>
@@ -100,13 +100,11 @@ html body #lua-shared-footer .lua-footer-company {
   display:grid!important;grid-template-columns:38px minmax(0,1fr);align-content:start;align-items:center;
 }
 html body #lua-shared-footer .lua-footer-company>* {grid-column:1/-1}
-html body #lua-shared-footer .lua-footer-company>a:first-child {grid-area:1/1;margin:0!important}
-html body #lua-shared-footer .lua-footer-brand-line {
-  grid-area:1/2;margin:0!important;font-size:23px!important;line-height:1.05!important;color:#f2eee5!important;
-}
-html body #lua-shared-footer .lua-footer-logo {
-  display:block;width:38px!important;height:38px!important;object-fit:contain;
-  margin:0!important;filter:brightness(0) invert(1)!important;
+html body #lua-shared-footer .lua-footer-company>a:first-child {grid-column:1/-1;margin:0!important}
+html body #lua-shared-footer .lua-footer-logo.lua-footer-rice-logo {
+  display:block;width:128px!important;height:auto!important;max-width:100%;
+  object-fit:contain;margin:0!important;padding:0!important;background:transparent!important;
+  border-radius:0!important;filter:brightness(0) invert(1)!important;
 }
 html body #lua-shared-footer .lua-footer-grid h4 {
   margin:4px 0 12px!important;font-size:15px!important;line-height:1.5!important;
