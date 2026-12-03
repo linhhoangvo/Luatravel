@@ -299,3 +299,15 @@ window.LUA_BOOKING_HOTEL_GALLERIES = {
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/900357516.webp?k=371dd5252b68d5851acc3a848bb228e5a892ea47b6c58c2e08576bfeb8716a7d&o="
   ]
 };
+
+window.luaHotelPhotos = function (slug, existing) {
+  const additional = window.LUA_BOOKING_HOTEL_GALLERIES[slug];
+  if (!additional) return existing;
+  const seen = new Set();
+  return [...(existing || []), ...additional].filter(url => {
+    const id = url.match(/^https:\/\/cf\.bstatic\.com\/xdata\/images\/hotel\/[^/]+\/(\d+)\./)?.[1] || url;
+    if (seen.has(id)) return false;
+    seen.add(id);
+    return true;
+  });
+};
