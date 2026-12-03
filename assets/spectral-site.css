@@ -97,7 +97,7 @@ html body #lua-page-header {
   gap:20px;
 }
 #lua-page-header .lua-page-home { display:block; flex:none; }
-#lua-page-header .lua-page-home img { display:block; width:42px; height:42px; object-fit:contain; filter:none; }
+#lua-page-header .lua-page-home img { display:block; width:100px; height:49px; object-fit:contain; filter:none; }
 html body #lua-page-header #lua-page-nav {
   display:flex!important;
   align-items:center;
@@ -142,6 +142,7 @@ html body #lua-page-header #lua-page-nav .lua-page-plan {
 }
 @media(max-width:760px) {
   #lua-page-header .lua-page-header-inner { width:calc(100% - 36px); min-height:64px; flex-wrap:wrap; gap:0 16px; }
+  #lua-page-header .lua-page-home img { width:84px; height:42px; }
   #lua-page-header .lua-page-menu:not([hidden]) { display:block; }
   html body #lua-page-header #lua-page-nav { width:100%; justify-content:flex-start; padding:0 0 15px; }
   html body #lua-page-header .lua-page-menu:not([hidden])[aria-expanded="false"] + #lua-page-nav { display:none!important; }
