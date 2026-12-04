@@ -86,6 +86,7 @@ html body footer.lua-site-footer .lua-footer-logo{filter:brightness(0) invert(1)
 .lc-itinerary-switch button.active{color:#fff;background:#403731;border-color:#403731}
 .lc-itinerary-content[hidden]{display:none!important}
 .lc-itinerary-day{padding:25px 0 30px;border-top:1px solid #d8d0c6}
+.lc-itinerary-section[data-cruise="indochina-sails-indochine-cruise"] .lc-itinerary-day{border-top:none}
 .lc-itinerary-day h3,.lc-itinerary-facts h3{font:400 28px/1.2 'Cormorant Garamond',Georgia,serif;color:#403731;margin:0 0 19px}
 .lc-itinerary-day ol{list-style:none;margin:0;padding:0}
 .lc-itinerary-day li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:10px 0;font:400 14px/1.7 'Jost',sans-serif;color:#6d6259}
@@ -167,7 +168,7 @@ if(!cruise){
 };
 const otherCruiseJourney=()=>{
  const info=verifiedCruiseSchedules[cruise.slug];
- return '<section class="lc-itinerary-section"><span class="lc-detail-eyebrow">SAILING PROGRAMME</span><h2>Your cruise itinerary.</h2><p>Indicative 2 Days / 1 Night sailing based on this operator’s published route.</p>'+
+ return '<section class="lc-itinerary-section" data-cruise="'+esc(cruise.slug)+'"><span class="lc-detail-eyebrow">SAILING PROGRAMME</span><h2>Your cruise itinerary.</h2><p>Indicative 2 Days / 1 Night sailing based on this operator’s published route.</p>'+
  info.days.map(([title,events])=>'<div class="lc-itinerary-day"><h3>'+esc(title)+'</h3><ol>'+events.map(([time,desc])=>'<li><time>'+esc(time)+'</time><span>'+esc(desc)+'</span></li>').join('')+'</ol></div>').join('')+
  '<p class="lc-itinerary-note">The sailing route, timetable, included services and excursion availability can change. Please reconfirm before booking.</p><a class="lc-itinerary-source" href="'+esc(info.source)+'" target="_blank" rel="noopener noreferrer">View operator itinerary ↗</a></section>';
 };
