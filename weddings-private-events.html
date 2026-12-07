@@ -72,13 +72,34 @@
     .events-note { margin: 24px 0 0; }
     .events-reading { margin-top: 36px; }
     .events-reading ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 24px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
       list-style: none;
       padding: 0;
     }
-    .events-reading a { color: var(--event-green); text-underline-offset: 4px; }
+    .events-reading a {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      color: var(--event-green);
+      text-decoration: none;
+    }
+    .events-reading a:hover span, .events-reading a:focus-visible span {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .events-reading img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #e7eae5;
+    }
+    @media (max-width: 780px) {
+      .events-reading ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     .events-card-action {
       display: flex;
       align-items: center;
@@ -209,10 +230,30 @@
     <section class="events-reading" aria-labelledby="events-reading-title">
       <h2 id="events-reading-title">From the Travel Journal</h2>
       <ul>
-        <li><a href="blog-post.html?id=167">Hội An &amp; Đà Nẵng honeymoon guide <span aria-hidden="true">↗</span></a></li>
-        <li><a href="blog-post.html?id=176">Calligraphy and tea in Hội An <span aria-hidden="true">↗</span></a></li>
-        <li><a href="blog-post.html?id=180">A countryside escape in Hội An <span aria-hidden="true">↗</span></a></li>
-        <li><a href="blog-post.html?id=163">Huế’s heritage and travel guide <span aria-hidden="true">↗</span></a></li>
+        <li>
+          <a href="blog-post.html?id=167">
+            <img src="https://luawellnesstravel.com/uploads//Nhu-Y-picture/3dde001beee4a80d0ff3b0cc52e3e22f.webp" alt="" loading="lazy" decoding="async">
+            <span>Hội An &amp; Đà Nẵng honeymoon guide</span>
+          </a>
+        </li>
+        <li>
+          <a href="blog-post.html?id=176">
+            <img src="https://luawellnesstravel.com/uploads//Nhu-Y-picture/40cedbf2a4ca085002b516e3b4d42389.webp" alt="" loading="lazy" decoding="async">
+            <span>Calligraphy and tea in Hội An</span>
+          </a>
+        </li>
+        <li>
+          <a href="blog-post.html?id=180">
+            <img src="https://luawellnesstravel.com/uploads//Nhu-Y-picture/B4UCfvV8ojuVcG4r3019FSY3bWSPwYTu3U7rBcHg9kNhgYNby1eH6QjelagvIqfAeU_JtKbKVBCXAgCwEOX3esjJjeeyfadddHpc7NZPdSt-2VRdSxcDF6huk5QxIHZ-qrHWy3FMyw_YgnnyXJngsCyI5z3qHFgYaPiCT_FZewK56PYLo-yq.webp" alt="" loading="lazy" decoding="async">
+            <span>A countryside escape in Hội An</span>
+          </a>
+        </li>
+        <li>
+          <a href="blog-post.html?id=163">
+            <img src="https://luawellnesstravel.com/uploads//Nhu-Y-picture/4ce0354d7ee8a4515115f8f948a9f07b.webp" alt="" loading="lazy" decoding="async">
+            <span>Huế’s heritage and travel guide</span>
+          </a>
+        </li>
       </ul>
     </section>
   </section>
