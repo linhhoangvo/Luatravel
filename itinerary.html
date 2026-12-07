@@ -962,6 +962,102 @@ const eventProgrammes={
         "Up to 600 guests"
       ]
     ]
+  },
+  "hoiana-wedding": {
+    "title": "Wedding at Hoiana Resort & Golf",
+    "tag": "Cham Charm and Cham Amore · Packages for 50 guests or more",
+    "route": "New World Hoiana Beach Resort · Central Vietnam",
+    "map": "New World Hoiana Beach Resort, Vietnam",
+    "image": "assets/hoiana-wedding-reception.jpg",
+    "highlights": [
+      "Beach, lawn and indoor options for the ceremony or reception",
+      "Cham Charm for the ceremony, or Cham Amore with dinner",
+      "A Premier Ocean View Suite for one night and a round-trip airport transfer for the couple"
+    ],
+    "days": [
+      [
+        "Wedding day. Ceremony at Hoiana",
+        "Allow up to four hours at your ceremony venue. The setup includes chairs, a floral arch, a welcome table and sound for music and speeches."
+      ],
+      [
+        "Wedding day. Dinner with Cham Amore",
+        "Continue with a tasting-menu dinner, a sparkling-wine toast and two hours of selected drinks."
+      ],
+      [
+        "The couple’s stay",
+        "Spend one night in a Premier Ocean View Suite, with a rose-petal room setup, sparkling wine and fruit. The package includes a round-trip airport transfer for the couple."
+      ]
+    ],
+    "gallery": [
+      [
+        "assets/hoiana-wedding-reception.jpg",
+        "Wedding reception with white drapery and floral arrangements"
+      ],
+      [
+        "assets/hoiana-wedding-beach.jpg",
+        "Flower-lined ceremony aisle on the beach"
+      ],
+      [
+        "assets/hoiana-wedding-ballroom.jpg",
+        "Hoiana ballroom set for a banquet"
+      ]
+    ],
+    "priceOnRequest": true,
+    "packageServices": {
+      "included": [
+        "Both packages cover a four-hour ceremony venue, floral arch, decorated chairs, welcome table and sign, guest book, bouquet, boutonnière and basic audio.",
+        "Both packages include a one-night suite stay, return airport transfer and welcome amenities for the couple.",
+        "Cham Amore adds a tasting-menu dinner, table flowers, a sparkling-wine toast per guest and two hours of selected drinks."
+      ],
+      "excluded": [
+        "Local taxes and 5% service charge.",
+        "Dinner and drinks for guests under Cham Charm. Additional services are confirmed in your Lua Travel proposal."
+      ]
+    },
+    "venueOptions": [
+      [
+        "Ballroom",
+        "Up to 300 seated at rounds"
+      ],
+      [
+        "Green House",
+        "Up to 72 seated at rounds"
+      ],
+      [
+        "The Lawn",
+        "Up to 420 for standing cocktails"
+      ],
+      [
+        "The Loft",
+        "Up to 88 seated at rounds"
+      ],
+      [
+        "The Loft Terrace",
+        "Up to 120 for standing cocktails"
+      ],
+      [
+        "Beach Lawn",
+        "Up to 180 for standing cocktails"
+      ],
+      [
+        "Beach",
+        "Up to 528 seated at rounds or 1,400 for standing cocktails"
+      ]
+    ],
+    "weddingPackages": [
+      [
+        "Cham Charm",
+        "VND 96,888,000++ per package",
+        "VND 888,000++ per additional guest",
+        "Ceremony and one-night stay for the couple."
+      ],
+      [
+        "Cham Amore",
+        "VND 210,888,000++ per package",
+        "VND 2,888,000++ per additional guest",
+        "Ceremony, reception dinner and one-night stay for the couple."
+      ]
+    ]
   }
 };
 Object.assign(details,eventProgrammes);
@@ -1129,19 +1225,44 @@ const eventServices={
  included:['We confirm the venue, activities, transfers and any accommodation in your personalised proposal.'],
  excluded:['Flights, travel insurance and any services outside your confirmed proposal.']
 };
-const weddingOptions={
- 'hoi-an-coast-wedding':'lang-co-wedding',
- 'lang-co-wedding':'hoi-an-coast-wedding'
-};
-const alternateWedding=isEvent?weddingOptions[selected]:null;
-if(alternateWedding){
- const link=document.createElement('a');
- link.href='itinerary.html?tour='+encodeURIComponent(alternateWedding);
- link.textContent=alternateWedding==='lang-co-wedding'?'Explore Banyan Tree Lăng Cô ↗':'Explore Lotus Wedding at The Nam Hai ↗';
+const weddingKeys=['hoi-an-coast-wedding','lang-co-wedding','hoiana-wedding'];
+if(isEvent&&weddingKeys.includes(selected)){
+ const alternatives=document.createElement('p');
+ alternatives.className='lt-note';
+ alternatives.append('Explore other wedding venues: ');
+ weddingKeys.filter(key=>key!==selected).forEach((key,index)=>{
+  if(index)alternatives.append(' · ');
+  const link=document.createElement('a');
+  link.href='itinerary.html?tour='+encodeURIComponent(key);
+  link.textContent=tours[key].title;
+  alternatives.append(link);
+ });
+ document.querySelector('#lt-highlights').after(alternatives);
+}
+if(isEvent&&current.weddingPackages){
+ const packages=document.createElement('section');
+ packages.id='wedding-packages';
+ const heading=document.createElement('h2');
+ heading.textContent='Wedding packages';
+ packages.append(heading);
+ for(const [name,price,extra,description] of current.weddingPackages){
+  const title=document.createElement('h3');
+  title.textContent=name;
+  const rate=document.createElement('p');
+  rate.textContent=price+' · '+extra;
+  const summary=document.createElement('p');
+  summary.textContent=description;
+  packages.append(title,rate,summary);
+ }
  const note=document.createElement('p');
  note.className='lt-note';
- note.append(link);
- document.querySelector('#lt-highlights').after(note);
+ note.textContent='Indicative brochure rates for a minimum of 50 guests. Local taxes and a 5% service charge apply. Rates, floral options and outdoor arrangements are subject to confirmation.';
+ packages.append(note);
+ document.querySelector('#highlights').after(packages);
+ const link=document.createElement('a');
+ link.href='#wedding-packages';
+ link.textContent='Packages';
+ document.querySelector('.lt-section-nav-inner').append(link);
 }
 if(isEvent&&current.venueOptions){
  const venues=document.createElement('section');
@@ -1242,8 +1363,9 @@ if(showVeteranPhotos||isDalat||isPuLuong){
 }
 const mapTerm=current.map??(['essence','culinary','mekong','honeymoon','wellness','golf','phongnha','phuquoc','maichau','dalat'].includes(selected)?selected==='maichau'?'Mai Chau Vietnam':selected==='dalat'?'Da Lat Vietnam':current.route.replaceAll(' · ',' '):isAdventure?'Ha Long Bay Hue Hoi An Ho Chi Minh City Vietnam':selected==='veterans'?'Hanoi Thanh Hoa Hue Dong Ha Hoi An Ho Chi Minh City Vietnam':selected==='central'?'Da Nang Hue Hoi An Vietnam':selected==='hanoisapa'?'Sapa Lao Cai Vietnam':selected==='hue'?'Hue Vietnam':selected==='food'||selected==='cycling'||selected==='wellness'?'Hoi An Vietnam':'Vietnam');document.querySelector('#lt-map').src='https://www.google.com/maps?q='+encodeURIComponent(mapTerm)+'&output=embed';document.querySelector('#lt-map-label').textContent=current.map?current.route:['essence','culinary','mekong','honeymoon','wellness','golf','phongnha','phuquoc','maichau','dalat'].includes(selected)?current.route:isAdventure?'Hanoi · Ha Long Bay · Hanoi · Hue · Da Nang · Hoi An · Ho Chi Minh City · Mekong Delta':(selected==='veterans'?'Hanoi · Thanh Hoa · Hue · A Luoi · Dong Ha · Hoi An · Ho Chi Minh City':selected==='central'?'Da Nang · Ba Na Hills · Hue · Hoi An':selected==='hanoisapa'?'Hanoi · Lao Cai · Sapa · Lao Chai · Ta Van · Ta Phin':'Vietnam — itineraries customised to your destinations');
 const relatedEventKeys={
- 'hoi-an-coast-wedding':['lang-co-wedding','honeymoon','private-proposal'],
- 'lang-co-wedding':['hoi-an-coast-wedding','honeymoon','private-proposal'],
+ 'hoi-an-coast-wedding':['lang-co-wedding','hoiana-wedding','honeymoon'],
+ 'lang-co-wedding':['hoi-an-coast-wedding','hoiana-wedding','honeymoon'],
+ 'hoiana-wedding':['hoi-an-coast-wedding','lang-co-wedding','honeymoon'],
  'da-nang-mice':['central-vietnam-incentive','coastal-team-retreat','hoi-an-countryside-team-retreat'],
  'hoi-an-countryside-team-retreat':['coastal-team-retreat','da-nang-mice','central-vietnam-incentive'],
  'private-proposal':['hoi-an-coast-wedding','hoi-an-for-two','honeymoon']
