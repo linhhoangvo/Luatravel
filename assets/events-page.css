@@ -1,0 +1,119 @@
+    body { margin: 0; color: #181818; background: #fff; }
+    .events-page {
+      --event-green: #304e3e;
+    }
+    .events-page :is(a, summary):focus-visible {
+      outline: 2px solid var(--event-green);
+      outline-offset: 4px;
+    }
+    .events-intro, .events-programmes {
+      width: min(1160px, calc(100% - 48px));
+      margin-inline: auto;
+    }
+    .events-intro {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+      margin-block: clamp(24px, 5vw, 68px);
+      background: #f5f5f2;
+      border-radius: 17px;
+      overflow: hidden;
+    }
+    .events-intro > div { align-self: center; padding: clamp(28px, 5vw, 65px); }
+    .events-intro h1 { margin: 0 0 17px; }
+    .events-intro p { margin: 0 0 24px; }
+    .events-intro img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .events-primary {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 5px;
+      background: var(--event-green);
+      color: white;
+      text-decoration: none;
+    }
+    .events-primary:hover { background: #223e30; }
+    .events-programmes {
+      padding-bottom: clamp(42px, 7vw, 86px);
+      scroll-margin-top: 100px;
+    }
+    .events-programmes > h2 { margin: 0 0 24px; }
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .events-grid article {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      background: white;
+      border-radius: 17px;
+      overflow: hidden;
+      box-shadow: 0 8px 27px rgba(23, 39, 29, .07);
+    }
+    .events-card-media { flex: none; height: 184px; background: #e7eae5; overflow: hidden; }
+    .events-card-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .events-card-body { display: flex; flex: 1; flex-direction: column; padding: 17px 18px 19px; }
+    .events-card-body h3 { margin: 8px 0 12px; }
+    .events-route { color: #68756b; text-transform: uppercase; letter-spacing: .04em; }
+    .events-note, .events-card-body p { color: #717a72; }
+    .events-card-body p { margin: 13px 0 12px; }
+    .events-note { margin: 24px 0 0; }
+    .events-reading { margin-top: 36px; }
+    .events-reading ul {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      list-style: none;
+      padding: 0;
+    }
+    .events-reading a {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      color: var(--event-green);
+      text-decoration: none;
+    }
+    .events-reading a:hover span, .events-reading a:focus-visible span {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .events-reading img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #e7eae5;
+    }
+    @media (max-width: 780px) {
+      .events-reading ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .events-card-action {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: auto;
+    }
+    .events-card-action::after { content: ""; position: absolute; inset: 0; }
+    .events-grid article:focus-within { outline: 2px solid var(--event-green); outline-offset: 4px; }
+    .events-card-action, .events-card-action:visited {
+      color: var(--event-green);
+      font-size: .85rem;
+      text-decoration: none;
+    }
+    .events-card-action:hover, .events-card-action:focus-visible { text-decoration: underline; }
+    @media (max-width: 920px) {
+      .events-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 780px) {
+      .events-intro { grid-template-columns: 1fr; }
+      .events-intro img { grid-row: 1; aspect-ratio: 16 / 9; height: auto; }
+    }
+    @media (max-width: 620px) {
+      .events-intro, .events-programmes { width: calc(100% - 32px); }
+      .events-grid { grid-template-columns: 1fr; gap: 13px; }
+    }
+    @media (max-width: 440px) {
+      .events-card-media { height: 205px; }
+    }
