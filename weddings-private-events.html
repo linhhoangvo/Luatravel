@@ -68,21 +68,29 @@
     .events-route { color: #68756b; text-transform: uppercase; letter-spacing: .04em; }
     .events-note, .events-card-body p { color: #717a72; }
     .events-card-body p { margin: 13px 0 12px; }
-    .events-card-body details { margin: 0 0 15px; }
-    .events-tag {
-      display: inline-block;
-      padding: 5px 9px;
-      border-radius: 5px;
-      background: #edf6e6;
-      color: #4e6936;
-    }
-    .events-links a { font-size: .72rem; }
-    .events-card-body summary { width: fit-content; cursor: pointer; color: var(--event-green); }
-    .events-card-body ul { padding-left: 20px; margin-bottom: 0; }
-    .events-card-body li + li { margin-top: 5px; }
-    .events-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
-    .events-links a { color: var(--event-green); text-underline-offset: 4px; }
     .events-note { margin: 24px 0 0; }
+    .events-reading { margin-top: 36px; }
+    .events-reading ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      list-style: none;
+      padding: 0;
+    }
+    .events-reading a { color: var(--event-green); text-underline-offset: 4px; }
+    .events-card-action {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .events-card-action::after { content: ""; position: absolute; inset: 0; }
+    .events-grid article:focus-within { outline: 2px solid var(--event-green); outline-offset: 4px; }
+    .events-card-action, .events-card-action:visited {
+      color: var(--event-green);
+      font-size: .85rem;
+      text-decoration: none;
+    }
+    .events-card-action:hover, .events-card-action:focus-visible { text-decoration: underline; }
     @media (max-width: 780px) {
       .events-intro { grid-template-columns: 1fr; }
       .events-intro img { grid-row: 1; aspect-ratio: 16 / 9; height: auto; }
@@ -130,15 +138,10 @@
           <img src="assets/weddings-private-events.webp" alt="A seaside table set for a celebration beneath lanterns" loading="lazy">
         </div>
         <div class="events-card-body">
-          <small class="events-route">Hội An and the coast · Suggested 3 days</small>
+          <small class="events-route">Hội An coast · 3 days</small>
           <h3>A Wedding on the Hội An Coast</h3>
-          <small class="events-tag">Wedding</small>
           <p>A seaside ceremony, private reception and a farewell brunch with your guests.</p>
           <a class="events-card-action" href="itinerary.html?tour=hoi-an-coast-wedding" aria-label="View itinerary for A Wedding on the Hội An Coast">View itinerary <span aria-hidden="true">↗</span></a>
-          <div class="events-links">
-            <a href="mailto:info@luawellnesstravel.com?subject=Lua%20Travel%20%7C%20A%20Wedding%20on%20the%20Hoi%20An%20Coast">Enquire about this wedding</a>
-            <a href="blog-post.html?id=167">Hội An &amp; Đà Nẵng honeymoon guide <span aria-hidden="true">↗</span></a>
-          </div>
         </div>
       </article>
       <article>
@@ -146,16 +149,10 @@
           <img src="assets/honeymoon-tour/2.jpg" alt="Travellers walking past yellow houses in Hội An’s Ancient Town" loading="lazy">
         </div>
         <div class="events-card-body">
-          <small class="events-route">Hội An and Trà Nhiêu · Suggested 3 days</small>
+          <small class="events-route">Hội An and Trà Nhiêu · 3 days</small>
           <h3>Hội An for Two</h3>
-          <small class="events-tag">Romance</small>
           <p>Local coffee, a countryside ride and an anniversary dinner for two.</p>
           <a class="events-card-action" href="itinerary.html?tour=hoi-an-for-two" aria-label="View itinerary for Hội An for Two">View itinerary <span aria-hidden="true">↗</span></a>
-          <div class="events-links">
-            <a href="mailto:info@luawellnesstravel.com?subject=Lua%20Travel%20%7C%20Hoi%20An%20for%20Two">Enquire about this journey</a>
-            <a href="blog-post.html?id=176">Calligraphy and tea in Hội An <span aria-hidden="true">↗</span></a>
-            <a href="itinerary.html?tour=honeymoon">View the longer Vietnam Honeymoon Escape</a>
-          </div>
         </div>
       </article>
       <article>
@@ -163,15 +160,10 @@
           <img src="%C4%90%C3%A0%20N%E1%BA%B5ng%206.jpg" alt="Palm trees and loungers on the Đà Nẵng coast" loading="lazy">
         </div>
         <div class="events-card-body">
-          <small class="events-route">Đà Nẵng and Hội An · Suggested 3 days</small>
+          <small class="events-route">Đà Nẵng and Hội An · 3 days</small>
           <h3>A Team Retreat by the Sea</h3>
-          <small class="events-tag">Retreat</small>
           <p>Time for team sessions, a countryside outing and dinner by the coast.</p>
           <a class="events-card-action" href="itinerary.html?tour=coastal-team-retreat" aria-label="View itinerary for A Team Retreat by the Sea">View itinerary <span aria-hidden="true">↗</span></a>
-          <div class="events-links">
-            <a href="mailto:info@luawellnesstravel.com?subject=Lua%20Travel%20%7C%20A%20Team%20Retreat%20by%20the%20Sea">Enquire about this retreat</a>
-            <a href="blog-post.html?id=180">A countryside escape in Hội An <span aria-hidden="true">↗</span></a>
-          </div>
         </div>
       </article>
       <article>
@@ -179,19 +171,23 @@
           <img src="Hue.jpg" alt="The gate and tiled roof of Huế’s Imperial City" loading="lazy">
         </div>
         <div class="events-card-body">
-          <small class="events-route">Huế, Mỹ Sơn and Hội An · Suggested 4 days</small>
+          <small class="events-route">Huế, Mỹ Sơn and Hội An · 4 days</small>
           <h3>Central Vietnam Heritage &amp; Incentive Journey</h3>
-          <small class="events-tag">Incentive</small>
           <p>A heritage itinerary for groups, from Huế’s Imperial City to Mỹ Sơn and Hội An.</p>
           <a class="events-card-action" href="itinerary.html?tour=central-vietnam-incentive" aria-label="View itinerary for Central Vietnam Heritage &amp; Incentive Journey">View itinerary <span aria-hidden="true">↗</span></a>
-          <div class="events-links">
-            <a href="mailto:info@luawellnesstravel.com?subject=Lua%20Travel%20%7C%20Central%20Vietnam%20Heritage%20and%20Incentive%20Journey">Enquire about this incentive trip</a>
-            <a href="blog-post.html?id=163">Huế’s heritage and travel guide <span aria-hidden="true">↗</span></a>
-          </div>
         </div>
       </article>
     </div>
     <p class="events-note">We tailor dates, venues and inclusions to your group and confirm them in your proposal.</p>
+    <section class="events-reading" aria-labelledby="events-reading-title">
+      <h2 id="events-reading-title">From the Travel Journal</h2>
+      <ul>
+        <li><a href="blog-post.html?id=167">Hội An &amp; Đà Nẵng honeymoon guide <span aria-hidden="true">↗</span></a></li>
+        <li><a href="blog-post.html?id=176">Calligraphy and tea in Hội An <span aria-hidden="true">↗</span></a></li>
+        <li><a href="blog-post.html?id=180">A countryside escape in Hội An <span aria-hidden="true">↗</span></a></li>
+        <li><a href="blog-post.html?id=163">Huế’s heritage and travel guide <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
   </section>
 </main>
 </body>
