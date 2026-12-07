@@ -1,11 +1,12 @@
 /* Shared Lua navigation, footer links and media behaviour. Loaded on static GitHub Pages. */
 (()=>{'use strict';
-const partnerHref='travel-agents.html';
+const eventsHref='weddings-private-events.html';
+const eventsLabel='Weddings & Private Events';
 const footerMarkup=`<div class="lua-footer-inner">
 <div class="lua-footer-grid">
 <div class="lua-footer-company"><a href="index.html" aria-label="Lua Travel homepage"><img class="lua-footer-logo lua-footer-wellness-logo" src="assets/lua-wellness-wordmark.webp" alt="Lua Wellness Travel"></a><p class="lua-footer-address">Group 10, Son Pho 1 Block, Hoi An Dong Ward,<br>Da Nang City, Vietnam</p><a href="mailto:info@luawellnesstravel.com">info@luawellnesstravel.com</a><a href="https://wa.me/84988849593" target="_blank" rel="noopener noreferrer">WhatsApp: +84 988 849 593</a><a href="tel:+610474425066">Australia: +61 047 442 5066</a></div>
 <div><h4>Explore</h4><ul><li><a href="destinations.html">Destinations</a></li><li><a href="tours.html">Our Tours</a></li><li><a href="hotels.html">Hotels</a></li><li><a href="cruise.html">Cruise</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="about.html">About Lúa</a></li><li><a href="blogs.html">Travel Journal</a></li><li><a href="contact.html">Contact us</a></li><li><a href="travel-agents.html">For Travel Agents</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About Lúa</a></li><li><a href="blogs.html">Travel Journal</a></li><li><a href="contact.html">Contact us</a></li><li><a href="${eventsHref}">Weddings &amp; Private Events</a></li></ul></div>
 <div><h4>Support</h4><ul><li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Send an enquiry</a></li><li><a href="tel:+84388855913">Hotline / Zalo: +84 388 855 913</a></li></ul></div></div>
 
 <div class="lua-footer-base"><div class="lua-footer-social" aria-label="Follow Lua Travel on social media">
@@ -32,10 +33,11 @@ function standardizeTitles(){
 function prepare(){
   standardizeTitles();
   const header=document.querySelector('header');
-  const nav=header?.querySelector('nav.nav, nav.lj-nav, nav.lc-detail-nav, nav.hc-nav-group');
-  if(nav&&!nav.querySelector('.lua-partner-nav')){
-    const link=document.createElement('a');link.href=partnerHref;link.className='lua-partner-nav';link.textContent='For Travel Agents';
-    const cta=nav.querySelector('.nav-cta,.hc-enquire')||[...nav.querySelectorAll('a')].find(a=>/plan your trip|enquire/i.test(a.textContent));
+  const nav=header?.querySelector('nav.nav, nav.lj-nav, nav.lc-detail-nav, nav.hc-nav-group, nav#lua-page-nav');
+  if(nav&&!nav.querySelector('a[href="weddings-private-events.html"]')){
+    const link=document.createElement('a');link.href=eventsHref;link.textContent=eventsLabel;
+    if(location.pathname.endsWith('/'+eventsHref))link.setAttribute('aria-current','page');
+    const cta=nav.querySelector('.nav-cta,.hc-enquire,.lua-page-plan')||[...nav.querySelectorAll('a')].find(a=>/plan your trip|enquire/i.test(a.textContent));
     if(cta)nav.insertBefore(link,cta);else nav.append(link);
   }
   if(nav && !nav.querySelector('a[href="blogs.html"]')){
@@ -43,13 +45,13 @@ function prepare(){
     journal.href='blogs.html';
     journal.textContent='Travel Journal';
     journal.className='lua-journal-nav';
-    const partner=nav.querySelector('.lua-partner-nav');
-    if(partner)nav.insertBefore(journal,partner);
+    const eventsLink=nav.querySelector('a[href="weddings-private-events.html"]');
+    if(eventsLink)nav.insertBefore(journal,eventsLink);
     else nav.append(journal);
   }
   // Keep navigation labels in title case, even on pages with legacy uppercase styles.
   if(nav){
-    const labels={'destinations.html':'Destinations','tours.html':'Our Tours','hotels.html':'Hotels','cruise.html':'Cruise','about.html':'About Lúa','blogs.html':'Travel Journal','travel-agents.html':'For Travel Agents'};
+    const labels={'destinations.html':'Destinations','tours.html':'Our Tours','hotels.html':'Hotels','cruise.html':'Cruise','about.html':'About Lúa','blogs.html':'Travel Journal',[eventsHref]:eventsLabel};
     nav.querySelectorAll('a').forEach(link=>{
       const label=labels[link.getAttribute('href')];
       if(label && link.childElementCount===0)link.textContent=label;
