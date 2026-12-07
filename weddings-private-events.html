@@ -9,11 +9,8 @@
   <link rel="stylesheet" href="assets/spectral-site.css?v=20261203-wordmark">
   <script src="assets/site-shared.js?v=20261207-events" defer></script>
   <style>
-    body { margin: 0; color: #242d27; background: #fbfaf7; }
+    body { margin: 0; color: #181818; background: #fff; }
     .events-page {
-      --lua-page-title: clamp(32px, 4.4vw, 58px);
-      --lua-body-text: 16px;
-      --lua-small-title: 15px;
       --event-green: #304e3e;
     }
     .events-page :is(a, summary):focus-visible {
@@ -28,8 +25,8 @@
       display: grid;
       grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
       margin-block: clamp(24px, 5vw, 68px);
-      background: #eeeee5;
-      border-radius: 16px;
+      background: #f5f5f2;
+      border-radius: 17px;
       overflow: hidden;
     }
     .events-intro > div { align-self: center; padding: clamp(28px, 5vw, 65px); }
@@ -54,21 +51,31 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       align-items: start;
-      gap: clamp(16px, 3vw, 32px);
+      gap: 22px;
     }
     .events-grid article {
       min-width: 0;
       background: white;
-      border-radius: 14px;
+      border-radius: 17px;
       overflow: hidden;
-      box-shadow: 0 8px 28px #2636290e;
+      box-shadow: 0 8px 27px rgba(23, 39, 29, .07);
     }
-    .events-card-media { aspect-ratio: 2 / 1; background: #e6e9df; }
+    .events-card-media { height: 184px; background: #e7eae5; overflow: hidden; }
     .events-card-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
-    .events-card-body { padding: clamp(20px, 3vw, 34px); }
-    .events-card-body h3 { margin: 9px 0 10px; }
-    .events-route, .events-note { color: #4e6256; }
-    .events-card-body p, .events-card-body details { margin: 0 0 15px; }
+    .events-card-body { padding: 17px 18px 19px; }
+    .events-card-body h3 { margin: 8px 0 12px; }
+    .events-route { color: #68756b; text-transform: uppercase; letter-spacing: .04em; }
+    .events-note, .events-card-body p { color: #717a72; }
+    .events-card-body p { margin: 13px 0 12px; }
+    .events-card-body details { margin: 0 0 15px; }
+    .events-tag {
+      display: inline-block;
+      padding: 5px 9px;
+      border-radius: 5px;
+      background: #edf6e6;
+      color: #4e6936;
+    }
+    .events-links a { font-size: .72rem; }
     .events-card-body summary { width: fit-content; cursor: pointer; color: var(--event-green); }
     .events-card-body ul { padding-left: 20px; margin-bottom: 0; }
     .events-card-body li + li { margin-top: 5px; }
@@ -81,7 +88,10 @@
     }
     @media (max-width: 620px) {
       .events-intro, .events-programmes { width: calc(100% - 32px); }
-      .events-grid { grid-template-columns: 1fr; }
+      .events-grid { grid-template-columns: 1fr; gap: 13px; }
+    }
+    @media (max-width: 440px) {
+      .events-card-media { height: 205px; }
     }
   </style>
 </head>
@@ -105,7 +115,7 @@
 <main class="events-page">
   <section class="events-intro" aria-labelledby="events-title">
     <div>
-      <h1 id="events-title" data-custom-heading-sizes>Weddings &amp; Private Events</h1>
+      <h1 id="events-title">Weddings &amp; Private Events</h1>
       <p>Our Hội An team designs destination weddings, private celebrations, corporate retreats and incentive journeys across Vietnam.</p>
       <a class="events-primary" href="#events-programmes">Explore the programmes</a>
     </div>
@@ -121,6 +131,7 @@
         <div class="events-card-body">
           <small class="events-route">Hội An and the coast · Suggested 3 days</small>
           <h3>A Wedding on the Hội An Coast</h3>
+          <small class="events-tag">Wedding</small>
           <p>A seaside ceremony, private reception and a farewell brunch with your guests.</p>
           <details>
             <summary>View itinerary</summary>
@@ -143,6 +154,7 @@
         <div class="events-card-body">
           <small class="events-route">Hội An and Trà Nhiêu · Suggested 3 days</small>
           <h3>Hội An for Two</h3>
+          <small class="events-tag">Romance</small>
           <p>Local coffee, a countryside ride and an anniversary dinner for two.</p>
           <details>
             <summary>View itinerary</summary>
@@ -166,6 +178,7 @@
         <div class="events-card-body">
           <small class="events-route">Đà Nẵng and Hội An · Suggested 3 days</small>
           <h3>A Team Retreat by the Sea</h3>
+          <small class="events-tag">Retreat</small>
           <p>Time for team sessions, a countryside outing and dinner by the coast.</p>
           <details>
             <summary>View itinerary</summary>
@@ -188,6 +201,7 @@
         <div class="events-card-body">
           <small class="events-route">Huế, Mỹ Sơn and Hội An · Suggested 4 days</small>
           <h3>Central Vietnam Heritage &amp; Incentive Journey</h3>
+          <small class="events-tag">Incentive</small>
           <p>A heritage itinerary for groups, from Huế’s Imperial City to Mỹ Sơn and Hội An.</p>
           <details>
             <summary>View itinerary</summary>
