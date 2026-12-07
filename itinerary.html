@@ -1470,6 +1470,148 @@ const eventProgrammes={
         "Ceremony setting"
       ]
     ]
+  },
+  "amanoi-wedding": {
+    "title": "Wedding at Amanoi",
+    "route": "Vĩnh Hy Bay",
+    "map": "Amanoi, Vinh Hy Bay, Vietnam",
+    "tag": "Tailored wedding · Lakeside and coastal venues",
+    "highlights": [
+      "Vows at Lotus Lake or on Amanoi’s private beach",
+      "Reception options from the Beach Club to the Cliff Pool",
+      "Exclusive resort use can be requested, subject to availability"
+    ],
+    "days": [
+      [
+        "Choose your ceremony setting",
+        "Compare the Lotus Lake pavilion, private beach and Cliff Pool using your preferred setting and guest count."
+      ],
+      [
+        "Plan the reception",
+        "Consider dinner at the Beach Club or Main Restaurant, or use the Glass Hall for a smaller indoor celebration."
+      ],
+      [
+        "Arrange your guests’ stay",
+        "Ask Lua Travel about accommodation, transfers and the option of reserving the entire resort."
+      ]
+    ],
+    "gallery": [
+      [
+        "assets/amanoi-wedding-pavilion.webp",
+        "Flower-lined aisle leading to a lakeside wedding pavilion at Amanoi"
+      ],
+      [
+        "assets/amanoi-wedding-lotus-lake.webp",
+        "Wedding pavilion at Amanoi’s Lotus Lake"
+      ]
+    ],
+    "venueOptions": [
+      [
+        "Lotus Lake",
+        "80 seated · 120 standing"
+      ],
+      [
+        "Private Beach",
+        "60 seated · 80 standing"
+      ],
+      [
+        "Beach Club",
+        "120 seated · 150 standing"
+      ],
+      [
+        "Main Restaurant",
+        "100 seated · 150 standing"
+      ],
+      [
+        "Cliff Pool",
+        "30 seated · 50 standing"
+      ],
+      [
+        "Glass Hall",
+        "50 seated · 60 standing"
+      ],
+      [
+        "Residence 5",
+        "40 seated · 60 standing"
+      ],
+      [
+        "Residence 18",
+        "40 seated · 80 standing"
+      ],
+      [
+        "Residence 9",
+        "30 seated · 50 standing"
+      ]
+    ],
+    "image": "assets/amanoi-wedding-pavilion.webp",
+    "priceOnRequest": true,
+    "packageServices": {
+      "included": [
+        "Lua Travel can coordinate venue selection, ceremony styling and the reception around your date and guest count. Inclusions are confirmed in your written proposal."
+      ],
+      "excluded": [
+        "Accommodation, transport and extras are quoted according to your requirements. Exclusive use is subject to availability."
+      ]
+    }
+  },
+  "an-lam-saigon-river-wedding": {
+    "title": "Wedding at An Lâm Retreats Saigon River",
+    "route": "Saigon River",
+    "map": "An Lam Retreats Saigon River, Vietnam",
+    "tag": "Tailored wedding · Riverside garden and indoor venues",
+    "highlights": [
+      "Garden and indoor wedding spaces by the Saigon River",
+      "Sông Garden for celebrations of up to 300 guests",
+      "Custom reception menus and the option of exclusive retreat use"
+    ],
+    "days": [
+      [
+        "Choose your riverside venue",
+        "Compare Sông Garden, Saigon River House and An House based on guest count and whether you prefer a lawn, a combined indoor and outdoor setting, or a smaller indoor venue."
+      ],
+      [
+        "Design the ceremony and banquet",
+        "Plan the flowers, ceremony layout and your choice of canapés or a multi-course Asian or Western menu."
+      ],
+      [
+        "Plan the guest experience",
+        "Ask about reserving the whole retreat, guest accommodation and arrival arrangements."
+      ]
+    ],
+    "gallery": [
+      [
+        "assets/an-lam-saigon-river-wedding.webp",
+        "Garden wedding aisle beside an open-sided reception venue at An Lâm"
+      ],
+      [
+        "assets/an-lam-saigon-river-reception.webp",
+        "Wedding seating and white florals under trees at An Lâm"
+      ]
+    ],
+    "venueOptions": [
+      [
+        "Sông Garden",
+        "Up to 300 guests"
+      ],
+      [
+        "Saigon River House",
+        "Up to 200 guests"
+      ],
+      [
+        "An House",
+        "Up to 80 guests"
+      ]
+    ],
+    "image": "assets/an-lam-saigon-river-wedding.webp",
+    "priceOnRequest": true,
+    "packageServices": {
+      "included": [
+        "Lua Travel can coordinate venue selection, ceremony styling and the reception around your date and guest count. Inclusions are confirmed in your written proposal."
+      ],
+      "excluded": [
+        "Accommodation, transport and extras are quoted according to your requirements. Exclusive use is subject to availability."
+      ]
+    }
   }
 };
 Object.assign(details,eventProgrammes);
@@ -1637,7 +1779,7 @@ const eventServices={
  included:['We confirm the venue, activities, transfers and any accommodation in your personalised proposal.'],
  excluded:['Flights, travel insurance and any services outside your confirmed proposal.']
 };
-const weddingKeys=["hoi-an-coast-wedding", "lang-co-wedding", "hoiana-wedding", "anantara-hoi-an-wedding", "la-siesta-hoi-an-wedding", "hoi-an-beach-wedding", "naman-retreat-wedding", "intercontinental-danang-wedding", "vinpearl-nam-hoi-an-wedding", "movenpick-cam-ranh-wedding"];
+const weddingKeys=["hoi-an-coast-wedding", "lang-co-wedding", "hoiana-wedding", "anantara-hoi-an-wedding", "la-siesta-hoi-an-wedding", "hoi-an-beach-wedding", "naman-retreat-wedding", "intercontinental-danang-wedding", "vinpearl-nam-hoi-an-wedding", "movenpick-cam-ranh-wedding", "amanoi-wedding", "an-lam-saigon-river-wedding"];
 if(isEvent&&weddingKeys.includes(selected)){
  const alternatives=document.createElement('p');
  alternatives.className='lt-note';
