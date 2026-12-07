@@ -881,6 +881,87 @@ const eventProgrammes={
         "Lanterns in Hội An’s Ancient Town"
       ]
     ]
+  },
+  "lang-co-wedding": {
+    "title": "Wedding at Banyan Tree Lăng Cô",
+    "tag": "Ceremony and reception · Two-night stay for the couple",
+    "route": "Banyan Tree Lăng Cô · Central Vietnam",
+    "map": "Banyan Tree Lang Co, Vietnam",
+    "image": "assets/lang-co-wedding-ceremony.webp",
+    "highlights": [
+      "A ceremony by the sea or in the Wedding Chapel",
+      "A four-course dinner or buffet with a two-tier cake",
+      "Two nights in a Beach Pool Villa and a spa treatment for two"
+    ],
+    "days": [
+      [
+        "Day 1. Arrive in Lăng Cô",
+        "Take your private transfer from Đà Nẵng and settle into your Beach Pool Villa. Go over the wedding schedule and venue arrangements with the resort team."
+      ],
+      [
+        "Day 2. Ceremony and reception",
+        "Exchange vows at your agreed venue. Continue with a four-course dinner or buffet, a wedding cake and drinks during the reception."
+      ],
+      [
+        "Day 3. Breakfast and time together",
+        "Enjoy breakfast. The package includes a 90-minute couples’ spa experience, scheduled with the resort, and your private return transfer to Đà Nẵng."
+      ]
+    ],
+    "gallery": [
+      [
+        "assets/lang-co-wedding-ceremony.webp",
+        "Red floral ceremony arch overlooking the sea"
+      ],
+      [
+        "assets/lang-co-wedding-garden.webp",
+        "Flower-lined aisle and guest seating on a garden lawn"
+      ],
+      [
+        "assets/lang-co-wedding-beach.webp",
+        "Beach ceremony setup at sunset"
+      ],
+      [
+        "assets/lang-co-wedding-resort.webp",
+        "Coastal resort and lawns prepared for an outdoor event"
+      ],
+      [
+        "assets/lang-co-wedding-cocktails.webp",
+        "Cocktail tables on a lawn beside the beach"
+      ],
+      [
+        "assets/lang-co-wedding-coastal-venue.webp",
+        "Flower-lined steps leading to a coastal lawn"
+      ]
+    ],
+    "priceOnRequest": true,
+    "packageServices": {
+      "included": [
+        "Ceremony venue for three hours, with guest seating, a floral arch, petal-lined aisle, welcome sign, bouquets and boutonnières. A portable speaker, two wireless microphones and sparkling wine for the toast are included.",
+        "Reception venue for three hours, with a four-course menu or buffet, a two-tier cake, floral table centrepieces, background music and three hours of selected drinks.",
+        "Two nights with breakfast in a Beach Pool Villa for the couple, a rose-petal and candle setup, private return transfers between Đà Nẵng and the resort, and a 90-minute couples’ spa treatment."
+      ],
+      "excluded": [
+        "Guest rooms, guest transfers and additional services unless included in your confirmed Lua Travel proposal."
+      ]
+    },
+    "venueOptions": [
+      [
+        "Wedding Chapel",
+        "Up to 40 guests"
+      ],
+      [
+        "Cảnh Dương Beach",
+        "Up to 400 guests"
+      ],
+      [
+        "Central Lawn",
+        "Up to 550 guests"
+      ],
+      [
+        "Ballroom Garden",
+        "Up to 600 guests"
+      ]
+    ]
   }
 };
 Object.assign(details,eventProgrammes);
@@ -1048,6 +1129,32 @@ const eventServices={
  included:['We confirm the venue, activities, transfers and any accommodation in your personalised proposal.'],
  excluded:['Flights, travel insurance and any services outside your confirmed proposal.']
 };
+const weddingOptions={
+ 'hoi-an-coast-wedding':'lang-co-wedding',
+ 'lang-co-wedding':'hoi-an-coast-wedding'
+};
+const alternateWedding=isEvent?weddingOptions[selected]:null;
+if(alternateWedding){
+ const link=document.createElement('a');
+ link.href='itinerary.html?tour='+encodeURIComponent(alternateWedding);
+ link.textContent=alternateWedding==='lang-co-wedding'?'Explore Banyan Tree Lăng Cô ↗':'Explore Lotus Wedding at The Nam Hai ↗';
+ const note=document.createElement('p');
+ note.className='lt-note';
+ note.append(link);
+ document.querySelector('#lt-highlights').after(note);
+}
+if(isEvent&&current.venueOptions){
+ const venues=document.createElement('section');
+ venues.id='wedding-venues';
+ const heading=document.createElement('h2');
+ heading.textContent='Wedding venues';
+ const choices=document.createElement('ul');
+ choices.innerHTML=list(current.venueOptions.map(([venue,capacity])=>venue+' · '+capacity));
+ const note=document.createElement('p');
+ note.textContent='Maximum capacities vary with the layout. Lua Travel will confirm the venue and guest count in your proposal.';
+ venues.append(heading,choices,note);
+ document.querySelector('#highlights').after(venues);
+}
 const corporate=isEvent?current.corporate:null;
 const service=corporate?{...eventServices,included:corporate.included}:
  isEvent?(current.packageServices||eventServices):(serviceSets[isAdventure?'adventure':selected]||serviceSets.heritage);
@@ -1135,6 +1242,8 @@ if(showVeteranPhotos||isDalat||isPuLuong){
 }
 const mapTerm=current.map??(['essence','culinary','mekong','honeymoon','wellness','golf','phongnha','phuquoc','maichau','dalat'].includes(selected)?selected==='maichau'?'Mai Chau Vietnam':selected==='dalat'?'Da Lat Vietnam':current.route.replaceAll(' · ',' '):isAdventure?'Ha Long Bay Hue Hoi An Ho Chi Minh City Vietnam':selected==='veterans'?'Hanoi Thanh Hoa Hue Dong Ha Hoi An Ho Chi Minh City Vietnam':selected==='central'?'Da Nang Hue Hoi An Vietnam':selected==='hanoisapa'?'Sapa Lao Cai Vietnam':selected==='hue'?'Hue Vietnam':selected==='food'||selected==='cycling'||selected==='wellness'?'Hoi An Vietnam':'Vietnam');document.querySelector('#lt-map').src='https://www.google.com/maps?q='+encodeURIComponent(mapTerm)+'&output=embed';document.querySelector('#lt-map-label').textContent=current.map?current.route:['essence','culinary','mekong','honeymoon','wellness','golf','phongnha','phuquoc','maichau','dalat'].includes(selected)?current.route:isAdventure?'Hanoi · Ha Long Bay · Hanoi · Hue · Da Nang · Hoi An · Ho Chi Minh City · Mekong Delta':(selected==='veterans'?'Hanoi · Thanh Hoa · Hue · A Luoi · Dong Ha · Hoi An · Ho Chi Minh City':selected==='central'?'Da Nang · Ba Na Hills · Hue · Hoi An':selected==='hanoisapa'?'Hanoi · Lao Cai · Sapa · Lao Chai · Ta Van · Ta Phin':'Vietnam — itineraries customised to your destinations');
 const relatedEventKeys={
+ 'hoi-an-coast-wedding':['lang-co-wedding','honeymoon','private-proposal'],
+ 'lang-co-wedding':['hoi-an-coast-wedding','honeymoon','private-proposal'],
  'da-nang-mice':['central-vietnam-incentive','coastal-team-retreat','hoi-an-countryside-team-retreat'],
  'hoi-an-countryside-team-retreat':['coastal-team-retreat','da-nang-mice','central-vietnam-incentive'],
  'private-proposal':['hoi-an-coast-wedding','hoi-an-for-two','honeymoon']
