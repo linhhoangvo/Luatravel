@@ -577,29 +577,29 @@ details.puluong={"title":"Mai Chau to Pu Luong","map":"Pu Luong Nature Reserve V
 const puLuongPhotoCredits=[["assets/pu-luong-tour/terraces.webp","Rice terraces in Pù Luông","NKSTTSSHNVN","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0","https://commons.wikimedia.org/wiki/File:Ru%E1%BB%99ng_b%E1%BA%ADc_thang_P%C3%B9_Lu%C3%B4ng_1_-_NKS.jpg"],["assets/pu-luong-tour/village.webp","Village near Pù Luông","Benjamin Smith","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0","https://commons.wikimedia.org/wiki/File:P%C3%B9_Lu%C3%B4ng_-_01.jpg"],["assets/pu-luong-tour/rice-fields.webp","Working the rice fields in Pù Luông","Staffan Scherz from Ho Chi Minh City, Vietnam","CC BY 2.0","https://creativecommons.org/licenses/by/2.0","https://commons.wikimedia.org/wiki/File:Pu_Luong_National_Reserve_%2815179778663%29.jpg"]];
 const eventProgrammes={
   "hoi-an-coast-wedding": {
-    "title": "A Wedding on the Hội An Coast",
-    "tag": "Suggested 3 days · Wedding",
+    "title": "Lotus Wedding at The Nam Hai",
+    "tag": "2 nights for the couple · 2–50 guests",
     "image": "assets/weddings-private-events.webp",
-    "route": "Hội An and the coast",
-    "map": "Hội An Coast, Vietnam",
+    "route": "Four Seasons Resort The Nam Hai · Hội An",
+    "map": "Four Seasons Resort The Nam Hai, Hoi An, Vietnam",
     "days": [
       [
-        "Day 1. Welcome dinner",
-        "Welcome dinner and time for guests to settle in."
+        "Day 1. Arrive at The Nam Hai",
+        "Check into your one-bedroom pool villa and meet the resort wedding specialist to go through the ceremony details."
       ],
       [
-        "Day 2. Seaside ceremony and reception",
-        "Seaside ceremony followed by a private reception."
+        "Day 2. Beach or lawn ceremony",
+        "Exchange vows with a non-religious celebrant. Celebrate with wedding cake and vintage rosé Champagne, then share a private beachfront barbecue dinner for two."
       ],
       [
-        "Day 3. Farewell brunch",
-        "Farewell brunch, with an optional Ancient Town visit for guests staying longer."
+        "Day 3. Breakfast and time together",
+        "Enjoy breakfast with mimosas in your villa. The package includes a two-hour spa experience for two and a lantern release, timed with the resort."
       ]
     ],
     "highlights": [
-      "Welcome dinner",
-      "Seaside ceremony and reception",
-      "Farewell brunch"
+      "A beach or lawn ceremony for 2–50 guests",
+      "Two nights in a one-bedroom pool villa for the couple",
+      "A private beachfront barbecue and a two-hour spa experience for two"
     ],
     "gallery": [
       [
@@ -611,7 +611,23 @@ const eventProgrammes={
         "Hội An Ancient Town"
       ]
     ],
-    "priceOnRequest": true
+    "packagePrice": {
+      "usd": 12440.7,
+      "basis": "Lotus Wedding Package",
+      "note": "Starting estimate per package. The resort’s additional 15.5% service charge and VAT are excluded. Final pricing depends on your date and guest count."
+    },
+    "packageServices": {
+      "included": [
+        "Two nights in a one-bedroom pool villa for the wedding couple, with breakfast and mimosas the morning after the ceremony.",
+        "On-site wedding specialist and non-religious celebrant, a decorated ceremony arch with 20 chairs, tropical bouquet, boutonniere and decorated wedding buggy.",
+        "Wedding cake and vintage rosé Champagne for the celebration, plus a private beachfront barbecue and Champagne for the couple.",
+        "Floral bath at evening turndown with chocolates and Champagne, a two-hour spa treatment for two with a lagoon lantern release, and a commemorative ceremony certificate."
+      ],
+      "excluded": [
+        "Resort transfers and the additional 15.5% service charge and VAT.",
+        "Guest accommodation, any additional ceremony seating and catering for guests unless included in your confirmed proposal."
+      ]
+    }
   },
   "hoi-an-for-two": {
     "title": "Hội An for Two",
@@ -891,7 +907,14 @@ const referencePrices={
  veterans:{usd:2790,basis:'13 days / 12 nights'}
 };
 const selectedPrice=referencePrices[isAdventure?'adventure':selected];
-if(selectedPrice){
+if(current.packagePrice){
+ const {usd,basis,note}=current.packagePrice;
+ priceCard.hidden=false;
+ priceCard.querySelector('.lt-price-label').textContent=basis;
+ priceCard.querySelector('.lt-price-amount strong').textContent='US$'+usd.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+ priceCard.querySelector('.lt-price-amount span').textContent='/ package';
+ priceCard.querySelector('p').textContent=note;
+}else if(selectedPrice){
  priceCard.hidden=false;
  priceCard.querySelector('.lt-price-label').textContent='Estimated reference price · '+selectedPrice.basis;
  priceCard.querySelector('.lt-price-amount strong').textContent='US$'+selectedPrice.usd.toLocaleString('en-US');
@@ -1027,7 +1050,7 @@ const eventServices={
 };
 const corporate=isEvent?current.corporate:null;
 const service=corporate?{...eventServices,included:corporate.included}:
- isEvent?eventServices:(serviceSets[isAdventure?'adventure':selected]||serviceSets.heritage);
+ isEvent?(current.packageServices||eventServices):(serviceSets[isAdventure?'adventure':selected]||serviceSets.heritage);
 const serviceBlock=(heading,items)=>'<details open><summary>'+heading+'</summary><div class="lt-detail-body"><ul>'+items.map(x=>'<li>'+x+'</li>').join('')+'</ul></div></details>';
 document.querySelector('#lt-inclusions').innerHTML=serviceBlock(corporate?"Programme options":"What's included",service.included)+serviceBlock("What's not included",service.excluded);
 if(corporate){
