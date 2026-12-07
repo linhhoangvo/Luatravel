@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Weddings &amp; Private Events | Lua Travel</title>
-  <meta name="description" content="Plan a wedding, anniversary or private celebration in Vietnam with Lua Travel, based in Hội An.">
+  <meta name="description" content="Destination weddings, private celebrations, corporate retreats and incentive trips across Vietnam, designed by Lua Travel’s Hội An team.">
   <link rel="stylesheet" href="assets/site-system.css">
   <link rel="stylesheet" href="assets/spectral-site.css?v=20261203-wordmark">
   <script src="assets/site-shared.js?v=20261207-events" defer></script>
@@ -20,9 +20,26 @@
     }
     .events-intro p { max-width: 48ch; }
     .events-intro img { display: block; width: 100%; height: auto; }
-    .events-intro a { text-underline-offset: 4px; }
+    main a { text-underline-offset: 4px; }
+    .events-programmes {
+      width: min(1080px, calc(100% - 40px));
+      margin: auto;
+      padding-bottom: clamp(48px, 7vw, 96px);
+    }
+    .events-programmes > h2 { margin: 0 0 24px; }
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: clamp(24px, 6vw, 80px);
+      row-gap: 30px;
+    }
+    .events-grid article { padding: 24px; background: #f5f5f2; }
+    .events-grid h3 { margin: 0 0 8px; }
+    .events-route { margin: 0 0 14px; color: #516054; }
+    .events-grid ul { padding-left: 20px; margin-bottom: 16px; }
+    .events-grid li + li { margin-top: 5px; }
     @media (max-width: 720px) {
-      .events-intro { grid-template-columns: 1fr; }
+      .events-intro, .events-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -47,11 +64,59 @@
   <section class="events-intro" aria-labelledby="events-title">
     <div>
       <h1 id="events-title">Weddings &amp; Private Events</h1>
-      <p>From an intimate wedding to an anniversary dinner or a private gathering, Lua Travel helps you plan a celebration in Vietnam.</p>
-      <p>Based in Hội An, we can help you explore venues and coordinate guest stays, transfers and experiences around your event.</p>
-      <a href="mailto:info@luawellnesstravel.com?subject=Weddings%20%26%20Private%20Events">Enquire about your event</a>
+      <p>Our Hội An team designs destination weddings, private celebrations, corporate retreats and incentive journeys across Vietnam.</p>
+      <p>Bring your guests together over a seaside dinner, a guided walk through Hội An or time away with your team. We help shape the programme and coordinate venues, guest stays and transfers around it.</p>
+      <a href="#events-programmes">Explore the programmes</a>
     </div>
     <img src="assets/weddings-private-events.webp" alt="A seaside dinner table set with flowers beneath hanging lanterns" width="2048" height="1363" fetchpriority="high">
+  </section>
+  <section id="events-programmes" class="events-programmes" aria-labelledby="events-programmes-title">
+    <h2 id="events-programmes-title">Sample programmes by Lua Travel</h2>
+    <div class="events-grid">
+      <article>
+        <h3>A Wedding on the Hội An Coast</h3>
+        <p class="events-route">Hội An and the coast · Suggested 3 days</p>
+        <ul>
+          <li>Day 1. Welcome dinner and time for guests to settle in.</li>
+          <li>Day 2. Seaside ceremony followed by a private reception.</li>
+          <li>Day 3. Farewell brunch, with an optional Ancient Town visit for guests staying longer.</li>
+        </ul>
+        <a href="mailto:info@luawellnesstravel.com?subject=Lua%20Travel%20%7C%20A%20Wedding%20on%20the%20Hoi%20An%20Coast">Enquire about this wedding</a>
+      </article>
+      <article>
+        <h3>Hội An for Two</h3>
+        <p class="events-route">Hội An and Trà Nhiêu · Suggested 3 days</p>
+        <ul>
+          <li>Day 1. Coffee and local food in Hội An, followed by an evening in the Ancient Town.</li>
+          <li>Day 2. A countryside cycling and boat outing in Trà Nhiêu, with lunch.</li>
+          <li>Day 3. A private calligraphy and tea session, followed by an anniversary dinner for two.</li>
+        </ul>
+        <a href="mailto:info@luawellnesstravel.com?subject=Lua%20Travel%20%7C%20Hoi%20An%20for%20Two">Enquire about this journey</a>
+        <p><a href="itinerary.html?tour=honeymoon">View the longer Vietnam Honeymoon Escape</a></p>
+      </article>
+      <article>
+        <h3>A Team Retreat by the Sea</h3>
+        <p class="events-route">Đà Nẵng and Hội An · Suggested 3 days</p>
+        <ul>
+          <li>Day 1. Arrivals and a welcome dinner by the coast.</li>
+          <li>Day 2. A private meeting session, followed by a countryside team activity.</li>
+          <li>Day 3. Breakfast and a closing session before departure.</li>
+        </ul>
+        <a href="mailto:info@luawellnesstravel.com?subject=Lua%20Travel%20%7C%20A%20Team%20Retreat%20by%20the%20Sea">Enquire about this retreat</a>
+      </article>
+      <article>
+        <h3>Central Vietnam Heritage &amp; Incentive Journey</h3>
+        <p class="events-route">Huế, Mỹ Sơn and Hội An · Suggested 4 days</p>
+        <ul>
+          <li>Day 1. Arrive in Huế and gather for a welcome dinner.</li>
+          <li>Day 2. Explore Huế’s Imperial City, then travel to Hội An.</li>
+          <li>Day 3. Visit Mỹ Sơn Sanctuary and share a private farewell dinner.</li>
+          <li>Day 4. Spend the morning in Hội An before departure.</li>
+        </ul>
+        <a href="mailto:info@luawellnesstravel.com?subject=Lua%20Travel%20%7C%20Central%20Vietnam%20Heritage%20and%20Incentive%20Journey">Enquire about this incentive trip</a>
+      </article>
+    </div>
+    <p>We tailor dates, venues and inclusions to your group and confirm them in your proposal.</p>
   </section>
 </main>
 </body>
