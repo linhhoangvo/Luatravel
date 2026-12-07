@@ -49,6 +49,9 @@ function prepare(){
     if(eventsLink)nav.insertBefore(journal,eventsLink);
     else nav.append(journal);
   }
+  const cruiseLink=nav?.querySelector('a[href="cruise.html"]');
+  const eventsLink=nav?.querySelector(`a[href="${eventsHref}"]`);
+  if(cruiseLink && eventsLink)cruiseLink.after(eventsLink);
   // Keep navigation labels in title case, even on pages with legacy uppercase styles.
   if(nav){
     const labels={'destinations.html':'Destinations','tours.html':'Our Tours','hotels.html':'Hotels','cruise.html':'Cruise','about.html':'About Lúa','blogs.html':'Travel Journal',[eventsHref]:eventsLabel};
