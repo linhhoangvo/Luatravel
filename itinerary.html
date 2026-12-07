@@ -853,22 +853,22 @@ const eventProgrammes={
       ]
     }
   },
-  "hoi-an-private-proposal": {
-    "title": "A Private Proposal in Hội An",
+  "private-proposal": {
+    "title": "Private Proposals Across Vietnam",
     "tag": "Suggested 1 day · Private proposal for two",
-    "route": "Hội An · Central Vietnam",
-    "map": "Hoi An, Vietnam",
+    "route": "Across Vietnam",
+    "map": "Vietnam",
     "image": "%C4%90%C3%A0%20N%E1%BA%B5ng%206.jpg",
     "priceOnRequest": true,
     "highlights": [
-      "A private proposal setting near Hội An",
+      "A private setting chosen around your plans anywhere in Vietnam",
       "Discreet coordination with your local team",
       "An optional celebration dinner or photography session"
     ],
     "days": [
       [
         "Day 1. A private proposal and evening for two",
-        "Choose a quiet garden or coastal setting with our team. We coordinate the timing around your plans, with optional flowers, photography or a private dinner arranged in advance."
+        "Tell us where you’re travelling in Vietnam or ask us to suggest a setting. We can arrange a quiet garden, a private villa or a sunset by the coast, with optional flowers, photography and dinner for two."
       ]
     ],
     "gallery": [
@@ -884,7 +884,7 @@ const eventProgrammes={
   }
 };
 Object.assign(details,eventProgrammes);
-const params=new URLSearchParams(location.search),selected=params.get('tour')||'heritage',isAdventure=location.hash==='#vietnam-adventure';
+const params=new URLSearchParams(location.search),requestedTour=params.get('tour')||'heritage',selected=requestedTour==='hoi-an-private-proposal'?'private-proposal':requestedTour,isAdventure=location.hash==='#vietnam-adventure';
 const tours={...details,adventure:{title:"Amazing Vietnam",tag:"14-day private tour",intro:"Discover Hanoi, enjoy an overnight cruise in Ha Long Bay, return to the capital, then fly to Hue. Continue through Da Nang and Hoi An before flying south to Ho Chi Minh City and exploring the Mekong Delta.",image:"https://luawellnesstravel.com/uploads//Destinations/VietNam/Viet-Nam.jpg",highlights:["Hanoi culture and local life","Overnight Ha Long Bay cruise","Hue Imperial City and local traditions","Hai Van Pass and Da Nang","Hoi An Ancient Town and countryside","Ho Chi Minh City and the Mekong Delta"],days:adventure}};
 const current=isAdventure?tours.adventure:(tours[selected]||tours.heritage),list=(items)=>items.map(v=>'<li>'+v+'</li>').join('');
 const isEvent=!isAdventure&&Object.hasOwn(eventProgrammes,selected);
@@ -1137,7 +1137,7 @@ const mapTerm=current.map??(['essence','culinary','mekong','honeymoon','wellness
 const relatedEventKeys={
  'da-nang-mice':['central-vietnam-incentive','coastal-team-retreat','hoi-an-countryside-team-retreat'],
  'hoi-an-countryside-team-retreat':['coastal-team-retreat','da-nang-mice','central-vietnam-incentive'],
- 'hoi-an-private-proposal':['hoi-an-coast-wedding','hoi-an-for-two','honeymoon']
+ 'private-proposal':['hoi-an-coast-wedding','hoi-an-for-two','honeymoon']
 };
 const related=isEvent?(relatedEventKeys[selected]||Object.keys(eventProgrammes)).map(key=>[key,tours[key].title]):[['essence','The Essence of Vietnam'],['culinary','A Taste of Vietnam'],['adventure','Amazing Vietnam'],['hue','Private Hue Cultural Experience'],['cycling','Hoi An Countryside by Bicycle'],['food','Hoi An Local Food & Hidden Bars'],['wellness','A Slower Stay in Hoi An'],['honeymoon','Vietnam Honeymoon Escape']];
 document.querySelector('#lt-related-grid').innerHTML=related.filter(x=>x[0]!==selected&&!(isAdventure&&x[0]==='adventure')).slice(0,3).map(([key,title])=>{const tour=tours[key],href=key==='adventure'?'itinerary.html?tour=heritage#vietnam-adventure':'itinerary.html?tour='+encodeURIComponent(key);return '<a class="lt-card" href="'+href+'"><img loading="lazy" src="'+tour.image+'" alt="'+title+'"><div class="lt-card-body"><small>VIETNAM · PRIVATE EXPERIENCE</small><h3>'+title+'</h3><span>Explore this journey ↗</span></div></a>'}).join('');
