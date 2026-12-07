@@ -49,21 +49,22 @@
     .events-programmes > h2 { margin: 0 0 24px; }
     .events-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      align-items: start;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 22px;
     }
     .events-grid article {
       position: relative;
+      display: flex;
+      flex-direction: column;
       min-width: 0;
       background: white;
       border-radius: 17px;
       overflow: hidden;
       box-shadow: 0 8px 27px rgba(23, 39, 29, .07);
     }
-    .events-card-media { height: 184px; background: #e7eae5; overflow: hidden; }
+    .events-card-media { flex: none; height: 184px; background: #e7eae5; overflow: hidden; }
     .events-card-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
-    .events-card-body { padding: 17px 18px 19px; }
+    .events-card-body { display: flex; flex: 1; flex-direction: column; padding: 17px 18px 19px; }
     .events-card-body h3 { margin: 8px 0 12px; }
     .events-route { color: #68756b; text-transform: uppercase; letter-spacing: .04em; }
     .events-note, .events-card-body p { color: #717a72; }
@@ -82,6 +83,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      margin-top: auto;
     }
     .events-card-action::after { content: ""; position: absolute; inset: 0; }
     .events-grid article:focus-within { outline: 2px solid var(--event-green); outline-offset: 4px; }
@@ -91,6 +93,9 @@
       text-decoration: none;
     }
     .events-card-action:hover, .events-card-action:focus-visible { text-decoration: underline; }
+    @media (max-width: 920px) {
+      .events-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     @media (max-width: 780px) {
       .events-intro { grid-template-columns: 1fr; }
       .events-intro img { grid-row: 1; aspect-ratio: 16 / 9; height: auto; }
@@ -125,7 +130,7 @@
   <section class="events-intro" aria-labelledby="events-title">
     <div>
       <h1 id="events-title">Weddings &amp; Private Events</h1>
-      <p>Our Hội An team designs destination weddings, private celebrations, corporate retreats and incentive journeys across Vietnam.</p>
+      <p>Our Hội An team designs destination weddings, private celebrations, team retreats, meetings and incentive journeys across Vietnam.</p>
       <a class="events-primary" href="#events-programmes">Explore the programmes</a>
     </div>
     <img src="assets/weddings-private-events.webp" alt="A seaside dinner table set with flowers beneath hanging lanterns" width="2048" height="1363" fetchpriority="high">
@@ -175,6 +180,28 @@
           <h3>Central Vietnam Heritage &amp; Incentive Journey</h3>
           <p>A heritage itinerary for groups, from Huế’s Imperial City to Mỹ Sơn and Hội An.</p>
           <a class="events-card-action" href="itinerary.html?tour=central-vietnam-incentive" aria-label="View itinerary for Central Vietnam Heritage &amp; Incentive Journey">View itinerary <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article>
+        <div class="events-card-media">
+          <img src="assets/honeymoon-tour/8.jpg" alt="Cycling in the Hội An countryside" loading="lazy">
+        </div>
+        <div class="events-card-body">
+          <small class="events-route">Hội An countryside · 3 days</small>
+          <h3>Hội An Countryside Team Retreat</h3>
+          <p>Team sessions, a cooking activity in Trà Quế and a countryside outing by bicycle and boat.</p>
+          <a class="events-card-action" href="itinerary.html?tour=hoi-an-countryside-team-retreat" aria-label="View itinerary for Hội An Countryside Team Retreat">View itinerary <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article>
+        <div class="events-card-media">
+          <img src="assets/hotel-galleries/intercontinental-danang-sun-peninsula-resort/01.jpg" alt="A resort overlooking the Sơn Trà coast in Đà Nẵng" loading="lazy">
+        </div>
+        <div class="events-card-body">
+          <small class="events-route">Đà Nẵng and Hội An · 3 days</small>
+          <h3>Đà Nẵng Meetings &amp; MICE</h3>
+          <p>A meeting or conference programme with breakout sessions, a gala dinner and an optional Hội An visit.</p>
+          <a class="events-card-action" href="itinerary.html?tour=da-nang-mice" aria-label="View itinerary for Đà Nẵng Meetings &amp; MICE">View itinerary <span aria-hidden="true">↗</span></a>
         </div>
       </article>
     </div>
