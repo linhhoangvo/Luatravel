@@ -1212,7 +1212,12 @@ body{color:var(--lua-heading-ink)!important}
 .lua-approach-step p{font:400 .85rem/1.7 'Jost',sans-serif!important;color:#756B63!important;margin:0}
 .lua-approach-link{display:inline-flex;align-self:flex-start;gap:26px;align-items:center;border:1px solid #74665B;color:#403731!important;padding:13px 23px;font:400 .84rem 'Jost',sans-serif!important;letter-spacing:.035em}
 .lua-approach-link:hover{background:#E0D5CA}
-.lua-editorial-interlude{height:clamp(340px,36vw,510px);position:relative;background:linear-gradient(90deg,rgba(32,28,26,.22),rgba(32,28,26,0) 70%),url('hoi%20an%205.jpg') center 45%/cover no-repeat;display:flex;align-items:center;padding:35px max(32px,calc((100% - 1330px)/2));}
+.lua-editorial-interlude{min-height:clamp(340px,36vw,510px);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:stretch;background:var(--home-linen,#E6DBCC)}
+.lua-interlude-photos{height:clamp(340px,36vw,510px);display:grid;grid-template-columns:2fr 3fr;min-width:0;min-height:0}
+.lua-interlude-photos img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:cover}
+.lua-interlude-photos img:first-child{object-position:50% 75%}
+.lua-interlude-photos img:last-child{object-position:55% 62%}
+.lua-editorial-interlude .lua-interlude-panel{align-self:center;justify-self:center;width:100%}
 .lua-interlude-panel{background:#E6DBCC;max-width:490px;padding:clamp(29px,3.5vw,53px);color:#403731}
 .lua-interlude-eyebrow{font:500 .65rem 'Jost',sans-serif;letter-spacing:.15em;color:#927861}
 .lua-interlude-panel h2{font:400 clamp(2.3rem,3.15vw,3.8rem)/1.03 'Spectral',Georgia,serif!important;color:#403731!important;margin:16px 0}
@@ -1244,7 +1249,8 @@ body{color:var(--lua-heading-ink)!important}
  .lua-approach-grid{gap:16px}
  .lua-approach-steps{grid-template-columns:1fr;gap:12px}
  .lua-approach-step{min-height:auto;padding:25px 24px}
- .lua-editorial-interlude{height:auto;min-height:420px;padding:30px 22px;background-position:58% center}
+ .lua-editorial-interlude{min-height:0;grid-template-columns:minmax(0,1fr)}
+ .lua-interlude-photos{height:clamp(200px,58vw,340px);grid-row:1}
  .lua-interlude-panel{padding:29px;max-width:390px}
  .lua-best .lua-best-editorial-grid{grid-template-columns:1fr!important;gap:16px!important}
  .lua-best .lua-best-editorial-grid .lua-best-card:first-child{grid-column:auto!important;grid-template-columns:1fr!important}
@@ -1958,7 +1964,6 @@ html body .lua-philosophy-stories .lua-stories-item img{filter:saturate(.85)!imp
 html body .lua-featured{background:#FAF9F5!important;padding:100px 0 110px!important}
 html body .lua-featured .lua-featured-heading h2{font:400 clamp(48px,5.1vw,75px)/1.05 'Spectral',Georgia,serif!important}
 html body .lua-featured .lua-feature{border-radius:0!important}
-html body .lua-editorial-interlude{filter:saturate(.78)!important}
 html body .lua-how-split{background:#F8F6F1!important}
 .lua-foray-journal{background:#E5DED4;padding:105px 0 120px}
 .lua-foray-wrap{width:min(1220px,calc(100% - 72px));margin:auto}
@@ -3689,6 +3694,10 @@ html body > header.header.lua-compact-header a.logo img.lua-mark.lua-wellness-wo
 </section>
 <aside class="lua-editorial-interlude" aria-labelledby="lua-featured-article">
  <div class="lua-interlude-panel"><span class="lua-interlude-eyebrow">THE LÚA JOURNAL</span><h2 id="lua-featured-article" style="font-size:clamp(23px,2.2vw,31px)!important">Handmade Souvenirs in <em>Hoi An</em></h2><p>From lanterns to hand-stitched keepsakes, explore the crafts and makers behind some of Hoi An’s most memorable finds.</p><a href="blog-post.html?id=183">Read the story <span aria-hidden="true">↗</span></a></div>
+ <div class="lua-interlude-photos">
+  <img src="assets/journal/hoi-an-lua-sign.webp" alt="Lúa Travel sign outside a shop in Hoi An" width="1536" height="2048" loading="lazy">
+  <img src="assets/journal/hoi-an-lua-brochures.webp" alt="Lúa Travel brochures displayed on a wooden bench" width="2048" height="1536" loading="lazy">
+ </div>
 </aside>
 <section id="how" class="lua-planning" data-custom-heading-sizes aria-labelledby="lua-planning-title">
  <div class="lua-planning-inner">
