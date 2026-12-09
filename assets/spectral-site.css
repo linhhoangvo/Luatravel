@@ -226,13 +226,13 @@ html body .lua-hero-secondary {
   display:inline-flex; align-items:center; min-height:44px;
   color:#fffdf7!important; font-size:var(--lua-control); text-decoration:underline; text-underline-offset:5px;
 }
-html body main#home section.lua-philosophy-stories > .lua-stories-intro {
+html body main#home section#lua-philosophy > .lua-stories-intro {
   background:linear-gradient(#172c23db,#172c23db),url("hotel-galleries/namia-river-retreat/01.jpg") center 42%/cover no-repeat!important;
 }
-html body main#home section.lua-philosophy-stories > .lua-stories-intro > :is(p,h2,.lua-stories-eyebrow,.lua-stories-link) {
+html body main#home section#lua-philosophy > .lua-stories-intro > :is(p,h2,.lua-stories-eyebrow,.lua-stories-link,h2 em) {
   color:#fffdf7!important; text-shadow:none!important;
 }
-html body main#home section.lua-philosophy-stories > .lua-stories-intro > p {
+html body main#home section#lua-philosophy > .lua-stories-intro > p {
   font-size:clamp(18px,1.65vw,22px)!important; font-style:normal!important; line-height:1.65!important;
 }
 html body main#home section.lua-philosophy-stories .lua-stories-link {
