@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Travel Journal | Lúa Wellness Travel</title><script src="assets/blog-archive.js?v=20261209-filters" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Travel Journal | Lúa Wellness Travel</title><script src="assets/blog-archive.js?v=20261209-ninh-binh" defer></script></head>
 <body><main><h1>Lúa Wellness Travel Journal</h1><p id="moved">Find this story in the <a href="blogs.html">Travel Journal</a>.</p></main><script>
 document.addEventListener('DOMContentLoaded',()=>{
  const id=Number(new URLSearchParams(location.search).get('id'));
  const featured='journal-what-to-buy-in-hoi-an-handmade-souvenirs-and-local-crafts.html';
- const article=id===183 ? {url:featured} : window.LUA_BLOG_ARCHIVE?.find(entry=>entry.id===id);
+ const legacyIds={183:featured,121:'journal-ninh-binh-travel-guide-trang-an-tam-coc-and-two-day-plans.html'};
+ const url=legacyIds[id];
+ const article=window.LUA_BLOG_ARCHIVE?.find(entry=>url ? entry.url===url : entry.id===id) || (url ? {url,title:'Travel Journal article'} : null);
  if(!article)return;
  const destination=new URL(article.url,location.href);
  destination.hash=location.hash;

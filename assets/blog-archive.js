@@ -592,7 +592,7 @@ window.LUA_BLOG_ARCHIVE=[
   },
   {
     "id": 144,
-    "title": "Ninh Binh Travel Guide: Trang An, Tam Coc and Two-Day Plans",
+    "title": "Ninh Binh Travel Guide: Trang An, Tam Coc & Two Days",
     "date": "25 Jul 2026",
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-ninh-binh-travel-guide-trang-an-tam-coc-and-two-day-plans.html",
@@ -601,7 +601,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Compare Trang An and Tam Coc and see how to combine Ninh Binh’s boat routes, viewpoints and temples in two days.",
+    "excerpt": "Plan one or two days in Ninh Binh with a comparison of Trang An and Tam Coc, ticket prices, countryside hotels and routes from Hanoi.",
     "published": "2026-07-25",
     "updated": "2026-12-09"
   },
@@ -695,21 +695,6 @@ window.LUA_BLOG_ARCHIVE=[
     ],
     "excerpt": "Compare Hoi An boutique hotels and wellness resorts by location, spa facilities and how you want to spend your days.",
     "published": "2026-07-11",
-    "updated": "2026-12-09"
-  },
-  {
-    "id": 121,
-    "title": "Ninh Binh Attractions: What to Combine in One or Two Days",
-    "date": "6 Apr 2026",
-    "author": "Thao Phuong",
-    "url": "journal-ninh-binh-attractions-what-to-combine-in-one-or-two-days.html",
-    "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads//Blogs/10-Most-beautiful-places-in-Ninh-Binh-you-should-not-miss.webp",
-    "categories": [
-      "Northern Vietnam"
-    ],
-    "excerpt": "Decide which Ninh Binh sights to combine in one or two days, with options for a slower nature-focused visit.",
-    "published": "2026-04-06",
     "updated": "2026-12-09"
   },
   {

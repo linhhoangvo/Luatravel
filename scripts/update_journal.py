@@ -15,6 +15,10 @@ SITE_ORIGIN = "https://luawellnesstravel.com"
 PAGES_ORIGIN = "https://linhhoangvo.github.io/Luatravel"
 BRAND = "Lúa Wellness Travel"
 JOURNAL = "Travel Journal"
+REDIRECTS = {
+    "journal-ninh-binh-attractions-what-to-combine-in-one-or-two-days.html":
+        "journal-ninh-binh-travel-guide-trang-an-tam-coc-and-two-day-plans.html",
+}
 TOPICS = (
     "Hoi An & Central", "Northern Vietnam", "Southern & Beaches", "Wellness",
     "Honeymoon & Couples", "Planning & Practical", "Food & Culture",
@@ -60,14 +64,13 @@ POSTS = {
     148: ((2,), "Plan a Nha Trang stay around city beaches, island boat trips and the right area for your hotel."),
     147: ((0, 2), "Plan two days in Da Nang with beach time, city sights and ideas for nearby day trips."),
     146: ((1,), "Plan a Ha Giang mountain road trip with advice on the route, transport and where to allow more time."),
-    144: ((1,), "Compare Trang An and Tam Coc and see how to combine Ninh Binh’s boat routes, viewpoints and temples in two days."),
+    144: ((1,), "Plan one or two days in Ninh Binh with a comparison of Trang An and Tam Coc, ticket prices, countryside hotels and routes from Hanoi."),
     143: ((1,), "Plan your first two days in Hanoi around the Old Quarter, cultural sights and time to explore on foot."),
     142: ((1,), "Compare overnight cruises in Ha Long, Lan Ha and Bai Tu Long by route, activities and time on the water."),
     140: ((0,), "Find the right Hoi An base by comparing the Ancient Town, riverside hotels and beach stays."),
     133: ((1, 5), "Compare luxury Ha Long Bay cruises by cabin, boat size, route and what the fare includes."),
     128: ((4,), "Explore Vietnam honeymoon routes that balance time together, private experiences and a slower beach stay."),
     127: ((3, 0), "Compare Hoi An boutique hotels and wellness resorts by location, spa facilities and how you want to spend your days."),
-    121: ((1,), "Decide which Ninh Binh sights to combine in one or two days, with options for a slower nature-focused visit."),
     119: ((3,), "Compare Vietnam wellness resorts by spa facilities, programme inclusions and what is worth paying for."),
     120: ((0, 5), "Plan a first Hoi An visit with time for the Ancient Town, the countryside and the beach."),
     118: ((3, 0), "Plan a slower Hoi An stay with a tea stop, a spa visit and easy countryside outings."),
@@ -208,7 +211,7 @@ def refresh_article(entry, labels, description, by_path):
     source = re.sub(r'(<a class="rel-card" href="([^"]+)"><small>)[^<]*</small>',
                     lambda m: m[1] + escape(by_path[m[2]][0]) + "</small>" if m[2] in by_path else m[0], source)
     source, faq_graph = faq(source, path)
-    article.update({"@type": "Article", "description": description, "image": image, "url": absolute(path),
+    article.update({"@type": "Article", "headline": entry["title"], "description": description, "image": image, "url": absolute(path),
                     "mainEntityOfPage": absolute(path), "dateModified": updated,
                     "publisher": {"@type": "Organization", "name": BRAND, "url": absolute("")}})
     graph = [article, breadcrumbs(path, entry["title"])]
@@ -246,6 +249,8 @@ def refresh_guide(path, guide):
 def refresh_sitemap(paths):
     source = read("sitemap.xml")
     source = re.sub(r"<loc>(.*?)</loc>", lambda m: f"<loc>{escape(launch_url(unescape(m[1])))}</loc>", source)
+    for redirect in REDIRECTS:
+        source = re.sub(r'^  <url><loc>' + re.escape(absolute(redirect)) + r'</loc>(?:<lastmod>[^<]+</lastmod>)?</url>\n', "", source, flags=re.M)
     existing = set(re.findall(r"<loc>(.*?)</loc>", source))
     missing = [absolute(path) for path in paths if absolute(path) not in existing]
     source = source.replace("</urlset>", "".join(f"  <url><loc>{escape(url)}</loc></url>\n" for url in missing) + "</urlset>")
@@ -256,7 +261,7 @@ def refresh_sitemap(paths):
 def main():
     archive = [entry for entry in load_archive() if "id" in entry]
     assert set(POSTS) == {entry["id"] for entry in archive}
-    assert {path.name for path in ROOT.glob("journal-*.html")} == {entry["url"] for entry in archive}
+    assert {path.name for path in ROOT.glob("journal-*.html")} - REDIRECTS.keys() == {entry["url"] for entry in archive}
     by_path = {entry["url"]: categories(POSTS[entry["id"]][0]) for entry in archive}
     for entry in archive:
         refresh_article(entry, by_path[entry["url"]], POSTS[entry["id"]][1], by_path)
@@ -266,6 +271,20 @@ def main():
     description = "Explore Vietnam travel guides and stories from Lúa Wellness Travel, from local food and culture to wellness escapes and private journeys."
     write("blogs.html", update_head(source, "blogs.html", JOURNAL + " | " + BRAND, description,
                                    archive[0]["image"], [breadcrumbs("blogs.html", JOURNAL)], "website"))
+    for old_path, new_path in REDIRECTS.items():
+        write(old_path, f'''<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Moved to the Ninh Binh Travel Guide</title>
+  <link rel="canonical" href="{escape(absolute(new_path))}">
+  <meta http-equiv="refresh" content="0; url={escape(new_path)}">
+</head>
+<body>
+  <p>This article has moved to the <a href="{escape(new_path)}">Ninh Binh Travel Guide</a>.</p>
+</body>
+</html>
+''')
     refresh_sitemap(["blogs.html", *(entry["url"] for entry in archive)])
 
 
