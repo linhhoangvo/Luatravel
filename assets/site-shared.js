@@ -1,7 +1,21 @@
 /* Shared Lua navigation, footer links and media behaviour. Loaded on static GitHub Pages. */
 (()=>{'use strict';
-const eventsHref='weddings-private-events.html';
-const eventsLabel='Weddings & Private Events';
+const eventsHref="weddings-private-events.html";
+const assetRoot = new URL('../', document.currentScript.src);
+const scenicFallback = new URL('ninh%20binh.jpg', assetRoot).href;
+const regionalCovers = [
+  [/hoi-an|thanh-ha|cam-thanh|thu-bon|calligraphy/, 'hoi an 5.jpg', 'Historic streets in Hoi An'],
+  [/ha-long|halong|bai-tu-long/, 'Ha Long Bay hero mới.jpg', 'Limestone islands in Ha Long Bay'],
+  [/da-nang/, 'Đà Nẵng 1.jpg', 'Da Nang coastline'],
+  [/hue|quang-tri|khe-sanh/, 'Hue.jpg', 'Heritage architecture in Hue'],
+  [/ninh-binh|trang-an/, 'ninh binh.jpg', 'Limestone landscape in Ninh Binh'],
+  [/mai-chau|pu-luong/, 'mai chau.jpg', 'Mai Chau countryside'],
+  [/sapa/, 'sapa mới.jpg', 'Rice terraces in Sapa'],
+  [/ha-giang/, 'Ha Giang.jpg', 'Mountains in Ha Giang'],
+  [/phong-nha/, 'Phong nha.jpg', 'Phong Nha landscape'],
+  [/hanoi/, 'ha noi 1.jpg', 'Hoan Kiem Lake in Hanoi'],
+];
+
 const footerMarkup=`<div class="lua-footer-inner">
 <div class="lua-footer-grid">
 <div class="lua-footer-company"><a href="index.html" aria-label="Lúa Wellness Travel homepage"><img class="lua-footer-logo lua-footer-wellness-logo" src="assets/lua-wellness-wordmark.webp" alt="Lúa Wellness Travel"></a><p class="lua-footer-address">Group 10, Son Pho 1 Block, Hoi An Dong Ward,<br>Da Nang City, Vietnam</p><a href="mailto:info@luawellnesstravel.com">info@luawellnesstravel.com</a><a href="https://wa.me/84988849593" target="_blank" rel="noopener noreferrer">Phone / WhatsApp: +84 988 849 593</a></div>
@@ -13,67 +27,27 @@ const footerMarkup=`<div class="lua-footer-inner">
 <a href="https://www.facebook.com/LuaWellnessTravel" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
 <a href="https://www.instagram.com/lua_wellness_travel" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
 <a href="https://www.linkedin.com/company/luatravel/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.1 3a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zM3.4 8.7h3.4V21H3.4zM9 8.7h3.25v1.68h.05c.46-.87 1.59-1.94 3.28-1.94 3.5 0 4.15 2.21 4.15 5.08V21h-3.4v-6.67c0-1.59-.03-3.63-2.21-3.63-2.22 0-2.56 1.73-2.56 3.52V21H9z"/></svg></a></div><span>© ${new Date().getFullYear()} Lúa Wellness Travel. All rights reserved.</span></div></div>`;
-function standardizeTitles(){
-  const selector='h1,h2,h3,h4,h5,h6,[role="heading"]';
-  const applyTitleSize=title=>{
-    if(title.closest('header, footer, nav, [data-custom-heading-sizes]'))return;
-    title.style.setProperty('font-size','22px','important');
-  };
-  document.querySelectorAll(selector).forEach(applyTitleSize);
-  new MutationObserver(records=>{
-    records.forEach(record=>{
-      record.addedNodes.forEach(node=>{
-        if(node.nodeType!==Node.ELEMENT_NODE)return;
-        if(node.matches(selector))applyTitleSize(node);
-        node.querySelectorAll(selector).forEach(applyTitleSize);
-      });
-    });
-  }).observe(document.body,{childList:true,subtree:true});
-}
 function prepare(){
-  standardizeTitles();
-  const header=document.querySelector('header');
-  const nav=header?.querySelector('nav.nav, nav.lj-nav, nav.lc-detail-nav, nav.hc-nav-group, nav#lua-page-nav');
-  if(nav&&!nav.querySelector('a[href="weddings-private-events.html"]')){
-    const link=document.createElement('a');link.href=eventsHref;link.textContent=eventsLabel;
-    if(location.pathname.endsWith('/'+eventsHref))link.setAttribute('aria-current','page');
-    const cta=nav.querySelector('.nav-cta,.hc-enquire,.lua-page-plan')||[...nav.querySelectorAll('a')].find(a=>/plan your trip|enquire/i.test(a.textContent));
-    if(cta)nav.insertBefore(link,cta);else nav.append(link);
-  }
-  if(nav && !nav.querySelector('a[href="blogs.html"]')){
-    const journal=document.createElement('a');
-    journal.href='blogs.html';
-    journal.textContent='Travel Journal';
-    journal.className='lua-journal-nav';
-    const eventsLink=nav.querySelector('a[href="weddings-private-events.html"]');
-    if(eventsLink)nav.insertBefore(journal,eventsLink);
-    else nav.append(journal);
-  }
-  const cruiseLink=nav?.querySelector('a[href="cruise.html"]');
-  const eventsLink=nav?.querySelector(`a[href="${eventsHref}"]`);
-  if(cruiseLink && eventsLink)cruiseLink.after(eventsLink);
-  // Keep navigation labels in title case, even on pages with legacy uppercase styles.
-  if(nav){
-    const labels={'destinations.html':'Destinations','tours.html':'Our Tours','hotels.html':'Hotels','cruise.html':'Cruise','about.html':'About Lúa','blogs.html':'Travel Journal',[eventsHref]:eventsLabel};
-    nav.querySelectorAll('a').forEach(link=>{
-      const label=labels[link.getAttribute('href')];
-      if(label && link.childElementCount===0)link.textContent=label;
-      if(link.childElementCount===0 && /plan your trip/i.test(link.textContent))link.textContent=link.textContent.replace(/plan your trip/i,'Plan Your Trip');
-      link.style.setProperty('text-transform','none','important');
-    });
-  }
+  const header=document.getElementById('lua-page-header');
   const pageMenu=header?.querySelector('.lua-page-menu');
-  if(pageMenu){
+  const pageNav=header?.querySelector('#lua-page-nav');
+  if(pageMenu && pageNav){
     pageMenu.hidden=false;
+    const closeMenu=()=>pageMenu.setAttribute('aria-expanded','false');
     pageMenu.addEventListener('click',()=>{
       pageMenu.setAttribute('aria-expanded',String(pageMenu.getAttribute('aria-expanded')!=='true'));
     });
+    pageNav.addEventListener('click',event=>{if(event.target.closest('a'))closeMenu()});
+    document.addEventListener('click',event=>{if(!header.contains(event.target))closeMenu()});
     header.addEventListener('keydown',event=>{
       if(event.key==='Escape'&&pageMenu.getAttribute('aria-expanded')==='true'){
-        pageMenu.setAttribute('aria-expanded','false');
+        closeMenu();
         pageMenu.focus();
       }
     });
+    const updateOffset=()=>document.documentElement.style.setProperty('--lua-header-height',header.offsetHeight+'px');
+    updateOffset();
+    new ResizeObserver(updateOffset).observe(header);
   }
   const existingFooter=document.querySelector('footer.lua-site-footer') || document.querySelector('footer');
   const footer=document.createElement('footer');
@@ -83,7 +57,7 @@ function prepare(){
   else document.body.append(footer);
   const footerStyle=document.createElement('style');
   footerStyle.textContent=`
-@font-face{font-family:Lua Footer Spectral;src:url("assets/fonts/spectral/Spectral-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Lua Footer Spectral;src:url("${new URL('assets/fonts/spectral/Spectral-Regular.ttf', assetRoot)}") format("truetype");font-weight:400;font-display:swap}
 html body footer#lua-shared-footer {
   box-sizing:border-box;display:block;width:100%;margin:0!important;border:0!important;text-align:left!important;
   background:#1d211e!important;color:#cfd4ca!important;
@@ -145,18 +119,42 @@ html body #lua-shared-footer a:hover {text-decoration:underline}
   html body #lua-shared-footer .lua-footer-company {grid-column:1/-1}
 }`;
   document.head.append(footerStyle);
-  document.querySelectorAll('main img').forEach(img=>{
-    if(!img.hasAttribute('decoding'))img.decoding='async';
-    if(!img.hasAttribute('loading')&&img.fetchPriority!=='high'&&!img.closest('.hero,.lua-showcase-hero,.lt-hero'))img.loading='lazy';
-    img.addEventListener('error',()=>{
-      if(img.classList.contains('lua-image-error')||!img.parentElement)return;
-      img.classList.add('lua-image-error');
-      const placeholder=document.createElement('span');placeholder.className='lua-img-fallback';
-      placeholder.setAttribute('role','img');placeholder.setAttribute('aria-label','Image unavailable');
-      placeholder.textContent='Image currently unavailable';
-      img.insertAdjacentElement('afterend',placeholder);
-    });
-  });
+  const handled = new WeakSet();
+  function prepareImage(img) {
+    if (handled.has(img)) return;
+    handled.add(img);
+    const heroContainer = img.closest('.hero,.lua-showcase-hero,.lt-hero');
+    const hero = img.matches('article .cover,.intro-picture img') ||
+      (heroContainer && heroContainer.querySelector('img') === img) || img.fetchPriority === 'high';
+    if (hero) {
+      img.loading = 'eager';
+      if (img.matches('article .cover')) img.fetchPriority = 'high';
+    } else {
+      img.loading = 'lazy';
+      if (!img.hasAttribute('decoding')) img.decoding = 'async';
+    }
+    const scenic = img.matches('.destination img,article .cover,.lua-feature > img,.lt-photo img');
+    const recover = () => {
+      if (!scenic || img.src === scenicFallback) return;
+      const cover = img.matches('article .cover');
+      const regional = cover && regionalCovers.find(([pattern]) => pattern.test(location.pathname));
+      const next = regional ? new URL(regional[1], assetRoot).href : scenicFallback;
+      img.removeAttribute('srcset');
+      img.dataset.placeholder = 'scenic';
+      img.alt = cover ? (regional && img.src !== next ? regional[2] : 'Limestone landscape in Vietnam') : '';
+      img.src = img.src === next ? scenicFallback : next;
+    };
+    img.addEventListener('error', recover);
+    if (img.complete && !img.naturalWidth && img.getAttribute('src')) recover();
+  }
+  document.querySelectorAll('main img').forEach(prepareImage);
+  new MutationObserver(records=>{
+    for(const record of records) for(const node of record.addedNodes){
+      if(!(node instanceof Element) || !node.closest('main'))continue;
+      if(node.matches('img'))prepareImage(node);
+      else node.querySelectorAll('img').forEach(prepareImage);
+    }
+  }).observe(document.body,{childList:true,subtree:true});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',prepare,{once:true});else prepare();
 })();
