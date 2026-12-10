@@ -934,7 +934,8 @@ html body main .lua-sw .lua-sw-intro {
   list-style: none;
 }
 .lua-ab .lua-ab-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.lua-ab :is(.lua-ab-points, .lua-ab-numbered) li { margin: 0; padding-top: 10px; border-top: 1px solid var(--lua-ab-border); }
+.lua-ab :is(.lua-ab-points, .lua-ab-numbered) li { margin: 0; padding-top: 10px; }
+.lua-ab .lua-ab-why .lua-ab-numbered li { border-top: 1px solid var(--lua-ab-border); }
 .lua-ab .lua-ab-word { display: block; color: var(--lua-ab-forest); font-size: clamp(28px, 3vw, 40px); font-weight: 400; line-height: 1.1; }
 .lua-ab :is(.lua-ab-meaning, .lua-ab-number) { display: block; color: var(--lua-ab-slate); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
 .lua-ab .lua-ab-meaning { margin: 3px 0 5px; }
@@ -950,10 +951,8 @@ html body main .lua-sw .lua-sw-intro {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   margin-top: clamp(32px, 5vw, 60px);
   padding-block: 16px;
-  border-block: 1px solid var(--lua-ab-border);
 }
 .lua-ab .lua-ab-facts > div { padding-inline: 16px; text-align: center; }
-.lua-ab .lua-ab-facts > div + div { border-inline-start: 1px solid var(--lua-ab-border); }
 #lua-ab-page .lua-ab-facts dt { font-size: clamp(22px, 2.4vw, 32px) !important; color: var(--lua-ab-forest); }
 #lua-ab-page .lua-ab-facts dd { font-size: 14px !important; color: var(--lua-ab-secondary); }
 
@@ -1008,8 +1007,6 @@ html body main .lua-sw .lua-sw-intro {
   .lua-ab :is(.lua-ab-care-grid, .lua-ab-team-grid, .lua-ab-points, .lua-ab-review-grid) { grid-template-columns: minmax(0, 1fr); }
   .lua-ab .lua-ab-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0; }
   .lua-ab .lua-ab-facts > div { padding: 10px 8px; }
-  .lua-ab .lua-ab-facts > div:nth-child(odd) { border-inline-start: 0; }
-  .lua-ab .lua-ab-facts > div:nth-child(n+3) { border-top: 1px solid var(--lua-ab-border); }
 }
 </style>
 </head><body><header id="lua-page-header">
