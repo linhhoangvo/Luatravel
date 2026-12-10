@@ -939,10 +939,6 @@ html body main .lua-sw .lua-sw-intro {
 .lua-ab .lua-ab-meaning { margin: 3px 0 5px; }
 .lua-ab .lua-ab-number { margin-bottom: 4px; }
 .lua-ab .lua-ab-numbered h3 { margin-bottom: 5px; }
-.lua-ab .lua-ab-care-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-@media (min-width: 1001px) {
-  .lua-ab .lua-ab-care-grid:has(> li:nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 
 .lua-ab .lua-ab-facts {
   display: grid;
@@ -1013,7 +1009,7 @@ html body main .lua-sw .lua-sw-intro {
   .lua-ab .lua-ab-hero-photo img { position: absolute; inset: 0; }
   .lua-ab .lua-ab-hero-photo::after { display: none; }
   .lua-ab .lua-ab-hero-copy { width: auto; max-width: 52ch; }
-  .lua-ab .lua-ab-team-grid, .lua-ab .lua-ab-care-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lua-ab .lua-ab-team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
   #lua-ab-page .lua-ab-hero-copy p { --lua-body-text: 13px; }
@@ -1026,7 +1022,7 @@ html body main .lua-sw .lua-sw-intro {
 @media (max-width: 560px) {
   .lua-ab .lua-ab-container { width: calc(100% - 40px); }
   .lua-ab .lua-ab-hero-photo { aspect-ratio: 3 / 2; }
-  .lua-ab :is(.lua-ab-care-grid, .lua-ab-team-grid, .lua-ab-points, .lua-ab-review-grid) { grid-template-columns: minmax(0, 1fr); }
+  .lua-ab :is(.lua-ab-team-grid, .lua-ab-points, .lua-ab-review-grid) { grid-template-columns: minmax(0, 1fr); }
   .lua-ab .lua-ab-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0; }
   .lua-ab .lua-ab-facts > div { padding: 10px 8px; }
 }
@@ -1123,8 +1119,9 @@ html body main .lua-sw .lua-sw-intro {
         <ol class="lua-ab-numbered">
           <li><span class="lua-ab-number" aria-hidden="true">01</span><h3>Private by design</h3><p>We plan around who is travelling, what you want to see and how much you want to do each day. A honeymoon and a first visit to Vietnam can call for very different routes.</p></li>
           <li><span class="lua-ab-number" aria-hidden="true">02</span><h3>Guides, vehicles and meals included</h3><p>We choose guides who know the places you visit, comfortable vehicles for time on the road and meals that give you a taste of the region.</p></li>
-          <li><span class="lua-ab-number" aria-hidden="true">03</span><h3>Local knowledge, local support</h3><p>Our Hoi An team works with local guides and hosts to plan visits that respect the communities welcoming you. We coordinate the details on the ground for guests and travel agents.</p></li>
-          <li><span class="lua-ab-number" aria-hidden="true">04</span><h3>Licensed and accountable</h3><p>We are operated by Pacific World Co. and hold a Vietnam inbound tour operator licence, so guests and travel agents know exactly who is responsible on the ground.</p></li>
+          <li><span class="lua-ab-number" aria-hidden="true">03</span><h3>Local knowledge, local support</h3><p>Our Hoi An team coordinates trips with Vietnamese guides, drivers, family-run restaurants and craft workshops. We arrange village and homestay visits in small groups, on our hosts’ terms, so more of what guests spend stays in the communities they visit.</p></li>
+          <li><span class="lua-ab-number" aria-hidden="true">04</span><h3>Slower travel, lighter footprint</h3><p>Rosie’s sustainable tourism studies at Monash University shape how we plan. We favour longer stays and fewer flights and transfers, provide refillable water on every tour and avoid single-use plastic where we can.</p></li>
+          <li><span class="lua-ab-number" aria-hidden="true">05</span><h3>Licensed and accountable</h3><p>We are operated by Pacific World Co. and hold a Vietnam inbound tour operator licence, so guests and travel agents know exactly who is responsible on the ground.</p></li>
         </ol>
       </div>
       <figure class="lua-ab-photo lua-ab-why-photo">
@@ -1138,20 +1135,6 @@ html body main .lua-sw .lua-sw-intro {
       <div><dt>Licensed</dt><dd>Vietnam inbound operator</dd></div>
       <div><dt>Hoi An</dt><dd>Where we’re based</dd></div>
     </dl>
-  </div>
-</section>
-
-<section class="lua-ab-section" aria-labelledby="lua-ab-care">
-  <div class="lua-ab-container">
-    <span class="lua-ab-eyebrow">RESPONSIBLE TRAVEL</span>
-<h2 id="lua-ab-care">Travelling with care</h2>
-    <p class="lua-ab-lead">Rosie studied sustainable tourism at Monash University, and it shapes how we plan. Slow travel is lighter travel: fewer transfers, longer stays and more time with the people who live here.</p>
-    <ol class="lua-ab-numbered lua-ab-care-grid">
-      <li><span class="lua-ab-number" aria-hidden="true">01</span><h3>Local first</h3><p>We work with Vietnamese guides, drivers, family-run restaurants and craft workshops, so more of what you spend stays in the communities you visit.</p></li>
-      <li><span class="lua-ab-number" aria-hidden="true">02</span><h3>Respectful encounters</h3><p>Village and homestay visits are arranged with our hosts, in small groups, on their terms.</p></li>
-      <li><span class="lua-ab-number" aria-hidden="true">03</span><h3>Lighter footprint</h3><p>Fewer flights and transfers, refillable water on every tour, and no single-use plastic where we can avoid it.</p></li>
-      <!-- <li><span class="lua-ab-number" aria-hidden="true">04</span><h3>Giving back</h3><p>[NAMED COMMUNITY PROJECT WE SUPPORT — delete this point if none]</p></li> -->
-    </ol>
   </div>
 </section>
 
