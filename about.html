@@ -935,7 +935,7 @@ html body main .lua-sw .lua-sw-intro {
 .lua-ab .lua-ab-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .lua-ab :is(.lua-ab-points, .lua-ab-numbered) li { margin: 0; padding-top: 10px; }
 .lua-ab .lua-ab-why .lua-ab-numbered li { border-top: 1px solid var(--lua-ab-border); }
-.lua-ab .lua-ab-word { display: block; color: var(--lua-ab-forest); font-size: var(--lua-section-title); font-weight: 400; line-height: 1.1; }
+.lua-ab .lua-ab-word { display: block; color: var(--lua-ab-forest); font-size: clamp(19px, 1.8vw, 25px); font-weight: 400; line-height: 1.1; }
 .lua-ab :is(.lua-ab-meaning, .lua-ab-number) { display: block; color: var(--lua-ab-slate); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
 .lua-ab .lua-ab-meaning { margin: 3px 0 5px; }
 .lua-ab .lua-ab-number { margin-bottom: 4px; }
@@ -1060,10 +1060,7 @@ html body main .lua-sw .lua-sw-intro {
   </section>
   <section class="lua-ab-container lua-ab-split lua-ab-wellness" id="wellness" aria-labelledby="lua-ab-wellness">
     <figure class="lua-ab-photo lua-ab-wellness-photo">
-      <!-- Fill the path, alt text and intrinsic dimensions, then remove the template tags. -->
-      <template>
-        <img src="[WELLNESS PHOTO PATH]" alt="[DESCRIBE THE WELLNESS PHOTO IN CONTEXT]" width="800" height="1000" loading="lazy">
-      </template>
+      <img src="mai%20chau.jpg" alt="Golden rice terraces and village houses beneath misty hills in Vietnam" width="1199" height="694" loading="lazy" decoding="async">
     </figure>
     <div>
       <span class="lua-ab-eyebrow">WELLNESS</span>
