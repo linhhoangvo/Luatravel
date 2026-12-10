@@ -3612,6 +3612,69 @@ html body > header.header.lua-compact-header a.logo img.lua-mark.lua-wellness-wo
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","@id":"https://linhhoangvo.github.io/Luatravel/#lua-travel","url":"https://linhhoangvo.github.io/Luatravel/","name":"Lua Wellness Travel","legalName":"Pacific World Company Limited","logo":"https://linhhoangvo.github.io/Luatravel/assets/lua-wellness-wordmark.webp","telephone":"+84988849593","email":"info@luawellnesstravel.com","address":{"@type":"PostalAddress","streetAddress":"Group 10, Son Pho 1 Block, Hoi An Dong Ward","addressLocality":"Da Nang City","addressCountry":"VN"},"identifier":{"@type":"PropertyValue","name":"Vietnam inbound international tour operator licence","value":"48-0548/2026/CDLQGVN-GP LHQT"},"sameAs":["https://www.facebook.com/LuaWellnessTravel","https://www.instagram.com/lua_wellness_travel/","https://www.linkedin.com/company/luatravel/"]}</script>
+<style id="lua-home-guest-reviews">
+.lua-guest-reviews {
+  padding: clamp(52px, 7vw, 104px) 20px;
+  background: #eeeee7;
+  color: #182c27;
+}
+.lua-guest-reviews-inner { max-width: 1080px; margin-inline: auto; }
+.lua-guest-reviews #guest-reviews { margin: 0 0 clamp(24px, 4vw, 44px); text-align: center; }
+.lua-guest-reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 24px);
+}
+.lua-guest-review {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: clamp(24px, 4vw, 48px);
+  border: 1px solid #d9d7ca;
+  background: #fffdf7;
+}
+.lua-guest-review-mark {
+  color: #897145;
+  font: 60px/.75 Georgia, serif;
+}
+.lua-guest-review blockquote { margin: 8px 0 24px; padding: 0; border: 0; }
+.lua-guest-review blockquote p {
+  margin: 0;
+  color: #182c27;
+  font-size: clamp(20px, 2.35vw, 30px);
+  line-height: 1.4;
+}
+.lua-guest-review figcaption {
+  display: grid;
+  gap: 4px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid #d9d7ca;
+  color: #455650;
+  font: 400 .875rem/1.5 "DM Sans", sans-serif;
+}
+.lua-guest-review figcaption strong { color: #182c27; }
+.lua-guest-review-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lua-guest-review-links a {
+  display: inline-block;
+  padding: 8px 0;
+  color: #253e33;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.lua-guest-review-links a:focus-visible { outline: 2px solid #253e33; outline-offset: 4px; }
+@media (max-width: 640px) {
+  .lua-guest-reviews-grid { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
 </head>
 <body>
 
@@ -3715,13 +3778,34 @@ html body > header.header.lua-compact-header a.logo img.lua-mark.lua-wellness-wo
 <section class="lua-foray-notes" aria-labelledby="lua-foray-notes-title">
  <div class="lua-foray-notes-inner"><span>LET VIETNAM INSPIRE YOU</span><h2 id="lua-foray-notes-title" style="font-size:clamp(23px,2.2vw,31px)!important">A journey begins with <em>curiosity.</em></h2><p>Stories of extraordinary places, thoughtful journeys and the beauty of travelling slowly.</p><a href="mailto:info@luawellnesstravel.com?subject=Please%20send%20me%20L%C3%BAa%20travel%20notes">Request our travel notes ↗</a></div>
 </section>
-<section class="section" aria-labelledby="guest-reviews"><div class="container">
-  <h2 id="guest-reviews">Guest reviews</h2>
-  <blockquote><p>“Van made us feel so welcome as she took us through the tour.”</p><p>— Saskia M, Tra Nhieu Eco Village Tour, July 2024</p></blockquote>
-  <blockquote><p>“Itinerary was well planned and food provided was good.”</p><p>— houndy11, private Hoi An tour, December 2023</p></blockquote>
-  <p><a href="https://www.tripadvisor.com/Attraction_Review-g298082-d24797445-Reviews-Lua_Wellness_Retreats-Hoi_An_Quang_Nam_Province.html">Read the original Tripadvisor reviews for Lua Wellness Retreats</a></p>
-  <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Lua+Wellness+Travel&amp;query_place_id=ChIJE-j_SaUNQjER-f7eOy4G0bc">Read guest reviews on Google Maps</a> · <a href="https://hoianlocal.com/business/lua-wellness-travel/">See our Hoi An Local feature</a></p>
-</div></section>
+<section class="lua-guest-reviews" aria-labelledby="guest-reviews">
+  <div class="lua-guest-reviews-inner">
+    <h2 id="guest-reviews">Guest reviews</h2>
+    <div class="lua-guest-reviews-grid">
+      <figure class="lua-guest-review">
+        <span class="lua-guest-review-mark" aria-hidden="true">“</span>
+        <blockquote><p>Van made us feel so welcome as she took us through the tour.</p></blockquote>
+        <figcaption>
+          <strong>Saskia M</strong>
+          <span>Tra Nhieu Eco Village Tour · <time datetime="2024-07">July 2024</time></span>
+        </figcaption>
+      </figure>
+      <figure class="lua-guest-review">
+        <span class="lua-guest-review-mark" aria-hidden="true">“</span>
+        <blockquote><p>Itinerary was well planned and food provided was good.</p></blockquote>
+        <figcaption>
+          <strong>houndy11</strong>
+          <span>Private Hoi An tour · <time datetime="2023-12">December 2023</time></span>
+        </figcaption>
+      </figure>
+    </div>
+    <ul class="lua-guest-review-links">
+      <li><a href="https://www.tripadvisor.com/Attraction_Review-g298082-d24797445-Reviews-Lua_Wellness_Retreats-Hoi_An_Quang_Nam_Province.html">Tripadvisor reviews <span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Lua+Wellness+Travel&amp;query_place_id=ChIJE-j_SaUNQjER-f7eOy4G0bc">Google Maps reviews <span aria-hidden="true">↗</span></a></li>
+      <li><a href="https://hoianlocal.com/business/lua-wellness-travel/">Hoi An Local feature <span aria-hidden="true">↗</span></a></li>
+    </ul>
+  </div>
+</section>
 </main>
 <footer class="footer lua-site-footer"><div class="lua-footer-inner">
 <div class="lua-footer-grid">
