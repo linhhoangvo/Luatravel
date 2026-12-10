@@ -537,6 +537,7 @@ html body main h4{font-family:"Cormorant Garamond",Georgia,serif}
     },
     {
       "@type": "TravelAgency",
+      "foundingDate": "2022-03",
       "@id": "https://luawellnesstravel.com/#lua-travel",
       "url": "https://luawellnesstravel.com/",
       "name": "Lua Wellness Travel",
@@ -765,17 +766,24 @@ html body main .lua-sw .lua-sw-intro {
   padding: 14px 0 0;
 }
 
-.lua-sw .lua-sw-points svg {
+.lua-sw .lua-sw-word {
   display: block;
-  margin-bottom: 7px;
+  margin-bottom: 2px;
   color: var(--lua-sw-forest);
+  font-family: "Lua Spectral", Georgia, serif;
+  font-size: clamp(27px, 3vw, 40px);
+  font-weight: 400;
+  line-height: 1.1;
 }
 
-.lua-sw .lua-sw-points strong {
+.lua-sw .lua-sw-meaning {
   display: block;
-  margin-bottom: 3px;
-  color: var(--lua-sw-ink);
-  font-weight: 700;
+  margin-bottom: 5px;
+  color: var(--lua-sw-slate);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
 }
 
 @media (max-width: 820px) {
@@ -824,10 +832,9 @@ html body main .lua-sw .lua-sw-intro {
     </div>
     <div class="lua-sw-copy">
         <p><strong>Lúa</strong> means “rice” in Vietnamese. We chose the name for its place in daily life, from the fields that shape the landscape to the meals people share.</p>
-        <p>Rosie Hoa Duong began her career as a local guide. She founded Lua Wellness Travel to share Vietnam at a pace that leaves time for the people, food and places that make each region distinct.</p>
+        <p>Rosie Hoa Duong began her career as a local guide and founded Lua Wellness Travel in Hoi An in 2022 to share Vietnam at a pace that leaves time for the people, food and places that make each region distinct.</p>
         <p>Based in Hoi An, our team plans private journeys across Vietnam for couples, honeymooners, small groups of friends and travellers who want more time to rest and explore. We also work with travel agents who need a Vietnam ground partner.</p>
-        <!-- [Founding year of Lua Wellness Travel, if confirmed] -->
-    </div>
+      </div>
   </section>
 
   <section class="wrap lua-sw-row lua-sw-wellness" id="wellness" aria-labelledby="lua-sw-wellness-heading">
@@ -842,43 +849,27 @@ html body main .lua-sw .lua-sw-intro {
     <div>
       <span class="eyebrow lua-sw-eyebrow">WELLNESS</span>
       <h2 id="lua-sw-wellness-heading">What wellness means at Lúa</h2>
-      <p class="lua-sw-intro">Wellness begins with the pace of the trip, not a spa menu.</p>
+      <p class="lua-sw-intro">In Vietnamese, a single accent changes the meaning of a word. Our name holds four ideas that shape every journey.</p>
       <ul class="lua-sw-points">
         <li>
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
-               stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
-          </svg>
-          <strong>Unhurried pace</strong>
-          <p>Longer stays in one place and afternoons left free.</p>
+          <strong class="lua-sw-word" lang="vi">Lúa</strong>
+          <span class="lua-sw-meaning">Rice</span>
+          <p>Nourishment and new energy, from shared meals to quiet walks through the fields.</p>
         </li>
         <li>
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
-               stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <path d="M3 13h18a9 9 0 0 1-18 0ZM9 9c-2-2 2-3 0-5m5 5c-2-2 2-3 0-5"/>
-          </svg>
-          <strong>Good food</strong>
-          <p>Meals chosen by our team to give you a taste of each region.</p>
+          <strong class="lua-sw-word" lang="vi">Lụa</strong>
+          <span class="lua-sw-meaning">Silk</span>
+          <p>Softness and comfort: calm stays, spa time and days that never feel rushed.</p>
         </li>
         <li>
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
-               stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <circle cx="13.5" cy="4" r="1.5"/><path d="m7 10 4-2 3 4h4m-7-4-2 7-4 5m4-5 5 1 2 4"/>
-          </svg>
-          <strong>Gentle movement</strong>
-          <p>Quiet morning walks and easy cycling before the day warms up.</p>
+          <strong class="lua-sw-word" lang="vi">Lửa</strong>
+          <span class="lua-sw-meaning">Fire</span>
+          <p>Warmth and spark: activities and encounters that leave you feeling more alive.</p>
         </li>
         <li>
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
-               stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <path d="M20.5 15A8.5 8.5 0 0 1 9 3.5 8.5 8.5 0 1 0 20.5 15Z"/>
-          </svg>
-          <strong>Time to rest</strong>
-          <p>A spa stay or retreat, worked in around the places you want to see.</p>
+          <strong class="lua-sw-word" lang="vi">Lựa chọn</strong>
+          <span class="lua-sw-meaning">Choice</span>
+          <p>Your trip, your pace. You choose how much to see, and when to simply rest.</p>
         </li>
       </ul>
     </div>
