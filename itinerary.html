@@ -788,6 +788,18 @@ const eventProgrammes={
       [
         "hoi%20an%205.jpg",
         "Hội An Ancient Town"
+      ],
+      [
+        "assets/team-retreat-oxalis-outdoor-challenge.webp",
+        "Outdoor team challenge in Tú Làn · Oxalis Adventure"
+      ],
+      [
+        "assets/team-retreat-oxalis-river-paddling.webp",
+        "Team paddling together in Tú Làn · Oxalis Adventure"
+      ],
+      [
+        "assets/team-retreat-oxalis-cave-swimming.webp",
+        "Group cave swim in Tú Làn · Oxalis Adventure"
       ]
     ],
     "highlights": [
@@ -2196,6 +2208,12 @@ const gallery=document.querySelector('#lt-gallery');
 gallery.classList.remove('lt-gallery-two','lt-gallery-single','lt-interactive-gallery');
 gallery.classList.add('lt-photo-grid');
 gallery.innerHTML=galleryItems.map(photo=>itineraryPhoto(photo,'lt-photo-tile')).join('');
+if(selected==='hoi-an-countryside-team-retreat'){
+ const credit=document.createElement('p');
+ credit.className='lt-note';
+ credit.innerHTML='The outdoor challenge, paddling and cave swimming photos show adventure retreat inspiration from Tú Làn, Quảng Bình. Photos by <a href="https://oxalisadventure.com/team-building/">Oxalis Adventure</a>.';
+ gallery.after(credit);
+}
 if(showVeteranPhotos||isDalat||isPuLuong){
   const credits=document.createElement('details');
   credits.className='lt-photo-credit';
