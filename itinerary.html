@@ -788,6 +788,26 @@ const eventProgrammes={
       [
         "hoi%20an%205.jpg",
         "Hội An Ancient Town"
+      ],
+      [
+        "https://statics.vinpearl.com/Team-building-at-Vinpearl-Resort-Golf-Nam-Hoi-An_1740490186.jpg",
+        "Team building at Vinpearl Resort & Golf Nam Hội An · Vinpearl"
+      ],
+      [
+        "https://statics.vinpearl.com/Da-Nang-offers-unforgettable-team-building-in-vietnam_1740490077.jpg",
+        "Team-building inspiration in Đà Nẵng · Vinpearl"
+      ],
+      [
+        "https://exotic.vn/wp-content/uploads/2024/11/team-building-phu-yen-8-1-1400x788.jpeg",
+        "Outdoor team retreat inspiration in Phú Yên · Exotic Vietnam"
+      ],
+      [
+        "https://exotic.vn/wp-content/uploads/2024/11/team-building-phu-yen-7-1-1400x788.jpeg",
+        "Group activity inspiration in Phú Yên · Exotic Vietnam"
+      ],
+      [
+        "https://exotic.vn/wp-content/uploads/2024/09/team-building-tai-ho-tram-6-1-1400x788.jpeg",
+        "Team-building inspiration in Hồ Tràm · Exotic Vietnam"
       ]
     ],
     "highlights": [
@@ -819,7 +839,33 @@ const eventProgrammes={
       "source": "https://pacificworldtravel.com/wellness-team-retreats.html",
       "label": "Explore wellness and team retreats at Pacific World Travel",
       "options": []
-    }
+    },
+    "retreatStyles": [
+      [
+        "Strategy and leadership offsite",
+        "Set aside time for planning, breakout groups and decisions, with a quiet meeting room and a shared dinner."
+      ],
+      [
+        "Countryside and culture",
+        "Cook together in Trà Quế, explore Trà Nhiêu by bicycle or boat, or spend time with local makers."
+      ],
+      [
+        "Wellness and reset",
+        "Build in optional yoga, gentle walks, nourishing meals and free time between team sessions."
+      ],
+      [
+        "Beach and outdoor team building",
+        "Use small-group relays, beach games or a countryside challenge, with options matched to the group’s mobility and comfort."
+      ],
+      [
+        "Creative collaboration",
+        "Work in teams on a cooking, craft or problem-solving challenge, then share what each group made or learned."
+      ],
+      [
+        "Incentive and celebration",
+        "Bring the team together with a private dinner, an awards evening or a coastal outing, depending on the venue and group size."
+      ]
+    ]
   },
   "da-nang-mice": {
     "title": "Đà Nẵng Meetings & MICE",
@@ -2064,6 +2110,26 @@ if(isEvent&&current.weddingPackages){
  link.textContent='Packages';
  document.querySelector('.lt-section-nav-inner').append(link);
 }
+if(isEvent&&current.retreatStyles){
+ const section=document.createElement('section');
+ const heading=document.createElement('h2');
+ heading.textContent='Choose your team retreat style';
+ const intro=document.createElement('p');
+ intro.textContent='Choose one format or combine a few. The three-day Hội An itinerary below is a suggested starting point.';
+ const choices=document.createElement('dl');
+ for(const [title,description] of current.retreatStyles){
+  const term=document.createElement('dt');
+  const name=document.createElement('strong');
+  name.textContent=title;
+  term.append(name);
+  const detail=document.createElement('dd');
+  detail.style.margin='0 0 12px';
+  detail.textContent=description;
+  choices.append(term,detail);
+ }
+ section.append(heading,intro,choices);
+ document.querySelector('#highlights').after(section);
+}
 if(isEvent&&current.venueOptions){
  const venues=document.createElement('section');
  venues.id='wedding-venues';
@@ -2150,6 +2216,12 @@ const gallery=document.querySelector('#lt-gallery');
 gallery.classList.remove('lt-gallery-two','lt-gallery-single','lt-interactive-gallery');
 gallery.classList.add('lt-photo-grid');
 gallery.innerHTML=galleryItems.map(photo=>itineraryPhoto(photo,'lt-photo-tile')).join('');
+if(current.retreatStyles){
+ const credits=document.createElement('p');
+ credits.className='lt-note';
+ credits.innerHTML='Retreat inspiration includes locations outside Hội An. Source photos: <a href="https://vinpearl.com/en/team-building-in-vietnam">Vinpearl</a> and <a href="https://exotic.vn/2025/04/17/team-retreat-for-businesses-in-vietnam/">Exotic Vietnam</a>.';
+ gallery.after(credits);
+}
 if(showVeteranPhotos||isDalat||isPuLuong){
   const credits=document.createElement('details');
   credits.className='lt-photo-credit';
