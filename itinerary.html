@@ -788,26 +788,6 @@ const eventProgrammes={
       [
         "hoi%20an%205.jpg",
         "Hội An Ancient Town"
-      ],
-      [
-        "https://statics.vinpearl.com/Team-building-at-Vinpearl-Resort-Golf-Nam-Hoi-An_1740490186.jpg",
-        "Team building at Vinpearl Resort & Golf Nam Hội An · Vinpearl"
-      ],
-      [
-        "https://statics.vinpearl.com/Da-Nang-offers-unforgettable-team-building-in-vietnam_1740490077.jpg",
-        "Team-building inspiration in Đà Nẵng · Vinpearl"
-      ],
-      [
-        "https://exotic.vn/wp-content/uploads/2024/11/team-building-phu-yen-8-1-1400x788.jpeg",
-        "Outdoor team retreat inspiration in Phú Yên · Exotic Vietnam"
-      ],
-      [
-        "https://exotic.vn/wp-content/uploads/2024/11/team-building-phu-yen-7-1-1400x788.jpeg",
-        "Group activity inspiration in Phú Yên · Exotic Vietnam"
-      ],
-      [
-        "https://exotic.vn/wp-content/uploads/2024/09/team-building-tai-ho-tram-6-1-1400x788.jpeg",
-        "Team-building inspiration in Hồ Tràm · Exotic Vietnam"
       ]
     ],
     "highlights": [
@@ -2216,12 +2196,6 @@ const gallery=document.querySelector('#lt-gallery');
 gallery.classList.remove('lt-gallery-two','lt-gallery-single','lt-interactive-gallery');
 gallery.classList.add('lt-photo-grid');
 gallery.innerHTML=galleryItems.map(photo=>itineraryPhoto(photo,'lt-photo-tile')).join('');
-if(current.retreatStyles){
- const credits=document.createElement('p');
- credits.className='lt-note';
- credits.innerHTML='Retreat inspiration includes locations outside Hội An. Source photos: <a href="https://vinpearl.com/en/team-building-in-vietnam">Vinpearl</a> and <a href="https://exotic.vn/2025/04/17/team-retreat-for-businesses-in-vietnam/">Exotic Vietnam</a>.';
- gallery.after(credits);
-}
 if(showVeteranPhotos||isDalat||isPuLuong){
   const credits=document.createElement('details');
   credits.className='lt-photo-credit';
