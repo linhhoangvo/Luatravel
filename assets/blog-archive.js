@@ -6,7 +6,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "topic": "Food & Culture",
     "url": "journal-what-to-buy-in-hoi-an-handmade-souvenirs-and-local-crafts.html",
-    "image": "assets/journal/hoi-an-lua-brochures.webp",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/HoiAn_Shop_Lanterns.JPG",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -38,7 +38,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "topic": "Hoi An & Central",
     "url": "journal-thu-bon-river-in-hoi-an-where-to-walk-and-how-to-explore.html",
-    "image": "assets/hotel-galleries/namia-river-retreat/02.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Thu_Bon_River_in_Hoi_An_1.jpg",
     "categories": [
       "Hoi An & Central"
     ],
@@ -85,7 +85,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-vietnamese-coffee-guide-what-to-order-in-hoi-an-and-beyond.html",
     "topic": "Food & Culture",
-    "image": "assets/mekong-tour/delta-lunch.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Vietnam_08_-_132_-_Vietnamese_coffee_%283185747640%29.jpg/960px-Vietnam_08_-_132_-_Vietnamese_coffee_%283185747640%29.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -101,7 +101,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-vietnamese-calligraphy-meaning-materials-and-workshop-tips.html",
     "topic": "Food & Culture",
-    "image": "assets/journal/hoi-an-lua-sign.webp",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Vietnamese_calligraphy.jpg",
     "categories": [
       "Food & Culture"
     ],
@@ -116,7 +116,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-hoi-an-calligraphy-and-tea-a-two-hour-cultural-experience.html",
     "topic": "Food & Culture",
-    "image": "assets/mekong-tour/local-workshop.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Ong_do_Van_Mieu.JPG/960px-Ong_do_Van_Mieu.JPG",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -272,7 +272,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-is-khe-sanh-coffee-country-worth-the-trip-from-hue.html",
     "topic": "Food & Culture",
-    "image": "assets/dalat-tour/tuyen-lam-blossoms.webp",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Khe_Sanh_thung_l%C5%A9ng%2C_th5n2023_%28c%C3%A2y_c%C3%A0_ph%C3%AA_Khe_Sanh%2C_hoa_c%C3%A0_ph%C3%AA_tr%E1%BA%AFng%29_%2810%29.jpg/960px-Khe_Sanh_thung_l%C5%A9ng%2C_th5n2023_%28c%C3%A2y_c%C3%A0_ph%C3%AA_Khe_Sanh%2C_hoa_c%C3%A0_ph%C3%AA_tr%E1%BA%AFng%29_%2810%29.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -288,7 +288,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-quang-tri-travel-guide-local-food-history-and-coffee.html",
     "topic": "Hoi An & Central",
-    "image": "assets/culinary-journey/hue.png",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_Tr%E1%BB%8B_%28C%E1%BB%95ng_th%C3%A0nh%29%2C_T%E1%BA%BFt_n%C4%83m_2018_%2846%29.jpg/960px-Th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_Tr%E1%BB%8B_%28C%E1%BB%95ng_th%C3%A0nh%29%2C_T%E1%BA%BFt_n%C4%83m_2018_%2846%29.jpg",
     "categories": [
       "Hoi An & Central",
       "Food & Culture"
@@ -413,7 +413,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-moc-chau-travel-guide-tea-hills-farms-and-a-two-night-stay.html",
     "topic": "Northern Vietnam",
-    "image": "assets/pu-luong-tour/village.webp",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Chemocchau.jpg",
     "categories": [
       "Northern Vietnam"
     ],
@@ -505,7 +505,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-thanh-ha-pottery-village-what-to-see-and-how-to-visit.html",
     "topic": "Food & Culture",
-    "image": "1794198612876_2225842821550244537_6939810399232413717_09bd4c2b12bf772e396e33b299cbd7c5.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Con_th%E1%BB%95i_-_L%C3%A0ng_g%E1%BB%91m_Thanh_H%C3%A0%2C_H%E1%BB%99i_An%2C_Vi%E1%BB%87t_Nam.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -521,7 +521,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-cam-thanh-coconut-forest-how-to-choose-a-basket-boat-ride.html",
     "topic": "Hoi An & Central",
-    "image": "assets/mekong-tour/palm-canal.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Basket_Boat_and_the_Bamboo_forest_%28Unsplash%29.jpg/960px-Basket_Boat_and_the_Bamboo_forest_%28Unsplash%29.jpg",
     "categories": [
       "Hoi An & Central"
     ],
@@ -551,7 +551,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nhu Y",
     "url": "journal-nha-trang-travel-guide-beach-islands-and-where-to-stay.html",
     "topic": "Southern & Beaches",
-    "image": "assets/hotel-galleries/amanoi-vinh-hy-bay/01.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/B%C3%A3i_t%E1%BA%AFm_Tr%E1%BA%A7n_Ph%C3%BA_tr%C3%AAn_b%E1%BB%9D_bi%E1%BB%83n_Nha_Trang.jpeg/960px-B%C3%A3i_t%E1%BA%AFm_Tr%E1%BA%A7n_Ph%C3%BA_tr%C3%AAn_b%E1%BB%9D_bi%E1%BB%83n_Nha_Trang.jpeg",
     "categories": [
       "Southern & Beaches"
     ],
@@ -657,7 +657,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Lúa Wellness Travel",
     "url": "journal-how-to-choose-a-luxury-ha-long-bay-cruise.html",
     "topic": "Northern Vietnam",
-    "image": "assets/honeymoon-tour/3.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ha_Long_bay.jpg",
     "categories": [
       "Northern Vietnam",
       "Planning & Practical"
