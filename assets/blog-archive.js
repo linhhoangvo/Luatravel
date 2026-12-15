@@ -6,7 +6,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "topic": "Food & Culture",
     "url": "journal-what-to-buy-in-hoi-an-handmade-souvenirs-and-local-crafts.html",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/QKuhg8oWFNQpog5QYsdJ5aBQ9ZJ8ZcRJ2JzL9HGfe6VG2d1ZGQe8q77lrwMgKOLFK70Wqob1TMkAhIVjAeaiAwY4g8cUNN2WPsfKs9-F7LV7FoWOfHfVxsTiQm0b9A92gULTzlPjeqp-wz2gm7WPfq0xcBTscLrJesSUAxPfLiCUSD6oDwUk.webp",
+    "image": "assets/journal/hoi-an-lua-brochures.webp",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -22,7 +22,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "topic": "Food & Culture",
     "url": "journal-hoi-an-at-night-where-to-eat-drink-and-walk.html",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/cCho0ft7Fxx05BWMwJCtS8oMeSQGmRZIXAnRdessBARfdL2I7c_M1iPWs0rF-mF_XnVMaF53nifG1Aghqa_R_2vHR0btt553ozGfH-Bg8g9MWIS4dE0MiEaP6kN4Ih9zfr-rx4NqwC29GzfxgQkoxT-hPn4PELIi09duZTSwfB_8klcs-ePb.webp",
+    "image": "Golden%20Hour%20in%20H%E1%BB%99i%20An.png",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -38,7 +38,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "topic": "Hoi An & Central",
     "url": "journal-thu-bon-river-in-hoi-an-where-to-walk-and-how-to-explore.html",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/yTt1HVgppeB6luLdfEszahE4hBvjMez1X7cden6cpN_pXe2UGe7VolGedlqBnq0nVaNQ1PSouizucsJEFCQTaqzvNoMKVXomkHbPdcv3JVnAygpm3wk46shpC2QfTfFTP_vhste8jJqFxfcduPmypC_-rZIp69Okehc0UTfke7AEoUB2lGAq.webp",
+    "image": "assets/hotel-galleries/namia-river-retreat/02.jpg",
     "categories": [
       "Hoi An & Central"
     ],
@@ -53,7 +53,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "topic": "Hoi An & Central",
     "url": "journal-hoi-an-countryside-guide-cycling-villages-and-local-food.html",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/B4UCfvV8ojuVcG4r3019FSY3bWSPwYTu3U7rBcHg9kNhgYNby1eH6QjelagvIqfAeU_JtKbKVBCXAgCwEOX3esjJjeeyfadddHpc7NZPdSt-2VRdSxcDF6huk5QxIHZ-qrHWy3FMyw_YgnnyXJngsCyI5z3qHFgYaPiCT_FZewK56PYLo-yq.webp",
+    "image": "1794198612813_2225842821550244537_6939810399232413717_627823aede193f1995fa29929b51a3ac.jpg",
     "categories": [
       "Hoi An & Central",
       "Food & Culture"
@@ -69,7 +69,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-how-to-plan-a-morning-food-tour-in-hoi-an.html",
     "topic": "Food & Culture",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/xN4kuiLPzlchMi0zCNO3mfz6_zV39Uyjm-cXHgjfSPzqmB4vdNebJaZaKKbuf8D2dmaCQwiJDSHnKYxFQbxa9gNGF9C57dNOD_BPVKTpQ0CZBKb6JeY_eQpneMWV8GHwPQTo9o32hqt4OUevssVPTlrcesXubfeTCLwZvvcVz40iJKJtec1f.webp",
+    "image": "assets/culinary-journey/cooking.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -85,7 +85,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-vietnamese-coffee-guide-what-to-order-in-hoi-an-and-beyond.html",
     "topic": "Food & Culture",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/reAFLQajZaVrxIXgOaYinYEWQDxbaANH2uZo4kKcUeL4BfPQdoU-dHQSAyWwkWbm3_syQqJHoZ9nUhie8OEM8t7s-mpvbRB-C5PBw0JsgSjvM7fTeTWeHtzFOJCIS0-X2KQtFzxQbrPf5S24CR02EISr6ts3w8TBz-aTqNclozQtWaq2IXdA.webp",
+    "image": "assets/mekong-tour/delta-lunch.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -101,7 +101,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-vietnamese-calligraphy-meaning-materials-and-workshop-tips.html",
     "topic": "Food & Culture",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/86dba2e5c00a8ffc50f5e402b61f60c3.webp",
+    "image": "assets/journal/hoi-an-lua-sign.webp",
     "categories": [
       "Food & Culture"
     ],
@@ -116,7 +116,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-hoi-an-calligraphy-and-tea-a-two-hour-cultural-experience.html",
     "topic": "Food & Culture",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/40cedbf2a4ca085002b516e3b4d42389.webp",
+    "image": "assets/mekong-tour/local-workshop.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -132,7 +132,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Lúa Wellness Travel",
     "url": "journal-vietnam-luxury-wellness-trips-for-us-travelers.html",
     "topic": "Wellness",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/19ab74c340ba2aa09bfcc57cd5023da0.webp",
+    "image": "assets/hotel-galleries/tia-wellness-resort/01.jpg",
     "categories": [
       "Wellness",
       "Planning & Practical"
@@ -148,7 +148,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nhu Y",
     "url": "journal-vietnam-travel-guide-for-us-travelers-first-trip-planning.html",
     "topic": "Planning & Practical",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/O089vwW81awdfzda5867JjqHDzJNOi2-e9Mvho36Fkr2QLT0W4DoCoFOLFGzITYTeUigI7b1M8xwEe6_Q2dmRAdazjZNVF52AqdQnQGPdVgDHdWOKXJKJV7M9MAA5kZPN00aUZNVw96HcdA6o_RO3fBfd019LSP3pPcICtrfXDo.webp",
+    "image": "ha%20noi%201.jpg",
     "categories": [
       "Planning & Practical"
     ],
@@ -163,7 +163,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nhu Y",
     "url": "journal-vietnam-beach-resorts-for-a-honeymoon-how-to-choose.html",
     "topic": "Honeymoon & Couples",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/ninh-vanbay/Aerial_view_with_Dining_on_the_Jetty.webp",
+    "image": "assets/hotel-galleries/six-senses-ninh-van-bay/02.jpg",
     "categories": [
       "Honeymoon & Couples",
       "Southern & Beaches"
@@ -179,7 +179,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nhu Y",
     "url": "journal-10-or-14-days-in-vietnam-private-luxury-itineraries.html",
     "topic": "Planning & Practical",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/Private_Sunset_Getaway.webp",
+    "image": "ha%20noi%202.jpg",
     "categories": [
       "Planning & Practical"
     ],
@@ -194,7 +194,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-vietnam-travel-guide-for-european-visitors.html",
     "topic": "Planning & Practical",
-    "image": "https://luawellnesstravel.com/uploads/European-tourists-favor-Vietnam_3.webp",
+    "image": "ha%20giang%201.jpg",
     "categories": [
       "Planning & Practical"
     ],
@@ -209,7 +209,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-vietnam-from-the-uk-a-first-luxury-trip-of-10-14-days.html",
     "topic": "Planning & Practical",
-    "image": "https://luawellnesstravel.com/uploads/travel-to-vietnam-from-uk-02_1684121151.webp",
+    "image": "ha%20noi%203.jpg",
     "categories": [
       "Planning & Practical"
     ],
@@ -224,7 +224,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-vietnam-honeymoon-planning-for-australian-travellers.html",
     "topic": "Honeymoon & Couples",
-    "image": "https://luawellnesstravel.com/uploads/da-nang-beach-perfect-weather.webp",
+    "image": "honeymoon%20picture.jpg",
     "categories": [
       "Honeymoon & Couples",
       "Planning & Practical"
@@ -240,7 +240,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-vietnam-wellness-retreats-for-australian-travellers.html",
     "topic": "Wellness",
-    "image": "https://luawellnesstravel.com/uploads/almanity-hoi-an-wellness.webp",
+    "image": "assets/hotel-galleries/tia-wellness-resort/02.jpg",
     "categories": [
       "Wellness",
       "Planning & Practical"
@@ -256,7 +256,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-hoi-an-or-da-nang-for-a-honeymoon-a-couple-s-guide.html",
     "topic": "Honeymoon & Couples",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/3dde001beee4a80d0ff3b0cc52e3e22f.webp",
+    "image": "assets/hoi-an-beach-wedding.jpg",
     "categories": [
       "Honeymoon & Couples",
       "Hoi An & Central"
@@ -272,7 +272,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-is-khe-sanh-coffee-country-worth-the-trip-from-hue.html",
     "topic": "Food & Culture",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/huong-dan-duong-di-den-homi-cafe-o-khe-sanh-quang-tri.webp",
+    "image": "assets/dalat-tour/tuyen-lam-blossoms.webp",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -288,7 +288,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-quang-tri-travel-guide-local-food-history-and-coffee.html",
     "topic": "Hoi An & Central",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/65c05dd12fe3fc059005cb344266e2dc.webp",
+    "image": "assets/culinary-journey/hue.png",
     "categories": [
       "Hoi An & Central",
       "Food & Culture"
@@ -304,7 +304,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-7-days-in-central-vietnam-for-couples-da-nang-hoi-an-and-hue.html",
     "topic": "Honeymoon & Couples",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/99542f3ce593da9ca86443797826cf6f.webp",
+    "image": "assets/lang-co-wedding-beach.webp",
     "categories": [
       "Honeymoon & Couples",
       "Hoi An & Central"
@@ -320,7 +320,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-hue-travel-guide-imperial-sites-food-and-where-to-stay.html",
     "topic": "Hoi An & Central",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/4ce0354d7ee8a4515115f8f948a9f07b.webp",
+    "image": "Hue.jpg",
     "categories": [
       "Hoi An & Central",
       "Food & Culture"
@@ -336,7 +336,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-is-pu-luong-worth-visiting-a-first-time-guide.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/image-pu-luong-natura-view-20.webp",
+    "image": "assets/pu-luong-tour/rice-fields.webp",
     "categories": [
       "Northern Vietnam"
     ],
@@ -351,7 +351,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-mu-cang-chai-travel-guide-a-three-day-terrace-itinerary.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/img_3343-1.webp",
+    "image": "assets/hotel-galleries/garrya-mu-cang-chai/01.jpg",
     "categories": [
       "Northern Vietnam"
     ],
@@ -366,7 +366,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-phong-nha-travel-guide-caves-lodges-and-a-two-night-plan.html",
     "topic": "Hoi An & Central",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/cca91b80cf2abc4a486609903900459f.webp",
+    "image": "assets/phong-nha-oxalis-cover.webp",
     "categories": [
       "Hoi An & Central"
     ],
@@ -381,7 +381,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-hoi-an-wellness-travel-guide-where-to-stay-and-what-to-do.html",
     "topic": "Wellness",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/6e7d9e174bc4eabdac4f804831ead5f2.webp",
+    "image": "assets/hotel-galleries/namia-river-retreat/03.jpg",
     "categories": [
       "Wellness",
       "Hoi An & Central"
@@ -397,7 +397,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "url": "journal-da-nang-vs-hoi-an-for-a-private-pool-villa.html",
     "topic": "Hoi An & Central",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/1e78fb6dffe82b6c9e197f81b68725d8.webp",
+    "image": "assets/hotel-galleries/four-seasons-resort-the-nam-hai/02.jpg",
     "categories": [
       "Hoi An & Central",
       "Southern & Beaches"
@@ -413,7 +413,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-moc-chau-travel-guide-tea-hills-farms-and-a-two-night-stay.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/du-lich-moc-chau-mua-nao-1696030081.webp",
+    "image": "assets/pu-luong-tour/village.webp",
     "categories": [
       "Northern Vietnam"
     ],
@@ -428,7 +428,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-7-days-in-northern-vietnam-for-couples-hanoi-ninh-binh-and-ha-long.html",
     "topic": "Honeymoon & Couples",
-    "image": "https://luawellnesstravel.com/uploads/halong-bay-hanoi-itinerary-7-days.webp",
+    "image": "Ha%20Long%20Bay%20hero%20m%E1%BB%9Bi.jpg",
     "categories": [
       "Honeymoon & Couples",
       "Northern Vietnam"
@@ -444,7 +444,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-where-to-stay-in-mu-cang-chai-views-comfort-and-access.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/mu-cang-chai-vietnam-1_1690179154.webp",
+    "image": "assets/hotel-galleries/garrya-mu-cang-chai/02.jpg",
     "categories": [
       "Northern Vietnam"
     ],
@@ -459,7 +459,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-best-time-to-visit-mai-chau-and-pu-luong.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/images-(1).webp",
+    "image": "assets/pu-luong-tour/terraces.webp",
     "categories": [
       "Northern Vietnam",
       "Planning & Practical"
@@ -475,7 +475,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-mai-chau-pu-luong-or-sapa-which-hanoi-getaway-fits-your-trip.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/images.webp",
+    "image": "assets/hotel-galleries/topas-ecolodge-sapa/01.jpg",
     "categories": [
       "Northern Vietnam"
     ],
@@ -490,7 +490,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-where-to-stay-in-mai-chau-and-pu-luong-homestay-or-lodge.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/Pu-Luong-Nature-Reserve-on-our-Run-to-the-Sun-Tour-scaled.webp",
+    "image": "assets/hotel-galleries/mai-chau-ecolodge/01.jpg",
     "categories": [
       "Northern Vietnam"
     ],
@@ -505,7 +505,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-thanh-ha-pottery-village-what-to-see-and-how-to-visit.html",
     "topic": "Food & Culture",
-    "image": "https://luawellnesstravel.com/uploads/gom.webp",
+    "image": "1794198612876_2225842821550244537_6939810399232413717_09bd4c2b12bf772e396e33b299cbd7c5.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -521,7 +521,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-cam-thanh-coconut-forest-how-to-choose-a-basket-boat-ride.html",
     "topic": "Hoi An & Central",
-    "image": "https://luawellnesstravel.com/uploads/rung-dua.webp",
+    "image": "assets/mekong-tour/palm-canal.jpg",
     "categories": [
       "Hoi An & Central"
     ],
@@ -536,7 +536,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nhu Y",
     "url": "journal-how-to-spend-two-days-in-hue.html",
     "topic": "Hoi An & Central",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/b0094cfc0ddf658bd00c8d8f59c64d24.webp",
+    "image": "Hues.jpg",
     "categories": [
       "Hoi An & Central"
     ],
@@ -551,7 +551,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nhu Y",
     "url": "journal-nha-trang-travel-guide-beach-islands-and-where-to-stay.html",
     "topic": "Southern & Beaches",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/c07476f90ec1131c89146f27c82b4544.webp",
+    "image": "assets/hotel-galleries/amanoi-vinh-hy-bay/01.jpg",
     "categories": [
       "Southern & Beaches"
     ],
@@ -566,7 +566,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nhu Y",
     "url": "journal-da-nang-travel-guide-beaches-sights-and-day-trips.html",
     "topic": "Hoi An & Central",
-    "image": "https://luawellnesstravel.com/uploads//Nhu-Y-picture/9c40f8426b04f85c08ba61ef06723bf6.webp",
+    "image": "assets/hotel-galleries/intercontinental-danang-sun-peninsula-resort/01.jpg",
     "categories": [
       "Hoi An & Central",
       "Southern & Beaches"
@@ -582,7 +582,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-ha-giang-travel-guide-planning-a-mountain-road-trip.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/HAGIANG.webp",
+    "image": "Ha%20Giang.jpg",
     "categories": [
       "Northern Vietnam"
     ],
@@ -597,7 +597,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-ninh-binh-travel-guide-trang-an-tam-coc-and-two-day-plans.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/ninh-binh.webp",
+    "image": "assets/hotel-galleries/tam-coc-garden-resort/01.jpg",
     "categories": [
       "Northern Vietnam"
     ],
@@ -612,7 +612,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-hanoi-travel-guide-what-to-do-on-your-first-two-days.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/ha-noi.webp",
+    "image": "ha%20noi%204.jpg",
     "categories": [
       "Northern Vietnam"
     ],
@@ -627,7 +627,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-ha-long-bay-lan-ha-or-bai-tu-long-which-cruise-route.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/Ha-Long.webp",
+    "image": "assets/honeymoon-tour/2.jpg",
     "categories": [
       "Northern Vietnam"
     ],
@@ -642,7 +642,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nhu Y",
     "url": "journal-where-to-base-yourself-in-hoi-an-town-river-or-beach.html",
     "topic": "Hoi An & Central",
-    "image": "https://luawellnesstravel.com/uploads/Blog/2026_07_30/6a6afd821b5e2140999980.webp",
+    "image": "hoi%20an5.avif",
     "categories": [
       "Hoi An & Central"
     ],
@@ -657,7 +657,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Lúa Wellness Travel",
     "url": "journal-how-to-choose-a-luxury-ha-long-bay-cruise.html",
     "topic": "Northern Vietnam",
-    "image": "https://luawellnesstravel.com/uploads/Blog/2026_07_18/6a5b15c73add0210681664.webp",
+    "image": "assets/honeymoon-tour/3.jpg",
     "categories": [
       "Northern Vietnam",
       "Planning & Practical"
@@ -673,7 +673,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoang Linh",
     "url": "journal-is-vietnam-a-good-honeymoon-destination-routes-for-couples.html",
     "topic": "Honeymoon & Couples",
-    "image": "https://luawellnesstravel.com/uploads/Blog/2026_07_13/6a5480135525f245979597.webp",
+    "image": "assets/honeymoon-tour/4.jpg",
     "categories": [
       "Honeymoon & Couples"
     ],
@@ -688,7 +688,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Nhu Y",
     "url": "journal-hoi-an-boutique-hotels-and-wellness-resorts-what-to-compare.html",
     "topic": "Wellness",
-    "image": "https://luawellnesstravel.com/uploads/Blog/2026_07_11/6a51a7fc53e07978162862.webp",
+    "image": "assets/hotel-galleries/boutique-hoi-an-resort/01.jpg",
     "categories": [
       "Wellness",
       "Hoi An & Central"
@@ -704,7 +704,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Mia Nguyen",
     "url": "journal-how-to-choose-a-luxury-wellness-resort-in-vietnam.html",
     "topic": "Wellness",
-    "image": "https://luawellnesstravel.com/uploads//Blogs/Luxury-wellness-resorts-in-Vietnam.webp",
+    "image": "assets/hotel-galleries/banyan-tree-lang-co/01.webp",
     "categories": [
       "Wellness"
     ],
@@ -719,7 +719,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Thao Phuong",
     "url": "journal-hoi-an-travel-guide-for-first-time-visitors.html",
     "topic": "Hoi An & Central",
-    "image": "https://luawellnesstravel.com/uploads//Blogs/Hoi-An-travel-guide-2026.webp",
+    "image": "c4790bc6af2211bea9a9f19bb540dba5%20(2).jpg",
     "categories": [
       "Hoi An & Central",
       "Planning & Practical"
@@ -735,7 +735,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Mia Nguyen",
     "url": "journal-slow-travel-in-hoi-an-tea-spa-and-easy-countryside-days.html",
     "topic": "Wellness",
-    "image": "https://luawellnesstravel.com/uploads//Blogs/Hoi-An-Wellness-Travel.webp",
+    "image": "assets/hotel-galleries/namia-river-retreat/04.jpg",
     "categories": [
       "Wellness",
       "Hoi An & Central"
@@ -751,7 +751,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Thao Phuong",
     "url": "journal-northern-vietnam-wellness-getaways-mountains-rice-fields-and-slow-stays.html",
     "topic": "Wellness",
-    "image": "https://luawellnesstravel.com/uploads//Blogs/Top-Places-for-a-Wellness-Getaway-in-Northern-Vietnam.webp",
+    "image": "assets/hotel-galleries/avana-retreat/01.jpg",
     "categories": [
       "Wellness",
       "Northern Vietnam"
@@ -767,7 +767,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Thao Phuong",
     "url": "journal-vietnam-wellness-retreats-hotel-spa-or-structured-programme.html",
     "topic": "Wellness",
-    "image": "https://luawellnesstravel.com/uploads//Blogs/Six-Senses-Ninh-Van-Bay.webp",
+    "image": "assets/hotel-galleries/six-senses-ninh-van-bay/03.jpg",
     "categories": [
       "Wellness"
     ],
