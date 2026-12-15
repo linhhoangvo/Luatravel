@@ -53,14 +53,14 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "topic": "Hoi An & Central",
     "url": "journal-hoi-an-countryside-guide-cycling-villages-and-local-food.html",
-    "image": "1794198612813_2225842821550244537_6939810399232413717_627823aede193f1995fa29929b51a3ac.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Vegetables_in_Tr%C3%A0_Qu%E1%BA%BF_1.jpg/960px-Vegetables_in_Tr%C3%A0_Qu%E1%BA%BF_1.jpg",
     "categories": [
       "Hoi An & Central",
       "Food & Culture"
     ],
-    "excerpt": "Explore Hoi An’s countryside by bicycle or car, with village stops and a meal along the way.",
+    "excerpt": "Plan a Hội An countryside morning with cycling routes through Trà Quế, Cẩm Kim and Trà Nhiêu, Cẩm Thanh basket boats, local food and booking tips.",
     "published": "2026-10-26",
-    "updated": "2026-12-09"
+    "updated": "2026-12-15"
   },
   {
     "id": 179,
