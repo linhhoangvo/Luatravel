@@ -160,6 +160,28 @@ body.shopping-editorial main .related .rel-card small{color:#625941!important}
 #lua-shopping-guide .prose .shopping-trip{padding:0;overflow:hidden}
 #lua-shopping-guide .shopping-trip-cover{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 #lua-shopping-guide .shopping-trip-copy{padding:15px 17px}
+
+/* Give the feature and article more of the desktop viewport. */
+html body.shopping-editorial main > .wrap,
+html body.shopping-editorial main .related > .wrap{
+  width:min(1640px,calc(100% - clamp(36px,7vw,120px)))!important;
+  max-width:none!important;
+}
+html body.shopping-editorial main article#article{
+  width:100%!important;max-width:none!important;
+}
+#lua-shopping-guide .shopping-heading{max-width:none;width:100%}
+#lua-shopping-guide .lua-reading-layout{
+  grid-template-columns:minmax(0,1fr) clamp(230px,19vw,300px);
+  gap:clamp(24px,2.5vw,44px);
+}
+#lua-shopping-guide .shopping-inline-photo img{width:min(100%,740px)}
+#lua-shopping-guide .shopping-trip-cover{margin:0!important}
+@media(max-width:800px){
+  html body.shopping-editorial main > .wrap,
+  html body.shopping-editorial main .related > .wrap{width:calc(100% - 36px)!important}
+  #lua-shopping-guide .lua-reading-layout{grid-template-columns:minmax(0,1fr)}
+}
 </style>
 </head><body class="shopping-editorial">
 <header id="lua-page-header">
