@@ -56,6 +56,27 @@
 @media(max-width:480px){
   #lua-shopping-guide .shopping-links{grid-template-columns:1fr}
 }
+
+#lua-shopping-guide .shopping-overview{
+  background:#f1eee5;border-radius:16px;
+  padding:clamp(22px,4vw,44px);margin:0 0 46px;
+}
+#lua-shopping-guide .shopping-overview h2{
+  color:#243e33;font-size:clamp(25px,3vw,34px)!important;
+  line-height:1.15!important;margin:0 0 24px!important;
+}
+#lua-shopping-guide .shopping-overview .shopping-facts{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px clamp(22px,4vw,48px);margin:0;
+}
+#lua-shopping-guide .shopping-overview .shopping-facts div{
+  background:transparent;padding:0;border:0;border-radius:0;
+}
+#lua-shopping-guide .shopping-overview dt{font-size:16px;line-height:1.35}
+#lua-shopping-guide .shopping-overview dd{font-size:15px;line-height:1.6;color:#4a554c;margin:5px 0 0}
+@media(max-width:560px){
+  #lua-shopping-guide .shopping-overview .shopping-facts{grid-template-columns:1fr;gap:18px}
+}
 </style>
 </head><body>
 <header id="lua-page-header">
@@ -85,6 +106,7 @@
 <div class="prose lua-original-article">
 
 
+<section class="shopping-overview" aria-labelledby="at-a-glance">
 <h2 id="at-a-glance">At a glance</h2>
 <dl class="shopping-facts">
 <div><dt>Best souvenir for hand luggage</dt><dd>A folding lantern or a small sewn fabric pouch</dd></div>
@@ -94,6 +116,7 @@
 <div><dt>Thanh Ha village admission</dt><dd>35,000 VND per adult, as published by Hoi An World Heritage</dd></div>
 <div><dt>Suggested time in Hoi An</dt><dd>Two nights for a village visit, an Ancient Town browse and an evening at the market</dd></div>
 </dl>
+</section>
 
 <h2 id="best-souvenirs">What are the best handmade souvenirs to buy in Hoi An?</h2>
 <p>A folding lantern, a small piece of Thanh Ha pottery and a sewn textile pouch are three good choices for different kinds of travellers.</p>
