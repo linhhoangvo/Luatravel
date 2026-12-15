@@ -158,5 +158,34 @@ html body #lua-shared-footer a:hover {text-decoration:underline}
     });
   });
 }
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',prepare,{once:true});else prepare();
+
+function addRelatedCovers(){
+  const cards=[...document.querySelectorAll('.related .rel-grid a.rel-card')];
+  if(!cards.length)return;
+  const archiveUrl=new URL('assets/blog-archive.js',document.baseURI);
+  const articlePath=value=>new URL(value,document.baseURI).pathname.replace(/(?:\.html|\/)+$/g,'');
+  const showCovers=()=>{
+    const images=new Map((window.LUA_BLOG_ARCHIVE||[]).filter(post=>post.url&&post.image)
+      .map(post=>[articlePath(post.url),post.image]));
+    for(const card of cards){
+      const source=images.get(articlePath(card.href));
+      if(!source||card.querySelector('.rel-card-cover'))continue;
+      const image=document.createElement('img');
+      image.className='rel-card-cover';
+      image.alt='';
+      image.loading='lazy';
+      image.decoding='async';
+      image.addEventListener('error',()=>image.remove(),{once:true});
+      image.src=new URL(source,document.baseURI).href;
+      card.prepend(image);
+    }
+  };
+  if(window.LUA_BLOG_ARCHIVE){showCovers();return;}
+  const script=document.createElement('script');
+  script.src=archiveUrl.href;
+  script.addEventListener('load',showCovers,{once:true});
+  document.head.append(script);
+}
+function initialize(){prepare();addRelatedCovers();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initialize,{once:true});else initialize();
 })();
