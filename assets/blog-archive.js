@@ -22,7 +22,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "topic": "Food & Culture",
     "url": "journal-hoi-an-at-night-where-to-eat-drink-and-walk.html",
-    "image": "Golden%20Hour%20in%20H%E1%BB%99i%20An.png",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2024-12-20_A_street_in_Hoi_An_at_night.jpg/960px-2024-12-20_A_street_in_Hoi_An_at_night.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
