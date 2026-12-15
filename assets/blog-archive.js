@@ -6,7 +6,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Hoàng Thị Như Ý",
     "topic": "Food & Culture",
     "url": "journal-what-to-buy-in-hoi-an-handmade-souvenirs-and-local-crafts.html",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/17/HoiAn_Shop_Lanterns.JPG",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lantern_Shop_in_Hoi_An_1.jpg/1280px-Lantern_Shop_in_Hoi_An_1.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
