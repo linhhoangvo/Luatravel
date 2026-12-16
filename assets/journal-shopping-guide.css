@@ -1,0 +1,298 @@
+body.shopping-editorial {
+  --journal-paper: #faf7ef;
+  --journal-ink: #24382e;
+  --journal-muted: #465a4e;
+  --journal-soft: #f0eee4;
+  --journal-silk: #f2e8d6;
+  --lua-page-title: clamp(40px, 3.6vw, 48px);
+  --lua-section-title: clamp(26px, 2.3vw, 30px);
+  --lua-card-title: clamp(20px, 1.8vw, 23px);
+  --lua-small-title: 18px;
+  --lua-body-text: 17px;
+  --lua-caption: 13px;
+  --lua-control: 15px;
+  background: var(--journal-paper);
+  color: var(--journal-ink);
+}
+html body.shopping-editorial main { background: var(--journal-paper) !important; color: var(--journal-ink); }
+html body.shopping-editorial main > .wrap,
+html body.shopping-editorial main .related > .wrap,
+html body.shopping-editorial main .journal-close > .wrap {
+  width: min(1120px, calc(100% - 64px)) !important;
+  margin-inline: auto;
+}
+html body.shopping-editorial main article#article {
+  max-width: none !important;
+  padding: 24px 0 52px !important;
+}
+html body.shopping-editorial main .breadcrumb {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  text-align: left;
+  color: var(--journal-muted) !important;
+  font-size: 13px !important;
+  margin-top: 18px !important;
+}
+html body.shopping-editorial main #article :is(.shopping-heading,.shopping-banner,.shopping-contents,.lua-reading-column,.prose) {
+  width: 100%;
+  max-width: 700px !important;
+  min-width: 0;
+  margin-inline: 0 !important;
+}
+html body.shopping-editorial main #article .shopping-heading {
+  margin-bottom: 18px;
+  text-align: left;
+}
+html body.shopping-editorial main #article h1 {
+  max-width: 700px;
+  margin: 6px 0 12px !important;
+  color: var(--journal-ink);
+  text-wrap: pretty;
+}
+html body.shopping-editorial main #article .meta,
+html body.shopping-editorial main #article .eyebrow {
+  color: var(--journal-muted) !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  margin-bottom: 10px !important;
+}
+.shopping-editorial #article .shopping-summary { margin: 0 0 12px; }
+html body.shopping-editorial main #article :is(.shopping-summary,.prose p,.prose li,.prose dd,.lua-reading-note p) {
+  color: var(--journal-ink) !important;
+}
+html body.shopping-editorial main #article .shopping-banner figure,
+html body.shopping-editorial main #article .shopping-inline-photo { margin: 0; }
+html body.shopping-editorial main #article .cover,
+.shopping-editorial .journal-media,
+.shopping-editorial .shopping-inline-photo img,
+.shopping-editorial .shopping-trip-cover,
+.shopping-editorial .related .rel-card-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 8px;
+}
+html body.shopping-editorial main #article .cover { margin: 0 0 8px !important; }
+html body.shopping-editorial main #article .shopping-banner { margin-bottom: 24px; }
+html body.shopping-editorial main #article figcaption {
+  color: var(--journal-muted) !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+}
+html body.shopping-editorial main #article .shopping-contents { margin: 0 0 25px; }
+html body.shopping-editorial main #article .shopping-contents h2 {
+  font-size: 18px !important;
+  margin: 0 0 4px !important;
+}
+.shopping-editorial .shopping-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.shopping-editorial .shopping-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none !important;
+  color: var(--journal-ink);
+}
+html body.shopping-editorial main #article .lua-reading-layout {
+  display: grid;
+  grid-template-columns: minmax(0,700px) minmax(205px,250px);
+  gap: clamp(24px,5vw,76px);
+  align-items: start;
+  margin-top: 0;
+}
+html body.shopping-editorial main #article .lua-reading-note {
+  position: sticky;
+  top: 28px;
+  width: auto;
+  padding: 20px;
+  background: var(--journal-soft);
+  color: var(--journal-ink);
+}
+html body.shopping-editorial main #article .lua-reading-note h2 { margin: 0 0 6px !important; }
+.shopping-editorial .shopping-plan a,
+.shopping-editorial .journal-enquire-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 4px;
+  color: #fff !important;
+  background: var(--journal-ink);
+  text-decoration: none !important;
+  font-size: 15px;
+}
+html body.shopping-editorial main #article .prose h2 {
+  margin: 37px 0 12px !important;
+  color: var(--journal-ink) !important;
+  scroll-margin-top: 24px;
+}
+html body.shopping-editorial main #article .prose section > h2:first-child {
+  margin: 0 0 14px !important;
+}
+.shopping-editorial .prose :is(.shopping-overview,.shopping-tip) {
+  padding: clamp(17px,3vw,28px);
+  margin: 0 0 32px;
+  border-radius: 8px;
+  background: var(--journal-soft);
+}
+.shopping-editorial .prose .shopping-tip { margin-top: 34px; background: var(--journal-silk); }
+.shopping-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare,.shopping-trip-list) {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 16px 24px;
+  margin: 0;
+}
+.shopping-editorial .shopping-compare { grid-template-columns: repeat(3,minmax(0,1fr)); margin: 20px 0; }
+.shopping-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare) dt { font-weight: 500; }
+.shopping-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare) dd { margin: 3px 0 0; color: var(--journal-muted); }
+.shopping-editorial .shopping-compare .journal-media { margin: 0 0 8px; }
+html body.shopping-editorial main #article .shopping-inline-photo { margin: 20px 0 28px; }
+.shopping-editorial .shopping-inline-photo figcaption { margin-top: 7px; }
+.shopping-editorial .shopping-tours { margin: 30px 0; }
+.shopping-editorial .shopping-trip { display: block; text-decoration: none !important; min-width: 0; }
+.shopping-editorial .shopping-trip-copy { padding-top: 9px; }
+html body.shopping-editorial main #article .shopping-trip h3 { margin: 0 0 5px !important; }
+html body.shopping-editorial main #article .shopping-trip p { margin: 0 0 5px !important; }
+html body.shopping-editorial main #article .shopping-trip .shopping-trip-price { font-size: 13px !important; color: var(--journal-muted) !important; }
+.shopping-editorial .shopping-faq { margin: 34px 0; }
+.shopping-editorial .shopping-faq details { border-bottom: 1px solid #d6d9cf; }
+.shopping-editorial .shopping-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 9px 0;
+  cursor: pointer;
+  list-style: none;
+  line-height: 1.45;
+}
+.shopping-editorial .shopping-faq summary::-webkit-details-marker { display: none; }
+.shopping-editorial .shopping-faq summary::after {
+  content: '';
+  display: block;
+  flex: 0 0 13px;
+  height: 13px;
+  background: linear-gradient(currentColor,currentColor) center / 13px 1px no-repeat,
+    linear-gradient(currentColor,currentColor) center / 1px 13px no-repeat;
+}
+.shopping-editorial .shopping-faq details[open] summary::after { background-size: 13px 1px, 0 0; }
+.shopping-editorial .shopping-faq details p { margin: 0 0 12px; }
+html body.shopping-editorial main .related { background: var(--journal-soft) !important; padding: 32px 0 40px !important; }
+html body.shopping-editorial main .related .rel-card { border: 0 !important; padding: 0 !important; }
+html body.shopping-editorial main .related .rel-card small,
+html body.shopping-editorial main .related .rel-card span { color: var(--journal-muted) !important; }
+html body.shopping-editorial main .related .rel-card strong { font-size: 21px !important; line-height: 1.35; margin: 7px 0; flex: initial; }
+.shopping-editorial .rel-card-description { color: var(--journal-ink); margin: 0 0 9px; }
+.shopping-editorial .journal-close { padding: 34px 0; }
+.shopping-editorial .journal-close-inner {
+  display: grid;
+  grid-template-columns: minmax(0,2fr) minmax(0,1fr);
+  gap: 20px;
+  padding: clamp(19px,4vw,36px);
+  box-sizing: border-box;
+  background: var(--journal-silk);
+  border-radius: 8px;
+}
+.shopping-editorial .journal-close h2 { margin: 0 0 6px; }
+.shopping-editorial .journal-close p { margin: 0 0 12px; }
+.shopping-editorial :is(a,summary,button):focus-visible {
+  outline: 2px solid #365c47;
+  outline-offset: 3px;
+}
+/* Match the shared typography selector priority for usable journal navigation. */
+:is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #lua-page-header #lua-page-nav a {
+  font-size: 14px !important;
+}
+.shopping-editorial #lua-page-header .lua-page-menu { min-width: 44px; min-height: 44px; }
+@media(max-width: 900px) {
+  html body.shopping-editorial main #article .lua-reading-layout { grid-template-columns: minmax(0,700px); }
+  html body.shopping-editorial main #article .lua-reading-note { position: static; }
+  html body.shopping-editorial main #article .journal-mobile-enquiry:not(:empty) { margin: 30px 0; }
+  html body.shopping-editorial #lua-page-header #lua-page-nav a { min-height: 44px; display: flex; align-items: center; }
+}
+@media(max-width: 600px) {
+  body.shopping-editorial {
+    --lua-page-title: clamp(30px,8vw,34px);
+    --lua-section-title: clamp(23px,6vw,25px);
+  }
+  html body.shopping-editorial main > .wrap,
+  html body.shopping-editorial main .related > .wrap,
+  html body.shopping-editorial main .journal-close > .wrap { width: calc(100% - 40px) !important; }
+  html body.shopping-editorial main article#article { padding-top: 16px !important; }
+  html body.shopping-editorial main .related .rel-grid { grid-template-columns: 1fr; }
+  .shopping-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare,.shopping-trip-list,.journal-close-inner) { grid-template-columns: 1fr; }
+  .shopping-editorial .shopping-links { column-gap: 14px; }
+  .shopping-editorial .journal-illustration:has(> template:only-child) { display: none; }
+}
+
+
+/* This guide uses a full-width photograph and a narrower reading measure. */
+html body.shopping-editorial main article#article #lua-shopping-guide .shopping-heading h1 {
+  font-size: var(--lua-page-title) !important;
+  font-weight: 400;
+  line-height: 1.12 !important;
+}
+html body.shopping-editorial main #article .shopping-heading {
+  margin-bottom: clamp(22px, 3vw, 40px);
+}
+html body.shopping-editorial main #article .shopping-summary,
+html body.shopping-editorial main #article .prose :is(p,li,dd) {
+  font-size: var(--lua-body-text) !important;
+  line-height: 1.65 !important;
+}
+html body.shopping-editorial main #article .shopping-banner {
+  max-width: none !important;
+  margin-bottom: clamp(24px, 4vw, 48px);
+}
+html body.shopping-editorial main #article .shopping-banner .cover {
+  max-height: none;
+  height: clamp(220px, 35vw, 430px);
+  aspect-ratio: auto;
+  object-position: center 54%;
+}
+html body.shopping-editorial main #article .prose h2 {
+  font-size: var(--lua-section-title) !important;
+}
+.shopping-editorial .shopping-faq details {
+  background: transparent;
+  padding-inline: 0;
+}
+.shopping-editorial .shopping-plan-mobile { display: none; }
+.shopping-editorial .journal-close-inner {
+  display: block;
+  background: #253a30;
+  color: #faf7ef;
+  padding: clamp(25px, 5vw, 58px);
+}
+.shopping-editorial .journal-close h2,
+.shopping-editorial .journal-close p { color: inherit !important; }
+.shopping-editorial .journal-close p { max-width: 54ch; }
+.shopping-editorial .journal-close .journal-enquire-link {
+  color: #24382e !important;
+  background: #f2e8d6;
+}
+@media (max-width: 900px) {
+  .shopping-editorial .shopping-plan-desktop { display: none; }
+  .shopping-editorial .shopping-plan-mobile { display: block; margin-top: 30px; }
+}
+
+/* Match the shared site typography's specificity on this page. */
+:is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #article .shopping-heading h1 {
+  font-size: var(--lua-page-title) !important;
+}
+:is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial main :is(.prose h2,.shopping-plan h2,.related h2,.journal-close h2) {
+  font-size: var(--lua-section-title) !important;
+}
+:is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #article .shopping-contents h2 {
+  font-size: 18px !important;
+}
+:is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #article :is(.shopping-summary,.prose p,.prose li,.prose dt,.prose dd) {
+  font-size: var(--lua-body-text) !important;
+  line-height: 1.65 !important;
+}
+:is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #article :is(.meta,figcaption,.shopping-trip-copy .shopping-trip-price) {
+  font-size: 13px !important;
+}
