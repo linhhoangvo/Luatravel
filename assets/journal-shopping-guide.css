@@ -2,7 +2,7 @@ body.shopping-editorial {
   --journal-paper: #fff;
   --journal-ink: #181818;
   --journal-muted: #555a58;
-  --journal-soft: #f5f5f2;
+  --journal-soft: #f7f8f6;
   --journal-pale: #ebede9;
   --journal-accent: #486078;
   --lua-page-title: 22px;
@@ -141,11 +141,11 @@ html body.shopping-editorial main #article .prose section > h2:first-child {
   border-radius: 4px;
   background: var(--journal-soft);
 }
-.shopping-editorial .prose .shopping-tip { margin-top: 34px; background: var(--journal-pale); }
+.shopping-editorial .prose .shopping-tip { margin-top: 34px; background: var(--journal-soft); }
 .shopping-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare,.shopping-trip-list) {
   display: grid;
   grid-template-columns: repeat(2,minmax(0,1fr));
-  gap: 16px 24px;
+  gap: 20px clamp(20px, 3vw, 42px);
   margin: 0;
 }
 .shopping-editorial .shopping-compare { grid-template-columns: repeat(3,minmax(0,1fr)); margin: 20px 0; }
@@ -303,7 +303,7 @@ html body.shopping-editorial main #article .prose h2 {
 /* Warm paper, compact headings and unboxed navigation for the craft guide. */
 html body.shopping-editorial main #article .shopping-heading .eyebrow {
   color: var(--journal-accent) !important;
-  letter-spacing: .15em;
+  letter-spacing: .18em;
   font-weight: 500 !important;
 }
 html body.shopping-editorial main #article .shopping-heading h1 {
@@ -403,5 +403,30 @@ html body.shopping-editorial main .related .rel-card small {
   letter-spacing: .09em;
 }
 html body.shopping-editorial main .related .rel-card-description {
+  color: var(--journal-muted) !important;
+}
+
+html body.shopping-editorial main #article .shopping-plan {
+  background: var(--journal-soft);
+  padding: clamp(18px, 2vw, 28px);
+}
+html body.shopping-editorial main #article .shopping-plan a {
+  padding-inline: 0;
+  background: transparent;
+  color: var(--journal-ink) !important;
+}
+html body.shopping-editorial main #article .shopping-plan a:hover {
+  color: var(--journal-accent) !important;
+  text-decoration: underline !important;
+  text-underline-offset: .25em;
+}
+.shopping-editorial .shopping-faq summary strong {
+  font-weight: 700;
+}
+.shopping-editorial .shopping-faq details[open] summary {
+  color: #304830;
+}
+html body.shopping-editorial main #article .shopping-plan p,
+html body.shopping-editorial main #article .prose :is(.shopping-facts,.shopping-packing,.shopping-compare) dd {
   color: var(--journal-muted) !important;
 }
