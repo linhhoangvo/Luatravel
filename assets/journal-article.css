@@ -290,3 +290,259 @@ html body footer.footer.lua-site-footer .lua-footer-social a{width:32px!importan
 @media(max-width:600px){
   .related .rel-grid{grid-template-columns:1fr}
 }
+
+/* Shared journal editorial layout. Tour pages use the legacy layout above. */
+body.journal-editorial {
+  --journal-paper: #faf7ef;
+  --journal-ink: #24382e;
+  --journal-muted: #465a4e;
+  --journal-soft: #f0eee4;
+  --journal-silk: #f2e8d6;
+  --lua-page-title: clamp(40px, 3.6vw, 48px);
+  --lua-section-title: clamp(26px, 2.3vw, 30px);
+  --lua-card-title: clamp(20px, 1.8vw, 23px);
+  --lua-small-title: 18px;
+  --lua-body-text: 17px;
+  --lua-caption: 13px;
+  --lua-control: 15px;
+  background: var(--journal-paper);
+  color: var(--journal-ink);
+}
+html body.journal-editorial main { background: var(--journal-paper) !important; color: var(--journal-ink); }
+html body.journal-editorial main > .wrap,
+html body.journal-editorial main .related > .wrap,
+html body.journal-editorial main .journal-close > .wrap {
+  width: min(1120px, calc(100% - 64px)) !important;
+  margin-inline: auto;
+}
+html body.journal-editorial main article#article {
+  max-width: none !important;
+  padding: 24px 0 52px !important;
+}
+html body.journal-editorial main .breadcrumb {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  text-align: left;
+  color: var(--journal-muted) !important;
+  font-size: 13px !important;
+  margin-top: 18px !important;
+}
+html body.journal-editorial main #article :is(.shopping-heading,.shopping-banner,.shopping-contents,.lua-reading-column,.prose) {
+  width: 100%;
+  max-width: 700px !important;
+  min-width: 0;
+  margin-inline: 0 !important;
+}
+html body.journal-editorial main #article .shopping-heading {
+  margin-bottom: 18px;
+  text-align: left;
+}
+html body.journal-editorial main #article h1 {
+  max-width: 700px;
+  margin: 6px 0 12px !important;
+  color: var(--journal-ink);
+  text-wrap: pretty;
+}
+html body.journal-editorial main #article .meta,
+html body.journal-editorial main #article .eyebrow {
+  color: var(--journal-muted) !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  margin-bottom: 10px !important;
+}
+.journal-editorial #article .shopping-summary { margin: 0 0 12px; }
+html body.journal-editorial main #article :is(.shopping-summary,.prose p,.prose li,.prose dd,.lua-reading-note p) {
+  color: var(--journal-ink) !important;
+}
+html body.journal-editorial main #article .shopping-banner figure,
+html body.journal-editorial main #article .shopping-inline-photo { margin: 0; }
+html body.journal-editorial main #article .cover,
+.journal-editorial .journal-media,
+.journal-editorial .shopping-inline-photo img,
+.journal-editorial .shopping-trip-cover,
+.journal-editorial .related .rel-card-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 8px;
+}
+html body.journal-editorial main #article .cover { margin: 0 0 8px !important; }
+html body.journal-editorial main #article .shopping-banner { margin-bottom: 24px; }
+html body.journal-editorial main #article figcaption {
+  color: var(--journal-muted) !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+}
+html body.journal-editorial main #article .shopping-contents { margin: 0 0 25px; }
+html body.journal-editorial main #article .shopping-contents h2 {
+  font-size: 18px !important;
+  margin: 0 0 4px !important;
+}
+.journal-editorial .shopping-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.journal-editorial .shopping-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none !important;
+  color: var(--journal-ink);
+}
+html body.journal-editorial main #article .lua-reading-layout {
+  display: grid;
+  grid-template-columns: minmax(0,700px) minmax(205px,250px);
+  gap: clamp(24px,5vw,76px);
+  align-items: start;
+  margin-top: 0;
+}
+html body.journal-editorial main #article .lua-reading-note {
+  position: sticky;
+  top: 28px;
+  width: auto;
+  padding: 20px;
+  background: var(--journal-soft);
+  color: var(--journal-ink);
+}
+html body.journal-editorial main #article .lua-reading-note h2 { margin: 0 0 6px !important; }
+.journal-editorial .shopping-plan a,
+.journal-editorial .journal-enquire-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 4px;
+  color: #fff !important;
+  background: var(--journal-ink);
+  text-decoration: none !important;
+  font-size: 15px;
+}
+html body.journal-editorial main #article .prose h2 {
+  margin: 37px 0 12px !important;
+  color: var(--journal-ink) !important;
+  scroll-margin-top: 24px;
+}
+html body.journal-editorial main #article .prose section > h2:first-child {
+  margin: 0 0 14px !important;
+}
+.journal-editorial .prose :is(.shopping-overview,.shopping-tip) {
+  padding: clamp(17px,3vw,28px);
+  margin: 0 0 32px;
+  border-radius: 8px;
+  background: var(--journal-soft);
+}
+.journal-editorial .prose .shopping-tip { margin-top: 34px; background: var(--journal-silk); }
+.journal-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare,.shopping-trip-list) {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 16px 24px;
+  margin: 0;
+}
+.journal-editorial .shopping-compare { grid-template-columns: repeat(3,minmax(0,1fr)); margin: 20px 0; }
+.journal-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare) dt { font-weight: 500; }
+.journal-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare) dd { margin: 3px 0 0; color: var(--journal-muted); }
+.journal-editorial .shopping-compare .journal-media { margin: 0 0 8px; }
+html body.journal-editorial main #article .shopping-inline-photo { margin: 20px 0 28px; }
+.journal-editorial .shopping-inline-photo figcaption { margin-top: 7px; }
+.journal-editorial .shopping-tours { margin: 30px 0; }
+.journal-editorial .shopping-trip { display: block; text-decoration: none !important; min-width: 0; }
+.journal-editorial .shopping-trip-copy { padding-top: 9px; }
+html body.journal-editorial main #article .shopping-trip h3 { margin: 0 0 5px !important; }
+html body.journal-editorial main #article .shopping-trip p { margin: 0 0 5px !important; }
+html body.journal-editorial main #article .shopping-trip .shopping-trip-price { font-size: 13px !important; color: var(--journal-muted) !important; }
+.journal-editorial .shopping-faq { margin: 34px 0; }
+.journal-editorial .shopping-faq details { border-bottom: 1px solid #d6d9cf; }
+.journal-editorial .shopping-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  padding: 9px 0;
+  cursor: pointer;
+  list-style: none;
+  line-height: 1.45;
+}
+.journal-editorial .shopping-faq summary::-webkit-details-marker { display: none; }
+.journal-editorial .shopping-faq summary::after {
+  content: '';
+  display: block;
+  flex: 0 0 13px;
+  height: 13px;
+  background: linear-gradient(currentColor,currentColor) center / 13px 1px no-repeat,
+    linear-gradient(currentColor,currentColor) center / 1px 13px no-repeat;
+}
+.journal-editorial .shopping-faq details[open] summary::after { background-size: 13px 1px, 0 0; }
+.journal-editorial .shopping-faq details p { margin: 0 0 12px; }
+html body.journal-editorial main .related { background: var(--journal-soft) !important; padding: 32px 0 40px !important; }
+html body.journal-editorial main .related .rel-card { border: 0 !important; padding: 0 !important; }
+html body.journal-editorial main .related .rel-card small,
+html body.journal-editorial main .related .rel-card span { color: var(--journal-muted) !important; }
+html body.journal-editorial main .related .rel-card strong { font-size: 21px !important; line-height: 1.35; margin: 7px 0; flex: initial; }
+.journal-editorial .rel-card-description { color: var(--journal-ink); margin: 0 0 9px; }
+.journal-editorial .journal-close { padding: 34px 0; }
+.journal-editorial .journal-close-inner {
+  display: grid;
+  grid-template-columns: minmax(0,2fr) minmax(0,1fr);
+  gap: 20px;
+  padding: clamp(19px,4vw,36px);
+  box-sizing: border-box;
+  background: var(--journal-silk);
+  border-radius: 8px;
+}
+.journal-editorial .journal-close h2 { margin: 0 0 6px; }
+.journal-editorial .journal-close p { margin: 0 0 12px; }
+.journal-editorial :is(a,summary,button):focus-visible {
+  outline: 2px solid #365c47;
+  outline-offset: 3px;
+}
+/* Match the shared typography selector priority for usable journal navigation. */
+:is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.journal-editorial #lua-page-header #lua-page-nav a {
+  font-size: 14px !important;
+}
+.journal-editorial #lua-page-header .lua-page-menu { min-width: 44px; min-height: 44px; }
+@media(max-width: 900px) {
+  html body.journal-editorial main #article .lua-reading-layout { grid-template-columns: minmax(0,700px); }
+  html body.journal-editorial main #article .lua-reading-note { position: static; }
+  html body.journal-editorial main #article .journal-mobile-enquiry:not(:empty) { margin: 30px 0; }
+  html body.journal-editorial #lua-page-header #lua-page-nav a { min-height: 44px; display: flex; align-items: center; }
+}
+@media(max-width: 600px) {
+  body.journal-editorial {
+    --lua-page-title: clamp(30px,8vw,34px);
+    --lua-section-title: clamp(23px,6vw,25px);
+  }
+  html body.journal-editorial main > .wrap,
+  html body.journal-editorial main .related > .wrap,
+  html body.journal-editorial main .journal-close > .wrap { width: calc(100% - 40px) !important; }
+  html body.journal-editorial main article#article { padding-top: 16px !important; }
+  html body.journal-editorial main .related .rel-grid { grid-template-columns: 1fr; }
+  .journal-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare,.shopping-trip-list,.journal-close-inner) { grid-template-columns: 1fr; }
+  .journal-editorial .shopping-links { column-gap: 14px; }
+  .journal-editorial .journal-illustration:has(> template:only-child) { display: none; }
+}
+
+/* The Journal article template also supports the archive's list-based contents. */
+html body.journal-editorial main #article .lua-article-toc.shopping-contents {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+.journal-editorial .lua-article-toc.shopping-contents ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.journal-editorial .lua-article-toc.shopping-contents a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none !important;
+}
+.journal-editorial .shopping-heading .shopping-summary {
+  font-size: var(--lua-body-text);
+  line-height: 1.65;
+}
