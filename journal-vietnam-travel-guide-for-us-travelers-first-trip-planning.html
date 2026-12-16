@@ -34,10 +34,11 @@
 .prose #veterans-tour{grid-template-columns:1fr}
 @media(min-width:761px){.prose #veterans-tour .us-card{display:grid;grid-template-columns:42% 1fr}.prose #veterans-tour img{height:100%;aspect-ratio:auto;min-height:0}}
 @media(max-width:760px){.prose .us-extra{grid-template-columns:minmax(0,1fr)}}
-@media(min-width:761px){.prose #trip-options{max-width:740px;margin-inline:auto;gap:16px}.prose #trip-options img{aspect-ratio:2/1}.prose #veterans-tour{max-width:740px;margin-inline:auto}.prose #veterans-tour .us-card{grid-template-columns:38% 1fr}}
+@media(min-width:761px){.prose #trip-options{max-width:840px;margin-inline:auto;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}.prose #trip-options .us-card:last-child:nth-child(3n+1){grid-column:2}.prose #trip-options .us-copy{padding:13px;font-size:14px}.prose #trip-options .us-copy b{font-size:18px}.prose #trip-options img{aspect-ratio:2/1}.prose #veterans-tour{max-width:740px;margin-inline:auto}.prose #veterans-tour .us-card{grid-template-columns:38% 1fr}}
 .prose .us-extra .us-copy{padding:15px;gap:6px;line-height:1.4}
 .prose .us-copy b{font-size:19px}
 @media(max-width:760px){.prose .us-extra .us-card img{aspect-ratio:2/1}}
+@media(min-width:561px) and (max-width:760px){.prose #trip-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
 </style>
 </head><body class="journal-editorial shopping-editorial journal-format">
 <header id="lua-page-header">
