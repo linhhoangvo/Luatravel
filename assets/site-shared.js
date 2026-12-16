@@ -6,8 +6,8 @@ const footerMarkup=`<div class="lua-footer-inner">
 <div class="lua-footer-grid">
 <div class="lua-footer-company"><a href="index.html" aria-label="Lúa Wellness Travel homepage"><img class="lua-footer-logo lua-footer-wellness-logo" src="assets/lua-wellness-wordmark.webp" alt="Lúa Wellness Travel"></a><p class="lua-footer-address">Group 10, Son Pho 1 Block, Hoi An Dong Ward,<br>Da Nang City, Vietnam</p><a href="mailto:info@luawellnesstravel.com">info@luawellnesstravel.com</a><a href="https://wa.me/84988849593" target="_blank" rel="noopener noreferrer">Phone / WhatsApp: +84 988 849 593</a></div>
 <div><h4>Explore</h4><ul><li><a href="destinations.html">Destinations</a></li><li><a href="tours.html">Our Tours</a></li><li><a href="hotels.html">Hotels</a></li><li><a href="cruise.html">Cruise</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="about.html">About Lúa</a></li><li><a href="blogs">Travel Journal</a></li><li><a href="contact.html">Contact us</a></li><li><a href="${eventsHref}">Weddings &amp; Private Events</a></li></ul></div>
-<div><h4>Support</h4><ul><li><a href="faq.html">Vietnam travel FAQ</a></li><li><a href="blogs#lua-practical-guides">Vietnam travel guides</a></li><li><a href="contact.html">Send an enquiry</a></li></ul></div></div>
+<div><h4>Company</h4><ul><li><a href="about.html">About Lúa</a></li><li><a href="blogs.html">Travel Journal</a></li><li><a href="contact.html">Contact us</a></li><li><a href="${eventsHref}">Weddings &amp; Private Events</a></li></ul></div>
+<div><h4>Support</h4><ul><li><a href="faq.html">Vietnam travel FAQ</a></li><li><a href="blogs.html#lua-practical-guides">Vietnam travel guides</a></li><li><a href="contact.html">Send an enquiry</a></li></ul></div></div>
 
 <div class="lua-footer-base"><div class="lua-footer-social" aria-label="Follow Lúa Wellness Travel on social media">
 <a href="https://www.facebook.com/LuaWellnessTravel" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
@@ -16,7 +16,7 @@ const footerMarkup=`<div class="lua-footer-inner">
 function standardizeTitles(){
   const selector='h1,h2,h3,h4,h5,h6,[role="heading"]';
   const applyTitleSize=title=>{
-    if(title.closest('header, footer, nav, [data-custom-heading-sizes], body.journal-editorial main'))return;
+    if(title.closest('header, footer, nav, [data-custom-heading-sizes]'))return;
     title.style.setProperty('font-size','22px','important');
   };
   document.querySelectorAll(selector).forEach(applyTitleSize);
@@ -40,9 +40,9 @@ function prepare(){
     const cta=nav.querySelector('.nav-cta,.hc-enquire,.lua-page-plan')||[...nav.querySelectorAll('a')].find(a=>/plan your trip|enquire/i.test(a.textContent));
     if(cta)nav.insertBefore(link,cta);else nav.append(link);
   }
-  if(nav && !nav.querySelector('a[href="blogs"],a[href="blogs.html"]')){
+  if(nav && !nav.querySelector('a[href="blogs.html"]')){
     const journal=document.createElement('a');
-    journal.href='blogs';
+    journal.href='blogs.html';
     journal.textContent='Travel Journal';
     journal.className='lua-journal-nav';
     const eventsLink=nav.querySelector('a[href="weddings-private-events.html"]');
@@ -54,7 +54,7 @@ function prepare(){
   if(cruiseLink && eventsLink)cruiseLink.after(eventsLink);
   // Keep navigation labels in title case, even on pages with legacy uppercase styles.
   if(nav){
-    const labels={'destinations.html':'Destinations','tours.html':'Our Tours','hotels.html':'Hotels','cruise.html':'Cruise','about.html':'About Lúa','blogs':'Travel Journal','blogs.html':'Travel Journal',[eventsHref]:eventsLabel};
+    const labels={'destinations.html':'Destinations','tours.html':'Our Tours','hotels.html':'Hotels','cruise.html':'Cruise','about.html':'About Lúa','blogs.html':'Travel Journal',[eventsHref]:eventsLabel};
     nav.querySelectorAll('a').forEach(link=>{
       const label=labels[link.getAttribute('href')];
       if(label && link.childElementCount===0)link.textContent=label;
@@ -83,7 +83,7 @@ function prepare(){
   else document.body.append(footer);
   const footerStyle=document.createElement('style');
   footerStyle.textContent=`
-@font-face{font-family:Lua Footer Spectral;src:url("assets/fonts/spectral/Spectral-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Lua Footer Spectral;src:url("assets/fonts/spectral/Spectral-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
 html body footer#lua-shared-footer {
   box-sizing:border-box;display:block;width:100%;margin:0!important;border:0!important;text-align:left!important;
   background:#1d211e!important;color:#cfd4ca!important;
@@ -162,33 +162,22 @@ html body #lua-shared-footer a:hover {text-decoration:underline}
 function addRelatedCovers(){
   const cards=[...document.querySelectorAll('.related .rel-grid a.rel-card')];
   if(!cards.length)return;
-  const archiveUrl=new URL('assets/blog-archive.js?v=editorial-review-1',document.baseURI);
+  const archiveUrl=new URL('assets/blog-archive.js',document.baseURI);
   const articlePath=value=>new URL(value,document.baseURI).pathname.replace(/(?:\.html|\/)+$/g,'');
   const showCovers=()=>{
-    const articles=new Map((window.LUA_BLOG_ARCHIVE||[]).filter(post=>post.url)
-      .map(post=>[articlePath(post.url),post]));
-    const sentences=new Intl.Segmenter('en-GB',{granularity:'sentence'});
+    const images=new Map((window.LUA_BLOG_ARCHIVE||[]).filter(post=>post.url&&post.image)
+      .map(post=>[articlePath(post.url),post.image]));
     for(const card of cards){
-      const post=articles.get(articlePath(card.href));
-      if(!post)continue;
-      if(post.image&&!card.querySelector('.rel-card-cover')){
-        const image=document.createElement('img');
-        image.className='rel-card-cover';
-        image.alt='';
-        image.loading='lazy';
-        image.decoding='async';
-        image.addEventListener('error',()=>image.remove(),{once:true});
-        image.src=new URL(post.image,document.baseURI).href;
-        card.prepend(image);
-      }
-      if(document.body.classList.contains('journal-editorial')&&post.excerpt&&!card.querySelector('.rel-card-description')){
-        const title=card.querySelector('strong');
-        if(!title)continue;
-        const description=document.createElement('p');
-        description.className='rel-card-description';
-        description.textContent=sentences.segment(post.excerpt).containing(0)?.segment.trim()||post.excerpt;
-        title.after(description);
-      }
+      const source=images.get(articlePath(card.href));
+      if(!source||card.querySelector('.rel-card-cover'))continue;
+      const image=document.createElement('img');
+      image.className='rel-card-cover';
+      image.alt='';
+      image.loading='lazy';
+      image.decoding='async';
+      image.addEventListener('error',()=>image.remove(),{once:true});
+      image.src=new URL(source,document.baseURI).href;
+      card.prepend(image);
     }
   };
   if(window.LUA_BLOG_ARCHIVE){showCovers();return;}
@@ -197,31 +186,6 @@ function addRelatedCovers(){
   script.addEventListener('load',showCovers,{once:true});
   document.head.append(script);
 }
-function prepareJournal(){
-  if(!document.body.classList.contains('journal-editorial'))return;
-  const enquiry=document.querySelector('[data-journal-enquiry]');
-  const mobileSlot=document.querySelector('.journal-mobile-enquiry');
-  const readingLayout=document.querySelector('[data-journal-reading]');
-  if(enquiry&&mobileSlot&&readingLayout){
-    const mobile=matchMedia('(max-width: 900px)');
-    const placeEnquiry=()=>{
-      const parent=mobile.matches?mobileSlot:readingLayout;
-      if(enquiry.parentElement!==parent)parent.append(enquiry);
-    };
-    placeEnquiry();
-    mobile.addEventListener('change',placeEnquiry);
-  }
-  for(const link of document.querySelectorAll('main a[href]')){
-    if(!/[↗→]/.test(link.textContent))continue;
-    const target=new URL(link.href,location.href);
-    const arrow=target.origin===location.origin?'→':'↗';
-    const textNodes=document.createTreeWalker(link,NodeFilter.SHOW_TEXT);
-    while(textNodes.nextNode()){
-      const text=textNodes.currentNode;
-      if(/[↗→]/.test(text.data))text.data=text.data.replace(/[↗→]/g,arrow);
-    }
-  }
-}
-function initialize(){prepare();prepareJournal();addRelatedCovers();}
+function initialize(){prepare();addRelatedCovers();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initialize,{once:true});else initialize();
 })();

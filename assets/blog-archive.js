@@ -5,8 +5,8 @@ window.LUA_BLOG_ARCHIVE=[
     "date": "30 Oct 2026",
     "author": "Hoàng Thị Như Ý",
     "topic": "Food & Culture",
-    "url": "journal-what-to-buy-in-hoi-an-handmade-souvenirs-and-local-crafts",
-    "image": "assets/journal/hoi-an-lantern-shop.webp",
+    "url": "journal-what-to-buy-in-hoi-an-handmade-souvenirs-and-local-crafts.html",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lantern_Shop_in_Hoi_An_1.jpg/1280px-Lantern_Shop_in_Hoi_An_1.jpg",
     "categories": [
       "Food & Culture",
       "Hoi An & Central"
@@ -21,7 +21,7 @@ window.LUA_BLOG_ARCHIVE=[
     "date": "29 Oct 2026",
     "author": "Hoàng Thị Như Ý",
     "topic": "Food & Culture",
-    "url": "journal-hoi-an-at-night-where-to-eat-drink-and-walk",
+    "url": "journal-hoi-an-at-night-where-to-eat-drink-and-walk.html",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2024-12-20_A_street_in_Hoi_An_at_night.jpg/960px-2024-12-20_A_street_in_Hoi_An_at_night.jpg",
     "categories": [
       "Food & Culture",
@@ -37,7 +37,7 @@ window.LUA_BLOG_ARCHIVE=[
     "date": "28 Oct 2026",
     "author": "Hoàng Thị Như Ý",
     "topic": "Hoi An & Central",
-    "url": "journal-thu-bon-river-in-hoi-an-where-to-walk-and-how-to-explore",
+    "url": "journal-thu-bon-river-in-hoi-an-where-to-walk-and-how-to-explore.html",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Thu_Bon_River_in_Hoi_An_1.jpg",
     "categories": [
       "Hoi An & Central"
@@ -52,7 +52,7 @@ window.LUA_BLOG_ARCHIVE=[
     "date": "26 Oct 2026",
     "author": "Hoàng Thị Như Ý",
     "topic": "Hoi An & Central",
-    "url": "journal-hoi-an-countryside-guide-cycling-villages-and-local-food",
+    "url": "journal-hoi-an-countryside-guide-cycling-villages-and-local-food.html",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Vegetables_in_Tr%C3%A0_Qu%E1%BA%BF_1.jpg/960px-Vegetables_in_Tr%C3%A0_Qu%E1%BA%BF_1.jpg",
     "categories": [
       "Hoi An & Central",
@@ -67,7 +67,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "How to Plan a Morning Food Tour in Hoi An",
     "date": "25 Oct 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-how-to-plan-a-morning-food-tour-in-hoi-an",
+    "url": "journal-how-to-plan-a-morning-food-tour-in-hoi-an.html",
     "topic": "Food & Culture",
     "image": "assets/culinary-journey/cooking.jpg",
     "categories": [
@@ -83,7 +83,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnamese Coffee Guide: What to Order in Hoi An and Beyond",
     "date": "24 Oct 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-vietnamese-coffee-guide-what-to-order-in-hoi-an-and-beyond",
+    "url": "journal-vietnamese-coffee-guide-what-to-order-in-hoi-an-and-beyond.html",
     "topic": "Food & Culture",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Vietnam_08_-_132_-_Vietnamese_coffee_%283185747640%29.jpg/960px-Vietnam_08_-_132_-_Vietnamese_coffee_%283185747640%29.jpg",
     "categories": [
@@ -99,7 +99,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnamese Calligraphy: Meaning, Materials and Workshop Tips",
     "date": "24 Oct 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-vietnamese-calligraphy-meaning-materials-and-workshop-tips",
+    "url": "journal-vietnamese-calligraphy-meaning-materials-and-workshop-tips.html",
     "topic": "Food & Culture",
     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Vietnamese_calligraphy.jpg",
     "categories": [
@@ -114,7 +114,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Hoi An Calligraphy and Tea: A Two-Hour Cultural Experience",
     "date": "16 Oct 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-hoi-an-calligraphy-and-tea-a-two-hour-cultural-experience",
+    "url": "journal-hoi-an-calligraphy-and-tea-a-two-hour-cultural-experience.html",
     "topic": "Food & Culture",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Ong_do_Van_Mieu.JPG/960px-Ong_do_Van_Mieu.JPG",
     "categories": [
@@ -130,7 +130,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnam Luxury Wellness Trips for US Travelers",
     "date": "30 Sep 2026",
     "author": "Lúa Wellness Travel",
-    "url": "journal-vietnam-luxury-wellness-trips-for-us-travelers",
+    "url": "journal-vietnam-luxury-wellness-trips-for-us-travelers.html",
     "topic": "Wellness",
     "image": "assets/hotel-galleries/tia-wellness-resort/01.jpg",
     "categories": [
@@ -146,7 +146,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnam Travel Guide for US Travelers: First-Trip Planning",
     "date": "30 Sep 2026",
     "author": "Nhu Y",
-    "url": "journal-vietnam-travel-guide-for-us-travelers-first-trip-planning",
+    "url": "journal-vietnam-travel-guide-for-us-travelers-first-trip-planning.html",
     "topic": "Planning & Practical",
     "image": "ha%20noi%201.jpg",
     "categories": [
@@ -161,7 +161,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnam Beach Resorts for a Honeymoon: How to Choose",
     "date": "29 Sep 2026",
     "author": "Nhu Y",
-    "url": "journal-vietnam-beach-resorts-for-a-honeymoon-how-to-choose",
+    "url": "journal-vietnam-beach-resorts-for-a-honeymoon-how-to-choose.html",
     "topic": "Honeymoon & Couples",
     "image": "assets/hotel-galleries/six-senses-ninh-van-bay/02.jpg",
     "categories": [
@@ -177,7 +177,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "10 or 14 Days in Vietnam: Private Luxury Itineraries",
     "date": "29 Sep 2026",
     "author": "Nhu Y",
-    "url": "journal-10-or-14-days-in-vietnam-private-luxury-itineraries",
+    "url": "journal-10-or-14-days-in-vietnam-private-luxury-itineraries.html",
     "topic": "Planning & Practical",
     "image": "ha%20noi%202.jpg",
     "categories": [
@@ -192,7 +192,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnam Travel Guide for European Visitors",
     "date": "29 Sep 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-vietnam-travel-guide-for-european-visitors",
+    "url": "journal-vietnam-travel-guide-for-european-visitors.html",
     "topic": "Planning & Practical",
     "image": "ha%20giang%201.jpg",
     "categories": [
@@ -207,7 +207,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnam from the UK: A First Luxury Trip of 10–14 Days",
     "date": "29 Sep 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-vietnam-from-the-uk-a-first-luxury-trip-of-10-14-days",
+    "url": "journal-vietnam-from-the-uk-a-first-luxury-trip-of-10-14-days.html",
     "topic": "Planning & Practical",
     "image": "ha%20noi%203.jpg",
     "categories": [
@@ -222,7 +222,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnam Honeymoon Planning for Australian Travellers",
     "date": "29 Sep 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-vietnam-honeymoon-planning-for-australian-travellers",
+    "url": "journal-vietnam-honeymoon-planning-for-australian-travellers.html",
     "topic": "Honeymoon & Couples",
     "image": "honeymoon%20picture.jpg",
     "categories": [
@@ -238,7 +238,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnam Wellness Retreats for Australian Travellers",
     "date": "29 Sep 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-vietnam-wellness-retreats-for-australian-travellers",
+    "url": "journal-vietnam-wellness-retreats-for-australian-travellers.html",
     "topic": "Wellness",
     "image": "assets/hotel-galleries/tia-wellness-resort/02.jpg",
     "categories": [
@@ -254,7 +254,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Hoi An or Da Nang for a Honeymoon? A Couple’s Guide",
     "date": "30 Aug 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-hoi-an-or-da-nang-for-a-honeymoon-a-couple-s-guide",
+    "url": "journal-hoi-an-or-da-nang-for-a-honeymoon-a-couple-s-guide.html",
     "topic": "Honeymoon & Couples",
     "image": "assets/hoi-an-beach-wedding.jpg",
     "categories": [
@@ -270,7 +270,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Is Khe Sanh Coffee Country Worth the Trip from Hue?",
     "date": "30 Aug 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-is-khe-sanh-coffee-country-worth-the-trip-from-hue",
+    "url": "journal-is-khe-sanh-coffee-country-worth-the-trip-from-hue.html",
     "topic": "Food & Culture",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Khe_Sanh_thung_l%C5%A9ng%2C_th5n2023_%28c%C3%A2y_c%C3%A0_ph%C3%AA_Khe_Sanh%2C_hoa_c%C3%A0_ph%C3%AA_tr%E1%BA%AFng%29_%2810%29.jpg/960px-Khe_Sanh_thung_l%C5%A9ng%2C_th5n2023_%28c%C3%A2y_c%C3%A0_ph%C3%AA_Khe_Sanh%2C_hoa_c%C3%A0_ph%C3%AA_tr%E1%BA%AFng%29_%2810%29.jpg",
     "categories": [
@@ -286,7 +286,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Quang Tri Travel Guide: Local Food, History and Coffee",
     "date": "30 Aug 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-quang-tri-travel-guide-local-food-history-and-coffee",
+    "url": "journal-quang-tri-travel-guide-local-food-history-and-coffee.html",
     "topic": "Hoi An & Central",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_Tr%E1%BB%8B_%28C%E1%BB%95ng_th%C3%A0nh%29%2C_T%E1%BA%BFt_n%C4%83m_2018_%2846%29.jpg/960px-Th%C3%A0nh_c%E1%BB%95_Qu%E1%BA%A3ng_Tr%E1%BB%8B_%28C%E1%BB%95ng_th%C3%A0nh%29%2C_T%E1%BA%BFt_n%C4%83m_2018_%2846%29.jpg",
     "categories": [
@@ -302,7 +302,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "7 Days in Central Vietnam for Couples: Da Nang, Hoi An and Hue",
     "date": "30 Aug 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-7-days-in-central-vietnam-for-couples-da-nang-hoi-an-and-hue",
+    "url": "journal-7-days-in-central-vietnam-for-couples-da-nang-hoi-an-and-hue.html",
     "topic": "Honeymoon & Couples",
     "image": "assets/lang-co-wedding-beach.webp",
     "categories": [
@@ -318,7 +318,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Hue Travel Guide: Imperial Sites, Food and Where to Stay",
     "date": "30 Aug 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-hue-travel-guide-imperial-sites-food-and-where-to-stay",
+    "url": "journal-hue-travel-guide-imperial-sites-food-and-where-to-stay.html",
     "topic": "Hoi An & Central",
     "image": "Hue.jpg",
     "categories": [
@@ -334,7 +334,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Is Pu Luong Worth Visiting? A First-Time Guide",
     "date": "30 Aug 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-is-pu-luong-worth-visiting-a-first-time-guide",
+    "url": "journal-is-pu-luong-worth-visiting-a-first-time-guide.html",
     "topic": "Northern Vietnam",
     "image": "assets/pu-luong-tour/rice-fields.webp",
     "categories": [
@@ -349,7 +349,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Mu Cang Chai Travel Guide: A Three-Day Terrace Itinerary",
     "date": "30 Aug 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-mu-cang-chai-travel-guide-a-three-day-terrace-itinerary",
+    "url": "journal-mu-cang-chai-travel-guide-a-three-day-terrace-itinerary.html",
     "topic": "Northern Vietnam",
     "image": "assets/hotel-galleries/garrya-mu-cang-chai/01.jpg",
     "categories": [
@@ -364,7 +364,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Phong Nha Travel Guide: Caves, Lodges and a Two-Night Plan",
     "date": "29 Aug 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-phong-nha-travel-guide-caves-lodges-and-a-two-night-plan",
+    "url": "journal-phong-nha-travel-guide-caves-lodges-and-a-two-night-plan.html",
     "topic": "Hoi An & Central",
     "image": "assets/phong-nha-oxalis-cover.webp",
     "categories": [
@@ -379,7 +379,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Hoi An Wellness Travel Guide: Where to Stay and What to Do",
     "date": "30 Aug 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-hoi-an-wellness-travel-guide-where-to-stay-and-what-to-do",
+    "url": "journal-hoi-an-wellness-travel-guide-where-to-stay-and-what-to-do.html",
     "topic": "Wellness",
     "image": "assets/hotel-galleries/namia-river-retreat/03.jpg",
     "categories": [
@@ -395,7 +395,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Da Nang vs Hoi An for a Private Pool Villa",
     "date": "29 Aug 2026",
     "author": "Hoàng Thị Như Ý",
-    "url": "journal-da-nang-vs-hoi-an-for-a-private-pool-villa",
+    "url": "journal-da-nang-vs-hoi-an-for-a-private-pool-villa.html",
     "topic": "Hoi An & Central",
     "image": "assets/hotel-galleries/four-seasons-resort-the-nam-hai/02.jpg",
     "categories": [
@@ -411,7 +411,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Moc Chau Travel Guide: Tea Hills, Farms and a Two-Night Stay",
     "date": "29 Aug 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-moc-chau-travel-guide-tea-hills-farms-and-a-two-night-stay",
+    "url": "journal-moc-chau-travel-guide-tea-hills-farms-and-a-two-night-stay.html",
     "topic": "Northern Vietnam",
     "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Chemocchau.jpg",
     "categories": [
@@ -426,7 +426,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "7 Days in Northern Vietnam for Couples: Hanoi, Ninh Binh and Ha Long",
     "date": "29 Aug 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-7-days-in-northern-vietnam-for-couples-hanoi-ninh-binh-and-ha-long",
+    "url": "journal-7-days-in-northern-vietnam-for-couples-hanoi-ninh-binh-and-ha-long.html",
     "topic": "Honeymoon & Couples",
     "image": "Ha%20Long%20Bay%20hero%20m%E1%BB%9Bi.jpg",
     "categories": [
@@ -442,7 +442,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Where to Stay in Mu Cang Chai: Views, Comfort and Access",
     "date": "29 Aug 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-where-to-stay-in-mu-cang-chai-views-comfort-and-access",
+    "url": "journal-where-to-stay-in-mu-cang-chai-views-comfort-and-access.html",
     "topic": "Northern Vietnam",
     "image": "assets/hotel-galleries/garrya-mu-cang-chai/02.jpg",
     "categories": [
@@ -457,7 +457,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Best Time to Visit Mai Chau and Pu Luong",
     "date": "29 Aug 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-best-time-to-visit-mai-chau-and-pu-luong",
+    "url": "journal-best-time-to-visit-mai-chau-and-pu-luong.html",
     "topic": "Northern Vietnam",
     "image": "assets/pu-luong-tour/terraces.webp",
     "categories": [
@@ -473,7 +473,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Mai Chau, Pu Luong or Sapa: Which Hanoi Getaway Fits Your Trip?",
     "date": "29 Aug 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-mai-chau-pu-luong-or-sapa-which-hanoi-getaway-fits-your-trip",
+    "url": "journal-mai-chau-pu-luong-or-sapa-which-hanoi-getaway-fits-your-trip.html",
     "topic": "Northern Vietnam",
     "image": "assets/hotel-galleries/topas-ecolodge-sapa/01.jpg",
     "categories": [
@@ -488,7 +488,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Where to Stay in Mai Chau and Pu Luong: Homestay or Lodge?",
     "date": "29 Aug 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-where-to-stay-in-mai-chau-and-pu-luong-homestay-or-lodge",
+    "url": "journal-where-to-stay-in-mai-chau-and-pu-luong-homestay-or-lodge.html",
     "topic": "Northern Vietnam",
     "image": "assets/hotel-galleries/mai-chau-ecolodge/01.jpg",
     "categories": [
@@ -503,7 +503,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Thanh Ha Pottery Village: What to See and How to Visit",
     "date": "20 Jul 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-thanh-ha-pottery-village-what-to-see-and-how-to-visit",
+    "url": "journal-thanh-ha-pottery-village-what-to-see-and-how-to-visit.html",
     "topic": "Food & Culture",
     "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Con_th%E1%BB%95i_-_L%C3%A0ng_g%E1%BB%91m_Thanh_H%C3%A0%2C_H%E1%BB%99i_An%2C_Vi%E1%BB%87t_Nam.jpg",
     "categories": [
@@ -519,7 +519,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Cam Thanh Coconut Forest: How to Choose a Basket Boat Ride",
     "date": "20 Jul 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-cam-thanh-coconut-forest-how-to-choose-a-basket-boat-ride",
+    "url": "journal-cam-thanh-coconut-forest-how-to-choose-a-basket-boat-ride.html",
     "topic": "Hoi An & Central",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Basket_Boat_and_the_Bamboo_forest_%28Unsplash%29.jpg/960px-Basket_Boat_and_the_Bamboo_forest_%28Unsplash%29.jpg",
     "categories": [
@@ -534,7 +534,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "How to Spend Two Days in Hue",
     "date": "31 Jul 2026",
     "author": "Nhu Y",
-    "url": "journal-how-to-spend-two-days-in-hue",
+    "url": "journal-how-to-spend-two-days-in-hue.html",
     "topic": "Hoi An & Central",
     "image": "Hues.jpg",
     "categories": [
@@ -549,7 +549,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Nha Trang Travel Guide: Beach, Islands and Where to Stay",
     "date": "31 Jul 2026",
     "author": "Nhu Y",
-    "url": "journal-nha-trang-travel-guide-beach-islands-and-where-to-stay",
+    "url": "journal-nha-trang-travel-guide-beach-islands-and-where-to-stay.html",
     "topic": "Southern & Beaches",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/B%C3%A3i_t%E1%BA%AFm_Tr%E1%BA%A7n_Ph%C3%BA_tr%C3%AAn_b%E1%BB%9D_bi%E1%BB%83n_Nha_Trang.jpeg/960px-B%C3%A3i_t%E1%BA%AFm_Tr%E1%BA%A7n_Ph%C3%BA_tr%C3%AAn_b%E1%BB%9D_bi%E1%BB%83n_Nha_Trang.jpeg",
     "categories": [
@@ -564,7 +564,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Da Nang Travel Guide: Beaches, Sights and Day Trips",
     "date": "30 Jul 2026",
     "author": "Nhu Y",
-    "url": "journal-da-nang-travel-guide-beaches-sights-and-day-trips",
+    "url": "journal-da-nang-travel-guide-beaches-sights-and-day-trips.html",
     "topic": "Hoi An & Central",
     "image": "assets/hotel-galleries/intercontinental-danang-sun-peninsula-resort/01.jpg",
     "categories": [
@@ -580,7 +580,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Ha Giang Travel Guide: Planning a Mountain Road Trip",
     "date": "17 Jul 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-ha-giang-travel-guide-planning-a-mountain-road-trip",
+    "url": "journal-ha-giang-travel-guide-planning-a-mountain-road-trip.html",
     "topic": "Northern Vietnam",
     "image": "Ha%20Giang.jpg",
     "categories": [
@@ -595,7 +595,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Ninh Binh Travel Guide: Trang An, Tam Coc & Two Days",
     "date": "25 Jul 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-ninh-binh-travel-guide-trang-an-tam-coc-and-two-day-plans",
+    "url": "journal-ninh-binh-travel-guide-trang-an-tam-coc-and-two-day-plans.html",
     "topic": "Northern Vietnam",
     "image": "assets/hotel-galleries/tam-coc-garden-resort/01.jpg",
     "categories": [
@@ -610,7 +610,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Hanoi Travel Guide: What to Do on Your First Two Days",
     "date": "24 Jul 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-hanoi-travel-guide-what-to-do-on-your-first-two-days",
+    "url": "journal-hanoi-travel-guide-what-to-do-on-your-first-two-days.html",
     "topic": "Northern Vietnam",
     "image": "ha%20noi%204.jpg",
     "categories": [
@@ -625,7 +625,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Ha Long Bay, Lan Ha or Bai Tu Long: Which Cruise Route?",
     "date": "23 Jul 2026",
     "author": "Nguyễn Thị Phương Thảo",
-    "url": "journal-ha-long-bay-lan-ha-or-bai-tu-long-which-cruise-route",
+    "url": "journal-ha-long-bay-lan-ha-or-bai-tu-long-which-cruise-route.html",
     "topic": "Northern Vietnam",
     "image": "assets/honeymoon-tour/2.jpg",
     "categories": [
@@ -640,7 +640,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Where to Base Yourself in Hoi An: Town, River or Beach?",
     "date": "30 Jul 2026",
     "author": "Nhu Y",
-    "url": "journal-where-to-base-yourself-in-hoi-an-town-river-or-beach",
+    "url": "journal-where-to-base-yourself-in-hoi-an-town-river-or-beach.html",
     "topic": "Hoi An & Central",
     "image": "hoi%20an5.avif",
     "categories": [
@@ -655,7 +655,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "How to Choose a Luxury Ha Long Bay Cruise",
     "date": "18 Jul 2026",
     "author": "Lúa Wellness Travel",
-    "url": "journal-how-to-choose-a-luxury-ha-long-bay-cruise",
+    "url": "journal-how-to-choose-a-luxury-ha-long-bay-cruise.html",
     "topic": "Northern Vietnam",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ha_Long_bay.jpg",
     "categories": [
@@ -671,7 +671,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Is Vietnam a Good Honeymoon Destination? Routes for Couples",
     "date": "13 Jul 2026",
     "author": "Hoang Linh",
-    "url": "journal-is-vietnam-a-good-honeymoon-destination-routes-for-couples",
+    "url": "journal-is-vietnam-a-good-honeymoon-destination-routes-for-couples.html",
     "topic": "Honeymoon & Couples",
     "image": "assets/honeymoon-tour/4.jpg",
     "categories": [
@@ -686,7 +686,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Hoi An Boutique Hotels and Wellness Resorts: What to Compare",
     "date": "11 Jul 2026",
     "author": "Nhu Y",
-    "url": "journal-hoi-an-boutique-hotels-and-wellness-resorts-what-to-compare",
+    "url": "journal-hoi-an-boutique-hotels-and-wellness-resorts-what-to-compare.html",
     "topic": "Wellness",
     "image": "assets/hotel-galleries/boutique-hoi-an-resort/01.jpg",
     "categories": [
@@ -702,7 +702,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "How to Choose a Luxury Wellness Resort in Vietnam",
     "date": "5 Apr 2026",
     "author": "Mia Nguyen",
-    "url": "journal-how-to-choose-a-luxury-wellness-resort-in-vietnam",
+    "url": "journal-how-to-choose-a-luxury-wellness-resort-in-vietnam.html",
     "topic": "Wellness",
     "image": "assets/hotel-galleries/banyan-tree-lang-co/01.webp",
     "categories": [
@@ -717,7 +717,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Hoi An Travel Guide for First-Time Visitors",
     "date": "4 Apr 2026",
     "author": "Thao Phuong",
-    "url": "journal-hoi-an-travel-guide-for-first-time-visitors",
+    "url": "journal-hoi-an-travel-guide-for-first-time-visitors.html",
     "topic": "Hoi An & Central",
     "image": "c4790bc6af2211bea9a9f19bb540dba5%20(2).jpg",
     "categories": [
@@ -733,7 +733,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Slow Travel in Hoi An: Tea, Spa and Easy Countryside Days",
     "date": "3 Apr 2026",
     "author": "Mia Nguyen",
-    "url": "journal-slow-travel-in-hoi-an-tea-spa-and-easy-countryside-days",
+    "url": "journal-slow-travel-in-hoi-an-tea-spa-and-easy-countryside-days.html",
     "topic": "Wellness",
     "image": "assets/hotel-galleries/namia-river-retreat/04.jpg",
     "categories": [
@@ -749,7 +749,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Northern Vietnam Wellness Getaways: Mountains, Rice Fields and Slow Stays",
     "date": "2 Apr 2026",
     "author": "Thao Phuong",
-    "url": "journal-northern-vietnam-wellness-getaways-mountains-rice-fields-and-slow-stays",
+    "url": "journal-northern-vietnam-wellness-getaways-mountains-rice-fields-and-slow-stays.html",
     "topic": "Wellness",
     "image": "assets/hotel-galleries/avana-retreat/01.jpg",
     "categories": [
@@ -765,7 +765,7 @@ window.LUA_BLOG_ARCHIVE=[
     "title": "Vietnam Wellness Retreats: Hotel Spa or Structured Programme?",
     "date": "1 Apr 2026",
     "author": "Thao Phuong",
-    "url": "journal-vietnam-wellness-retreats-hotel-spa-or-structured-programme",
+    "url": "journal-vietnam-wellness-retreats-hotel-spa-or-structured-programme.html",
     "topic": "Wellness",
     "image": "assets/hotel-galleries/six-senses-ninh-van-bay/03.jpg",
     "categories": [
@@ -776,7 +776,7 @@ window.LUA_BLOG_ARCHIVE=[
     "updated": "2026-12-09"
   },
   {
-    "url": "vietnam-visa-guide",
+    "url": "vietnam-visa-guide.html",
     "title": "Vietnam visa and e-visa guide",
     "topic": "Planning & Practical",
     "categories": [
@@ -789,7 +789,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Lúa Wellness Travel"
   },
   {
-    "url": "best-time-to-visit-vietnam",
+    "url": "best-time-to-visit-vietnam.html",
     "title": "Best time to visit Vietnam by region",
     "topic": "Planning & Practical",
     "categories": [
@@ -802,7 +802,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Lúa Wellness Travel"
   },
   {
-    "url": "vietnam-first-trip-itineraries",
+    "url": "vietnam-first-trip-itineraries.html",
     "title": "Vietnam itineraries for 7, 10 or 14 days",
     "topic": "Planning & Practical",
     "categories": [
@@ -815,7 +815,7 @@ window.LUA_BLOG_ARCHIVE=[
     "author": "Lúa Wellness Travel"
   },
   {
-    "url": "hoi-an-vs-da-nang",
+    "url": "hoi-an-vs-da-nang.html",
     "title": "Hoi An or Da Nang: where should you stay?",
     "topic": "Hoi An & Central",
     "categories": [
