@@ -215,7 +215,7 @@ html body.shopping-editorial main .related .rel-card strong { font-size: var(--l
   outline: 2px solid #304830;
   outline-offset: 3px;
 }
-/* Match the shared typography selector priority for usable journal navigation. */
+
 :is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #lua-page-header #lua-page-nav a {
   font-size: 11px !important;
 }
@@ -238,7 +238,7 @@ html body.shopping-editorial main .related .rel-card strong { font-size: var(--l
 }
 
 
-/* This guide uses a full-width photograph and a narrower reading measure. */
+
 html body.shopping-editorial main article#article #lua-shopping-guide .shopping-heading h1 {
   max-width: 900px;
   font-size: var(--lua-page-title) !important;
@@ -290,7 +290,7 @@ html body.shopping-editorial main #article .prose h2 {
   .shopping-editorial .shopping-plan-mobile { display: block; margin-top: 30px; }
 }
 
-/* Match the shared site typography's specificity on this page. */
+
 :is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #article .shopping-heading h1 {
   font-size: var(--lua-page-title) !important;
 }
@@ -308,7 +308,7 @@ html body.shopping-editorial main #article .prose h2 {
   font-size: var(--lua-caption) !important;
 }
 
-/* Warm paper, compact headings and unboxed navigation for the craft guide. */
+
 html body.shopping-editorial main #article .shopping-heading .eyebrow {
   color: var(--journal-accent) !important;
   letter-spacing: .18em;
@@ -360,7 +360,7 @@ html body.shopping-editorial main .related .rel-card {
 
 .shopping-editorial #article .shopping-summary { max-width: 700px; }
 
-/* Let the article and sidebar share the desktop width. */
+
 html body.shopping-editorial main #article .lua-reading-layout {
   width: 100%;
   max-width: none;
@@ -377,7 +377,7 @@ html body.shopping-editorial main #article .lua-reading-layout {
   .shopping-editorial .shopping-facts { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 
-/* Pair the lead with the lantern photograph on larger screens. */
+
 html body.shopping-editorial main #article .shopping-hero {
   display: grid;
   gap: clamp(20px, 4vw, 64px);
@@ -417,7 +417,7 @@ html body.shopping-editorial footer.lua-site-footer {
   background: #1c211d !important;
 }
 
-/* Use the same image framing and type spacing across the editorial cards. */
+
 html body.shopping-editorial main .related .rel-card-cover {
   aspect-ratio: 3 / 2;
   margin-bottom: 14px;

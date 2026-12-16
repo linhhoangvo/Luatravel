@@ -16,7 +16,7 @@ footer.lua-site-footer .lua-footer-base{margin-top:24px!important}
 @media(max-width:680px){html body main .lua-button{width:auto!important}html body header nav a.lua-partner-nav{font-size:12px!important}}
 
 
-/* Plan your trip: soft off-white outlined button matching Discover reference. */
+
 html body header.header nav.nav > a.nav-cta,
 html body header.header nav.nav > a[href="contact.html"].nav-cta{
  background:#F8F8F6!important;background-color:#F8F8F6!important;
@@ -30,7 +30,7 @@ html body header.header nav.nav > a.nav-cta:focus-visible{
  border-color:#AAB8AB!important;color:#304639!important;
 }
 
-/* Header colour aligned with the near-black Lua footer — 2026-11-16. */
+
 html body header.header,
 html body header.lj-header,
 html body header.lc-detail-header,
@@ -48,6 +48,6 @@ html body header.header button.menu {color:#f7f7f5!important}
   html body header.header nav.nav.open {background:#181818!important;background-color:#181818!important}
 }
 
-/* Shared fallback for Lúa site-wide Jost Light editorial body text — 2026-11-19 */
+
 @import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap');
 html body main section:not(.hero) p,html body main article p,html body main li,html body main blockquote,html body .article-body p,html body .post-content p{font-family:'Jost','Helvetica Neue',Arial,sans-serif!important;font-weight:300!important;letter-spacing:.008em!important;line-height:1.7!important}

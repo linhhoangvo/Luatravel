@@ -110,7 +110,7 @@
   });
   render();
 
-  // The production publishing service adds staff articles to the existing archive.
+
   if (['luawellnesstravel.com', 'www.luawellnesstravel.com'].includes(location.hostname)) {
     fetch('/journal-live/index.json', { cache: 'no-store' })
       .then(response => response.ok ? response.json() : [])
@@ -121,6 +121,6 @@
         showFeaturedFirst();
         render();
       })
-      .catch(() => { /* Keep the existing archive available. */ });
+      .catch(() => {  });
   }
 })();

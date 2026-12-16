@@ -1,5 +1,4 @@
-/* Lua Travel — refined compact editorial typography (November 2026)
-   Shared across the homepage, tour listings, itineraries and supporting pages. */
+
 html{font-size:15px}
 body{font-size:13px!important;line-height:1.6!important}
 h1{font-size:clamp(2.35rem,4.2vw,4rem)!important;line-height:1.12!important}

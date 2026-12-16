@@ -1,6 +1,4 @@
-/* LUA TRAVEL — Black Tomato-inspired colour palette (2026-11-11)
-   Palette reference: white, near-black, restrained dark forest & slate.
-   Original branding, images, layout and typography remain Lua's own. */
+
 :root{
  --lua-white:#FFFFFF;
  --lua-offwhite:#F5F5F2;
@@ -67,13 +65,13 @@ p,.lead,.note,.facts p{color:#555A58}
 .lc-detail-eyebrow,.lj-eyebrow,.lj-card .lj-eyebrow{color:#486078!important}
 .lj-card h2,.lj-article h1,.lj-copy h2,.lc-detail-title h1{color:#181818!important}
 .lj-copy,.lj-card p{color:#555A58!important}
-/* Keep text white wherever it sits directly on photography. */
+
 .hero h1,.hero p,.banner h1,.banner p,.lua-featured .lua-feature h3,.lua-featured .lua-feature-copy h3,.lua-featured .lua-feature-copy p,.lc-card-photo span,.lua-showcase-hero h1,.lua-showcase-hero p{color:#fff!important}
-/* Do not recolour or filter client-provided photos. */
+
 .lua-featured .lua-feature>img,.lua-philosophy-stories img,.lc-card-photo img,.hc-card-image,.hc-overview-photo img{filter:none!important}
 @media(max-width:750px){.header .nav{background:#fff!important}.header .nav a{color:#181818!important}}
 
-/* Footer hard reset — exact high-specificity rules to prevent older Namia overrides */
+
 html body footer.footer.lua-site-footer,
 html body footer.lua-site-footer,
 html body footer.footer,

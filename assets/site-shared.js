@@ -1,4 +1,4 @@
-/* Shared Lua navigation, footer links and media behaviour. Loaded on static GitHub Pages. */
+
 (()=>{'use strict';
 const eventsHref='weddings-private-events.html';
 const eventsLabel='Weddings & Private Events';
@@ -52,7 +52,7 @@ function prepare(){
   const cruiseLink=nav?.querySelector('a[href="cruise.html"]');
   const eventsLink=nav?.querySelector(`a[href="${eventsHref}"]`);
   if(cruiseLink && eventsLink)cruiseLink.after(eventsLink);
-  // Keep navigation labels in title case, even on pages with legacy uppercase styles.
+
   if(nav){
     const labels={'destinations.html':'Destinations','tours.html':'Our Tours','hotels.html':'Hotels','cruise.html':'Cruise','about.html':'About Lúa','blogs.html':'Travel Journal',[eventsHref]:eventsLabel};
     nav.querySelectorAll('a').forEach(link=>{

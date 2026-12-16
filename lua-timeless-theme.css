@@ -1,6 +1,4 @@
-/* LUA TRAVEL — Shared Quiet Luxury / Timeless theme, 10 November 2026.
-   Inspired by warm materiality and restrained typography; original Lua identity retained.
-   Loaded after page-specific styles to unify the full site without changing layout. */
+
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap');
 :root{
  --green:#403731;--deep:#362E2B;--cream:#F5F2EB;--soft:#EEEAE2;
@@ -58,13 +56,13 @@ p,.lead,.tile p,.day p,.note,.facts p{color:#746B64}
 .lua-site-footer .lua-footer-base{border-color:#76685E!important}
 .lua-site-footer .lua-footer-logo{filter:brightness(0) invert(1)!important}
 .lua-site-footer a:hover,.footer a:hover{color:#FFF!important}
-/* Soft warm photo grading for gallery/tour imagery only, never logos. */
+
 .tile img,.tour-img img,.lt-photo-grid img,.destination img,
 .lua-best-image img,.lua-how-editorial img{
  filter:sepia(.09) saturate(.86) contrast(.97)!important;
 }
 .tile:hover img,.tour:hover .tour-img img,.destination:hover img{filter:sepia(.07) saturate(.94) contrast(.99)!important}
-/* Homepage already has bespoke layout and palette; only unify foundational color. */
+
 body:has(.lua-showcase-hero) .header{background:#F1EDE5!important}
 body:has(.lua-showcase-hero) .header .logo .lua-logo-wordmark{color:#403731!important}
 body:has(.lua-showcase-hero) .hero h1,

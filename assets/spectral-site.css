@@ -2,7 +2,7 @@
 @font-face{font-family:"Lua Spectral";src:url("fonts/spectral/Spectral-Medium.ttf") format("truetype");font-style:normal;font-weight:500;font-display:swap}
 @font-face{font-family:"Lua Spectral";src:url("fonts/spectral/Spectral-Italic.ttf") format("truetype");font-style:italic;font-weight:400;font-display:swap}
 
-/* Keep the existing homepage hierarchy as the reference for inside pages. */
+
 :root {
   --lua-page-title:clamp(37.5px,5vw,84px);
   --lua-section-title:clamp(27px,2.6vw,40px);
@@ -75,7 +75,7 @@
   line-height:1.65!important;
 }
 
-/* Interior navigation shares the same layout and colors across page templates. */
+
 html body #lua-page-header {
   position:relative!important;
   inset:auto!important;

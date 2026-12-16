@@ -31,7 +31,7 @@ footer{background:#1d2422;padding:22px 0;color:#cad5cb;font:400 12px 'Jost',sans
 @media(max-width:700px){.wrap{width:calc(100% - 36px)}.head{align-items:flex-start;padding:9px 0}nav{justify-content:flex-end;gap:10px}nav a{font-size:11px}article{padding:43px 0 24px}.rel-grid{grid-template-columns:1fr}.rel-card{min-height:120px}h1{font-size:43px}.prose h2{font-size:29px}}
 
  .note .source-original{display:block;margin-top:12px;color:#375d41;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-/* Source-faithful editorial body, presented with Lua Travel's typography */
+
 .lua-original-article img{display:block;width:auto;max-width:100%;height:auto;max-height:540px;object-fit:contain;margin:24px auto}
 .lua-original-article figure{margin:28px 0}
 .lua-original-article figcaption{color:#7b857d;font:400 12px/1.6 'Jost',sans-serif;text-align:center}
@@ -40,7 +40,7 @@ footer{background:#1d2422;padding:22px 0;color:#cad5cb;font:400 12px 'Jost',sans
 .lua-original-article blockquote{margin:28px 0;padding:8px 20px;border-left:2px solid #a7b6a4;color:#526354}
 
 
-/* Lúa Journal — image-forward, restrained typography; no card dividers. */
+
 body{background:#fff!important;color:#252b26}
 header{background:#181818!important;border:0!important;color:#f7f7f5!important}
 header nav a{color:#f7f7f5!important}
@@ -130,7 +130,7 @@ html body main .rel-card strong{font-size:clamp(19px,2vw,25px)!important}
 }
 
 
-/* Lúa's own charcoal editorial footer: concise, accessible and responsive. */
+
 html body footer.footer.lua-site-footer{
  background:#202725!important;background-color:#202725!important;background-image:none!important;
  color:#E7E6DE!important;padding:42px 0 20px!important;border:0!important;
