@@ -372,3 +372,20 @@ html body.shopping-editorial main #article .lua-reading-layout {
 @media (min-width: 1100px) {
   .shopping-editorial .shopping-facts { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
+
+/* Let the introduction share the hero width on desktop. */
+@media (min-width: 1100px) {
+  html body.shopping-editorial main #article .shopping-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: end;
+    column-gap: clamp(32px, 5vw, 72px);
+    max-width: none !important;
+  }
+  html body.shopping-editorial main #article .shopping-heading h1 {
+    margin-bottom: 0 !important;
+  }
+  html body.shopping-editorial main #article .shopping-heading .meta {
+    margin-bottom: 0 !important;
+  }
+}
