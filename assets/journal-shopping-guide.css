@@ -1,9 +1,10 @@
 body.shopping-editorial {
-  --journal-paper: #faf7ef;
-  --journal-ink: #24382e;
-  --journal-muted: #465a4e;
-  --journal-soft: #f0eee4;
-  --journal-silk: #f2e8d6;
+  --journal-paper: #fbf8f1;
+  --journal-ink: #25362b;
+  --journal-muted: #4c574c;
+  --journal-soft: #f3efe5;
+  --journal-silk: #eee5d4;
+  --journal-brass: #80633e;
   --lua-page-title: clamp(40px, 3.6vw, 48px);
   --lua-section-title: clamp(26px, 2.3vw, 30px);
   --lua-card-title: clamp(20px, 1.8vw, 23px);
@@ -18,7 +19,7 @@ html body.shopping-editorial main { background: var(--journal-paper) !important;
 html body.shopping-editorial main > .wrap,
 html body.shopping-editorial main .related > .wrap,
 html body.shopping-editorial main .journal-close > .wrap {
-  width: min(1120px, calc(100% - 64px)) !important;
+  width: min(1440px, calc(100% - clamp(48px, 9vw, 160px))) !important;
   margin-inline: auto;
 }
 html body.shopping-editorial main article#article {
@@ -97,7 +98,7 @@ html body.shopping-editorial main #article .shopping-contents h2 {
 html body.shopping-editorial main #article .lua-reading-layout {
   display: grid;
   grid-template-columns: minmax(0,700px) minmax(205px,250px);
-  gap: clamp(24px,5vw,76px);
+  gap: clamp(24px, 3vw, 44px);
   align-items: start;
   margin-top: 0;
 }
@@ -157,7 +158,7 @@ html body.shopping-editorial main #article .shopping-trip h3 { margin: 0 0 5px !
 html body.shopping-editorial main #article .shopping-trip p { margin: 0 0 5px !important; }
 html body.shopping-editorial main #article .shopping-trip .shopping-trip-price { font-size: 13px !important; color: var(--journal-muted) !important; }
 .shopping-editorial .shopping-faq { margin: 34px 0; }
-.shopping-editorial .shopping-faq details { border-bottom: 1px solid #d6d9cf; }
+
 .shopping-editorial .shopping-faq summary {
   display: flex;
   align-items: center;
@@ -231,12 +232,14 @@ html body.shopping-editorial main .related .rel-card strong { font-size: 21px !i
 
 /* This guide uses a full-width photograph and a narrower reading measure. */
 html body.shopping-editorial main article#article #lua-shopping-guide .shopping-heading h1 {
+  max-width: 900px;
   font-size: var(--lua-page-title) !important;
   font-weight: 400;
   line-height: 1.12 !important;
 }
 html body.shopping-editorial main #article .shopping-heading {
-  margin-bottom: clamp(22px, 3vw, 40px);
+  max-width: 900px !important;
+  margin-bottom: clamp(18px, 2.3vw, 32px);
 }
 html body.shopping-editorial main #article .shopping-summary,
 html body.shopping-editorial main #article .prose :is(p,li,dd) {
@@ -249,7 +252,7 @@ html body.shopping-editorial main #article .shopping-banner {
 }
 html body.shopping-editorial main #article .shopping-banner .cover {
   max-height: none;
-  height: clamp(220px, 35vw, 430px);
+  height: clamp(220px, 32vw, 398px);
   aspect-ratio: auto;
   object-position: center 54%;
 }
@@ -258,21 +261,24 @@ html body.shopping-editorial main #article .prose h2 {
 }
 .shopping-editorial .shopping-faq details {
   background: transparent;
+  border: 0 !important;
+  box-shadow: none;
+  margin-block: 0 9px;
   padding-inline: 0;
 }
 .shopping-editorial .shopping-plan-mobile { display: none; }
 .shopping-editorial .journal-close-inner {
   display: block;
-  background: #253a30;
-  color: #faf7ef;
+  background: #26392e;
+  color: #fbf8f1;
   padding: clamp(25px, 5vw, 58px);
 }
 .shopping-editorial .journal-close h2,
 .shopping-editorial .journal-close p { color: inherit !important; }
 .shopping-editorial .journal-close p { max-width: 54ch; }
 .shopping-editorial .journal-close .journal-enquire-link {
-  color: #24382e !important;
-  background: #f2e8d6;
+  color: #25362b !important;
+  background: #eee5d4;
 }
 @media (max-width: 900px) {
   .shopping-editorial .shopping-plan-desktop { display: none; }
@@ -296,3 +302,53 @@ html body.shopping-editorial main #article .prose h2 {
 :is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #article :is(.meta,figcaption,.shopping-trip-copy .shopping-trip-price) {
   font-size: 13px !important;
 }
+
+/* Warm paper, compact headings and unboxed navigation for the craft guide. */
+html body.shopping-editorial main #article .shopping-heading .eyebrow {
+  color: var(--journal-brass) !important;
+  letter-spacing: .12em;
+}
+html body.shopping-editorial main #article .shopping-heading h1 {
+  letter-spacing: -.024em;
+  text-wrap: pretty;
+}
+html body.shopping-editorial main #article .shopping-banner .cover,
+.shopping-editorial .shopping-trip-cover,
+.shopping-editorial .related .rel-card-cover {
+  border-radius: 4px;
+}
+.shopping-editorial .shopping-links a:hover,
+.shopping-editorial .shopping-links a:focus-visible {
+  color: var(--journal-brass);
+}
+html body.shopping-editorial main #article .shopping-plan {
+  background: transparent;
+  border-radius: 0;
+}
+.shopping-editorial .prose .shopping-tip {
+  box-shadow: none;
+}
+html body.shopping-editorial main .related {
+  background: transparent !important;
+  padding-block: clamp(28px, 5vw, 60px) !important;
+}
+html body.shopping-editorial main .related .rel-card {
+  background: transparent;
+}
+.shopping-editorial .journal-close-inner {
+  border-radius: 4px;
+}
+.shopping-editorial .journal-close .journal-enquire-link {
+  background: transparent;
+  border: 1px solid #cab995;
+  color: #fbf8f1 !important;
+}
+.shopping-editorial .journal-close .journal-enquire-link:hover {
+  background: #eee5d4;
+  color: #25362b !important;
+}
+.shopping-editorial .journal-close .journal-enquire-link:focus-visible {
+  outline-color: #eee5d4;
+}
+
+.shopping-editorial #article .shopping-summary { max-width: 700px; }
