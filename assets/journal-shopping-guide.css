@@ -371,16 +371,17 @@ html body.shopping-editorial main #article .lua-reading-layout {
 
 /* A compact editorial introduction leads straight into the photograph. */
 html body.shopping-editorial main #article .shopping-heading {
-  width: min(100%, 760px);
-  margin: 0 auto clamp(22px, 2.6vw, 36px) !important;
+  width: min(100%, 860px);
+  margin: 0 auto clamp(16px, 2vw, 26px) !important;
   text-align: center;
 }
 html body.shopping-editorial main #article .shopping-heading h1 {
-  margin: 8px 0 12px !important;
+  max-width: 38ch;
+  margin: 7px auto 12px !important;
   text-wrap: balance;
 }
 html body.shopping-editorial main #article .shopping-heading .shopping-summary {
-  max-width: 64ch;
+  max-width: 84ch;
   margin: 0 auto 10px;
 }
 html body.shopping-editorial main #article .shopping-heading .meta {
@@ -388,7 +389,7 @@ html body.shopping-editorial main #article .shopping-heading .meta {
 }
 @media (max-width: 600px) {
   html body.shopping-editorial main #article .shopping-heading { text-align: left; }
-  html body.shopping-editorial main #article .shopping-heading h1 { text-wrap: pretty; }
+  html body.shopping-editorial main #article .shopping-heading h1 { margin-inline: 0 !important; text-wrap: pretty; }
 }
 
 html body.shopping-editorial main #article .shopping-summary,
