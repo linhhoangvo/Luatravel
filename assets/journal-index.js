@@ -11,7 +11,13 @@
     'All', 'Hoi An & Central', 'Northern Vietnam', 'Southern & Beaches',
     'Wellness', 'Honeymoon & Couples', 'Planning & Practical', 'Food & Culture',
   ];
-  const pageSize = 18;
+  const pageSize = 9;
+  const featuredIds = [174, 173, 172, 171, 170, 169, 168, 167, 166];
+  const priority = new Map(featuredIds.map((id, index) => [id, index]));
+  function showFeaturedFirst() {
+    articles.sort((a, b) => (priority.get(a.id) ?? featuredIds.length) - (priority.get(b.id) ?? featuredIds.length));
+  }
+  showFeaturedFirst();
   const dateFormat = new Intl.DateTimeFormat('en-GB', {
     day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC',
   });
@@ -112,6 +118,7 @@
         if (!Array.isArray(published) || !published.length) return;
         articles.push(...published.map(article => ({ ...article, categories: [article.topic] })));
         articles.sort((a, b) => String(b.published || b.date).localeCompare(String(a.published || a.date)));
+        showFeaturedFirst();
         render();
       })
       .catch(() => { /* Keep the existing archive available. */ });
