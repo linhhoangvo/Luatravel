@@ -193,7 +193,8 @@ html body.shopping-editorial main .related .rel-card strong { font-size: 21px !i
 .shopping-editorial .journal-close { padding: 34px 0; }
 .shopping-editorial .journal-close-inner {
   display: grid;
-  grid-template-columns: minmax(0,2fr) minmax(0,1fr);
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
   gap: 20px;
   padding: clamp(19px,4vw,36px);
   box-sizing: border-box;
@@ -201,7 +202,7 @@ html body.shopping-editorial main .related .rel-card strong { font-size: 21px !i
   border-radius: 8px;
 }
 .shopping-editorial .journal-close h2 { margin: 0 0 6px; }
-.shopping-editorial .journal-close p { margin: 0 0 12px; }
+.shopping-editorial .journal-close p { margin: 0; }
 .shopping-editorial :is(a,summary,button):focus-visible {
   outline: 2px solid #365c47;
   outline-offset: 3px;
@@ -271,10 +272,9 @@ html body.shopping-editorial main #article .prose h2 {
 }
 .shopping-editorial .shopping-plan-mobile { display: none; }
 .shopping-editorial .journal-close-inner {
-  display: block;
   background: #26392e;
   color: #fbf8f1;
-  padding: clamp(25px, 5vw, 58px);
+  padding: clamp(24px, 3.4vw, 46px);
 }
 .shopping-editorial .journal-close h2,
 .shopping-editorial .journal-close p { color: inherit !important; }
@@ -342,9 +342,13 @@ html body.shopping-editorial main .related .rel-card {
   border-radius: 4px;
 }
 .shopping-editorial .journal-close .journal-enquire-link {
-  background: transparent;
-  border: 1px solid #cab995;
-  color: #fbf8f1 !important;
+  justify-self: start;
+  gap: 12px;
+  border: 0;
+  border-radius: 999px;
+  padding-inline: 19px;
+  background: #fbf8f1;
+  color: #25362b !important;
 }
 .shopping-editorial .journal-close .journal-enquire-link:hover {
   background: #eee5d4;
