@@ -89,7 +89,7 @@ html body.shopping-editorial main #article .shopping-contents h2 {
 }
 .shopping-editorial .shopping-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
 @media (min-width: 1000px) {
-  .shopping-editorial .shopping-links { justify-content: space-between; }
+  .shopping-editorial .shopping-links { gap: 0 clamp(24px, 3vw, 48px); }
 }
 .shopping-editorial .shopping-links a {
   display: inline-flex;
@@ -128,7 +128,7 @@ html body.shopping-editorial main #article .lua-reading-note h2 { margin: 0 0 6p
   font-size: var(--lua-control);
 }
 html body.shopping-editorial main #article .prose h2 {
-  margin: 37px 0 12px !important;
+  margin: clamp(32px, 4vw, 52px) 0 14px !important;
   color: var(--journal-ink) !important;
   scroll-margin-top: 24px;
 }
@@ -136,9 +136,9 @@ html body.shopping-editorial main #article .prose section > h2:first-child {
   margin: 0 0 14px !important;
 }
 .shopping-editorial .prose :is(.shopping-overview,.shopping-tip) {
-  padding: clamp(17px,3vw,28px);
+  padding: clamp(20px, 3vw, 34px);
   margin: 0 0 32px;
-  border-radius: 8px;
+  border-radius: 4px;
   background: var(--journal-soft);
 }
 .shopping-editorial .prose .shopping-tip { margin-top: 34px; background: var(--journal-pale); }
@@ -152,11 +152,11 @@ html body.shopping-editorial main #article .prose section > h2:first-child {
 .shopping-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare) dt { font-weight: 500; }
 .shopping-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare) dd { margin: 3px 0 0; color: var(--journal-muted); }
 .shopping-editorial .shopping-compare .journal-media { margin: 0 0 8px; }
-html body.shopping-editorial main #article .shopping-inline-photo { margin: 20px 0 28px; }
+html body.shopping-editorial main #article .shopping-inline-photo { margin: clamp(26px, 3vw, 40px) 0 clamp(28px, 4vw, 52px); }
 .shopping-editorial .shopping-inline-photo figcaption { margin-top: 7px; }
 .shopping-editorial .shopping-tours { margin: 30px 0; }
 .shopping-editorial .shopping-trip { display: block; text-decoration: none !important; min-width: 0; }
-.shopping-editorial .shopping-trip-copy { padding-top: 9px; }
+.shopping-editorial .shopping-trip-copy { padding-top: 14px; }
 html body.shopping-editorial main #article .shopping-trip h3 { margin: 0 0 5px !important; }
 html body.shopping-editorial main #article .shopping-trip p { margin: 0 0 5px !important; }
 html body.shopping-editorial main #article .shopping-trip .shopping-trip-price { font-size: var(--lua-caption) !important; color: var(--journal-muted) !important; }
@@ -192,7 +192,7 @@ html body.shopping-editorial main .related .rel-card strong { font-size: var(--l
 .shopping-editorial .rel-card-description { color: var(--journal-ink); margin: 0 0 9px; }
 .shopping-editorial .journal-close {
   background: #eef1ec;
-  padding: clamp(32px, 4vw, 54px) 0;
+  padding: clamp(30px, 4vw, 52px) 0;
 }
 .shopping-editorial .journal-close-inner {
   display: grid;
@@ -252,7 +252,7 @@ html body.shopping-editorial main #article .shopping-banner {
 }
 html body.shopping-editorial main #article .shopping-banner .cover {
   max-height: none;
-  height: clamp(220px, 32vw, 398px);
+  height: clamp(240px, 34vw, 460px);
   aspect-ratio: auto;
   object-position: center 54%;
 }
@@ -303,10 +303,11 @@ html body.shopping-editorial main #article .prose h2 {
 /* Warm paper, compact headings and unboxed navigation for the craft guide. */
 html body.shopping-editorial main #article .shopping-heading .eyebrow {
   color: var(--journal-accent) !important;
-  letter-spacing: .12em;
+  letter-spacing: .15em;
+  font-weight: 500 !important;
 }
 html body.shopping-editorial main #article .shopping-heading h1 {
-  letter-spacing: normal;
+  letter-spacing: -.015em;
   text-wrap: pretty;
 }
 html body.shopping-editorial main #article .shopping-banner .cover,
@@ -391,4 +392,16 @@ html body.shopping-editorial main .journal-close .journal-close-inner p {
 }
 html body.shopping-editorial footer.lua-site-footer {
   background: #1c211d !important;
+}
+
+/* Use the same image framing and type spacing across the editorial cards. */
+html body.shopping-editorial main .related .rel-card-cover {
+  aspect-ratio: 3 / 2;
+  margin-bottom: 14px;
+}
+html body.shopping-editorial main .related .rel-card small {
+  letter-spacing: .09em;
+}
+html body.shopping-editorial main .related .rel-card-description {
+  color: var(--journal-muted) !important;
 }
