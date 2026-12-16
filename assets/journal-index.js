@@ -11,7 +11,7 @@
     'All', 'Hoi An & Central', 'Northern Vietnam', 'Southern & Beaches',
     'Wellness', 'Honeymoon & Couples', 'Planning & Practical', 'Food & Culture',
   ];
-  const pageSize = 9;
+  const pageSize = 18;
   const dateFormat = new Intl.DateTimeFormat('en-GB', {
     day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC',
   });
