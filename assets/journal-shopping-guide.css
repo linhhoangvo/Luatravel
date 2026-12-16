@@ -101,7 +101,7 @@ html body.shopping-editorial main #article .shopping-contents h2 {
 html body.shopping-editorial main #article .lua-reading-layout {
   display: grid;
   grid-template-columns: minmax(0,1fr) clamp(225px, 23%, 300px);
-  gap: clamp(24px, 3vw, 44px);
+  gap: clamp(24px, 2.5vw, 36px);
   align-items: start;
   margin-top: 0;
 }
@@ -356,15 +356,19 @@ html body.shopping-editorial main .related .rel-card {
 
 .shopping-editorial #article .shopping-summary { max-width: 700px; }
 
-/* Expand the visual sections while keeping prose comfortably readable. */
+/* Let the article and sidebar share the desktop width. */
 html body.shopping-editorial main #article .lua-reading-layout {
   width: 100%;
   max-width: none;
 }
-.shopping-editorial .lua-reading-column .prose > :is(p,ul,ol,h2,h3) {
-  max-width: 700px;
+.shopping-editorial .lua-reading-column .prose > :is(p,ul,ol,h2,h3),
+.shopping-editorial .shopping-faq details p {
+  max-width: 960px;
 }
-.shopping-editorial .shopping-faq details p { max-width: 700px; }
+@media (max-width: 900px) {
+  .shopping-editorial .lua-reading-column .prose > :is(p,ul,ol,h2,h3),
+  .shopping-editorial .shopping-faq details p { max-width: 700px; }
+}
 @media (min-width: 1100px) {
   .shopping-editorial .shopping-facts { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
