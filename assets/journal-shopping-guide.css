@@ -369,26 +369,26 @@ html body.shopping-editorial main #article .lua-reading-layout {
   .shopping-editorial .shopping-facts { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 
-/* Match the Tours introduction with editorial copy and one enquiry action. */
+/* A compact editorial introduction leads straight into the photograph. */
 html body.shopping-editorial main #article .shopping-heading {
-  display: grid;
-  gap: clamp(18px, 3vw, 44px);
-  align-items: center;
-  max-width: none !important;
+  width: min(100%, 760px);
+  margin: 0 auto clamp(22px, 2.6vw, 36px) !important;
+  text-align: center;
 }
-.shopping-editorial .shopping-heading-action {
-  justify-self: start;
-  gap: 8px;
-  border-radius: 0;
-  padding-inline: 19px;
+html body.shopping-editorial main #article .shopping-heading h1 {
+  margin: 8px 0 12px !important;
+  text-wrap: balance;
 }
-.shopping-editorial .shopping-heading-action:hover {
-  background: #304830;
+html body.shopping-editorial main #article .shopping-heading .shopping-summary {
+  max-width: 64ch;
+  margin: 0 auto 10px;
 }
-@media (min-width: 900px) {
-  html body.shopping-editorial main #article .shopping-heading {
-    grid-template-columns: minmax(0, 1fr) auto;
-  }
+html body.shopping-editorial main #article .shopping-heading .meta {
+  margin-bottom: 0 !important;
+}
+@media (max-width: 600px) {
+  html body.shopping-editorial main #article .shopping-heading { text-align: left; }
+  html body.shopping-editorial main #article .shopping-heading h1 { text-wrap: pretty; }
 }
 
 html body.shopping-editorial main #article .shopping-summary,
