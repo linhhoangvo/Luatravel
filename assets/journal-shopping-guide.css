@@ -1,10 +1,10 @@
 body.shopping-editorial {
-  --journal-paper: #fbf8f1;
-  --journal-ink: #25362b;
-  --journal-muted: #4c574c;
-  --journal-soft: #f3efe5;
-  --journal-silk: #eee5d4;
-  --journal-brass: #80633e;
+  --journal-paper: #fff;
+  --journal-ink: #181818;
+  --journal-muted: #555a58;
+  --journal-soft: #f5f5f2;
+  --journal-pale: #ebede9;
+  --journal-accent: #486078;
   --lua-page-title: clamp(40px, 3.6vw, 48px);
   --lua-section-title: clamp(26px, 2.3vw, 30px);
   --lua-card-title: clamp(20px, 1.8vw, 23px);
@@ -141,7 +141,7 @@ html body.shopping-editorial main #article .prose section > h2:first-child {
   border-radius: 8px;
   background: var(--journal-soft);
 }
-.shopping-editorial .prose .shopping-tip { margin-top: 34px; background: var(--journal-silk); }
+.shopping-editorial .prose .shopping-tip { margin-top: 34px; background: var(--journal-pale); }
 .shopping-editorial :is(.shopping-facts,.shopping-packing,.shopping-compare,.shopping-trip-list) {
   display: grid;
   grid-template-columns: repeat(2,minmax(0,1fr));
@@ -198,13 +198,13 @@ html body.shopping-editorial main .related .rel-card strong { font-size: 21px !i
   gap: 20px;
   padding: clamp(19px,4vw,36px);
   box-sizing: border-box;
-  background: var(--journal-silk);
+  background: var(--journal-pale);
   border-radius: 8px;
 }
 .shopping-editorial .journal-close h2 { margin: 0 0 6px; }
 .shopping-editorial .journal-close p { margin: 0; }
 .shopping-editorial :is(a,summary,button):focus-visible {
-  outline: 2px solid #365c47;
+  outline: 2px solid #304830;
   outline-offset: 3px;
 }
 /* Match the shared typography selector priority for usable journal navigation. */
@@ -272,16 +272,16 @@ html body.shopping-editorial main #article .prose h2 {
 }
 .shopping-editorial .shopping-plan-mobile { display: none; }
 .shopping-editorial .journal-close-inner {
-  background: #26392e;
-  color: #fbf8f1;
+  background: #eef2ec;
+  color: var(--journal-ink);
   padding: clamp(24px, 3.4vw, 46px);
 }
 .shopping-editorial .journal-close h2,
 .shopping-editorial .journal-close p { color: inherit !important; }
 .shopping-editorial .journal-close p { max-width: 54ch; }
 .shopping-editorial .journal-close .journal-enquire-link {
-  color: #25362b !important;
-  background: #eee5d4;
+  color: #fff !important;
+  background: #181818;
 }
 @media (max-width: 900px) {
   .shopping-editorial .shopping-plan-desktop { display: none; }
@@ -308,7 +308,7 @@ html body.shopping-editorial main #article .prose h2 {
 
 /* Warm paper, compact headings and unboxed navigation for the craft guide. */
 html body.shopping-editorial main #article .shopping-heading .eyebrow {
-  color: var(--journal-brass) !important;
+  color: var(--journal-accent) !important;
   letter-spacing: .12em;
 }
 html body.shopping-editorial main #article .shopping-heading h1 {
@@ -322,7 +322,7 @@ html body.shopping-editorial main #article .shopping-banner .cover,
 }
 .shopping-editorial .shopping-links a:hover,
 .shopping-editorial .shopping-links a:focus-visible {
-  color: var(--journal-brass);
+  color: var(--journal-accent);
 }
 html body.shopping-editorial main #article .shopping-plan {
   background: transparent;
@@ -347,15 +347,15 @@ html body.shopping-editorial main .related .rel-card {
   border: 0;
   border-radius: 999px;
   padding-inline: 19px;
-  background: #fbf8f1;
-  color: #25362b !important;
+  background: #181818;
+  color: #fff !important;
 }
 .shopping-editorial .journal-close .journal-enquire-link:hover {
-  background: #eee5d4;
-  color: #25362b !important;
+  background: #304830;
+  color: #fff !important;
 }
 .shopping-editorial .journal-close .journal-enquire-link:focus-visible {
-  outline-color: #eee5d4;
+  outline-color: #304830;
 }
 
 .shopping-editorial #article .shopping-summary { max-width: 700px; }
