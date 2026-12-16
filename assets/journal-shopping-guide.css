@@ -5,13 +5,13 @@ body.shopping-editorial {
   --journal-soft: #f5f5f2;
   --journal-pale: #ebede9;
   --journal-accent: #486078;
-  --lua-page-title: clamp(40px, 3.6vw, 48px);
-  --lua-section-title: clamp(26px, 2.3vw, 30px);
-  --lua-card-title: clamp(20px, 1.8vw, 23px);
-  --lua-small-title: 18px;
-  --lua-body-text: 17px;
-  --lua-caption: 13px;
-  --lua-control: 15px;
+  --lua-page-title: 22px;
+  --lua-section-title: 22px;
+  --lua-card-title: 22px;
+  --lua-small-title: clamp(15px, 1.35vw, 18px);
+  --lua-body-text: 14px;
+  --lua-caption: 11px;
+  --lua-control: 13px;
   background: var(--journal-paper);
   color: var(--journal-ink);
 }
@@ -31,7 +31,7 @@ html body.shopping-editorial main .breadcrumb {
   justify-content: flex-start;
   text-align: left;
   color: var(--journal-muted) !important;
-  font-size: 13px !important;
+  font-size: var(--lua-caption) !important;
   margin-top: 18px !important;
 }
 html body.shopping-editorial main #article :is(.shopping-heading,.shopping-banner) {
@@ -53,7 +53,7 @@ html body.shopping-editorial main #article h1 {
 html body.shopping-editorial main #article .meta,
 html body.shopping-editorial main #article .eyebrow {
   color: var(--journal-muted) !important;
-  font-size: 13px !important;
+  font-size: var(--lua-caption) !important;
   font-weight: 400 !important;
   margin-bottom: 10px !important;
 }
@@ -79,12 +79,12 @@ html body.shopping-editorial main #article .cover { margin: 0 0 8px !important; 
 html body.shopping-editorial main #article .shopping-banner { margin-bottom: 24px; }
 html body.shopping-editorial main #article figcaption {
   color: var(--journal-muted) !important;
-  font-size: 13px !important;
+  font-size: var(--lua-caption) !important;
   line-height: 1.5 !important;
 }
 html body.shopping-editorial main #article .shopping-contents { margin: 0 0 25px; }
 html body.shopping-editorial main #article .shopping-contents h2 {
-  font-size: 18px !important;
+  font-size: var(--lua-section-title) !important;
   margin: 0 0 4px !important;
 }
 .shopping-editorial .shopping-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
@@ -125,7 +125,7 @@ html body.shopping-editorial main #article .lua-reading-note h2 { margin: 0 0 6p
   color: #fff !important;
   background: var(--journal-ink);
   text-decoration: none !important;
-  font-size: 15px;
+  font-size: var(--lua-control);
 }
 html body.shopping-editorial main #article .prose h2 {
   margin: 37px 0 12px !important;
@@ -159,7 +159,7 @@ html body.shopping-editorial main #article .shopping-inline-photo { margin: 20px
 .shopping-editorial .shopping-trip-copy { padding-top: 9px; }
 html body.shopping-editorial main #article .shopping-trip h3 { margin: 0 0 5px !important; }
 html body.shopping-editorial main #article .shopping-trip p { margin: 0 0 5px !important; }
-html body.shopping-editorial main #article .shopping-trip .shopping-trip-price { font-size: 13px !important; color: var(--journal-muted) !important; }
+html body.shopping-editorial main #article .shopping-trip .shopping-trip-price { font-size: var(--lua-caption) !important; color: var(--journal-muted) !important; }
 .shopping-editorial .shopping-faq { margin: 34px 0; }
 
 .shopping-editorial .shopping-faq summary {
@@ -188,7 +188,7 @@ html body.shopping-editorial main .related { background: var(--journal-soft) !im
 html body.shopping-editorial main .related .rel-card { border: 0 !important; padding: 0 !important; }
 html body.shopping-editorial main .related .rel-card small,
 html body.shopping-editorial main .related .rel-card span { color: var(--journal-muted) !important; }
-html body.shopping-editorial main .related .rel-card strong { font-size: 21px !important; line-height: 1.35; margin: 7px 0; flex: initial; }
+html body.shopping-editorial main .related .rel-card strong { font-size: var(--lua-card-title) !important; line-height: 1.35; margin: 7px 0; flex: initial; }
 .shopping-editorial .rel-card-description { color: var(--journal-ink); margin: 0 0 9px; }
 .shopping-editorial .journal-close { padding: 34px 0; }
 .shopping-editorial .journal-close-inner {
@@ -209,7 +209,7 @@ html body.shopping-editorial main .related .rel-card strong { font-size: 21px !i
 }
 /* Match the shared typography selector priority for usable journal navigation. */
 :is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #lua-page-header #lua-page-nav a {
-  font-size: 14px !important;
+  font-size: 11px !important;
 }
 .shopping-editorial #lua-page-header .lua-page-menu { min-width: 44px; min-height: 44px; }
 @media(max-width: 900px) {
@@ -219,10 +219,6 @@ html body.shopping-editorial main .related .rel-card strong { font-size: 21px !i
   html body.shopping-editorial #lua-page-header #lua-page-nav a { min-height: 44px; display: flex; align-items: center; }
 }
 @media(max-width: 600px) {
-  body.shopping-editorial {
-    --lua-page-title: clamp(30px,8vw,34px);
-    --lua-section-title: clamp(23px,6vw,25px);
-  }
   html body.shopping-editorial main > .wrap,
   html body.shopping-editorial main .related > .wrap,
   html body.shopping-editorial main .journal-close > .wrap { width: calc(100% - 40px) !important; }
@@ -296,14 +292,14 @@ html body.shopping-editorial main #article .prose h2 {
   font-size: var(--lua-section-title) !important;
 }
 :is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #article .shopping-contents h2 {
-  font-size: 18px !important;
+  font-size: var(--lua-section-title) !important;
 }
 :is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #article :is(.shopping-summary,.prose p,.prose li,.prose dt,.prose dd) {
   font-size: var(--lua-body-text) !important;
   line-height: 1.65 !important;
 }
 :is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial #article :is(.meta,figcaption,.shopping-trip-copy .shopping-trip-price) {
-  font-size: 13px !important;
+  font-size: var(--lua-caption) !important;
 }
 
 /* Warm paper, compact headings and unboxed navigation for the craft guide. */
@@ -312,7 +308,7 @@ html body.shopping-editorial main #article .shopping-heading .eyebrow {
   letter-spacing: .12em;
 }
 html body.shopping-editorial main #article .shopping-heading h1 {
-  letter-spacing: -.024em;
+  letter-spacing: normal;
   text-wrap: pretty;
 }
 html body.shopping-editorial main #article .shopping-banner .cover,
