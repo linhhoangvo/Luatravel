@@ -34,7 +34,7 @@ html body.shopping-editorial main .breadcrumb {
   font-size: 13px !important;
   margin-top: 18px !important;
 }
-html body.shopping-editorial main #article :is(.shopping-heading,.shopping-banner,.shopping-contents,.lua-reading-column,.prose) {
+html body.shopping-editorial main #article :is(.shopping-heading,.shopping-banner) {
   width: 100%;
   max-width: 700px !important;
   min-width: 0;
@@ -88,6 +88,9 @@ html body.shopping-editorial main #article .shopping-contents h2 {
   margin: 0 0 4px !important;
 }
 .shopping-editorial .shopping-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
+@media (min-width: 1000px) {
+  .shopping-editorial .shopping-links { justify-content: space-between; }
+}
 .shopping-editorial .shopping-links a {
   display: inline-flex;
   align-items: center;
@@ -97,7 +100,7 @@ html body.shopping-editorial main #article .shopping-contents h2 {
 }
 html body.shopping-editorial main #article .lua-reading-layout {
   display: grid;
-  grid-template-columns: minmax(0,700px) minmax(205px,250px);
+  grid-template-columns: minmax(0,1fr) clamp(225px, 23%, 300px);
   gap: clamp(24px, 3vw, 44px);
   align-items: start;
   margin-top: 0;
@@ -209,7 +212,7 @@ html body.shopping-editorial main .related .rel-card strong { font-size: 21px !i
 }
 .shopping-editorial #lua-page-header .lua-page-menu { min-width: 44px; min-height: 44px; }
 @media(max-width: 900px) {
-  html body.shopping-editorial main #article .lua-reading-layout { grid-template-columns: minmax(0,700px); }
+  html body.shopping-editorial main #article .lua-reading-layout { grid-template-columns: minmax(0,1fr); }
   html body.shopping-editorial main #article .lua-reading-note { position: static; }
   html body.shopping-editorial main #article .journal-mobile-enquiry:not(:empty) { margin: 30px 0; }
   html body.shopping-editorial #lua-page-header #lua-page-nav a { min-height: 44px; display: flex; align-items: center; }
@@ -352,3 +355,16 @@ html body.shopping-editorial main .related .rel-card {
 }
 
 .shopping-editorial #article .shopping-summary { max-width: 700px; }
+
+/* Expand the visual sections while keeping prose comfortably readable. */
+html body.shopping-editorial main #article .lua-reading-layout {
+  width: 100%;
+  max-width: none;
+}
+.shopping-editorial .lua-reading-column .prose > :is(p,ul,ol,h2,h3) {
+  max-width: 700px;
+}
+.shopping-editorial .shopping-faq details p { max-width: 700px; }
+@media (min-width: 1100px) {
+  .shopping-editorial .shopping-facts { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
