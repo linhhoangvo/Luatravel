@@ -369,27 +369,36 @@ html body.shopping-editorial main #article .lua-reading-layout {
   .shopping-editorial .shopping-facts { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 
-/* A compact editorial introduction leads straight into the photograph. */
-html body.shopping-editorial main #article .shopping-heading {
-  width: min(100%, 860px);
-  margin: 0 auto clamp(16px, 2vw, 26px) !important;
-  text-align: center;
+/* Pair the lead with the lantern photograph on larger screens. */
+html body.shopping-editorial main #article .shopping-hero {
+  display: grid;
+  gap: clamp(20px, 4vw, 64px);
+  align-items: center;
+  margin-bottom: clamp(26px, 4vw, 52px);
+}
+html body.shopping-editorial main #article .shopping-hero :is(.shopping-heading,.shopping-banner) {
+  margin: 0 !important;
 }
 html body.shopping-editorial main #article .shopping-heading h1 {
-  max-width: 38ch;
-  margin: 7px auto 12px !important;
-  text-wrap: balance;
+  max-width: 39ch;
+  margin: 8px 0 14px !important;
+  text-wrap: pretty;
 }
 html body.shopping-editorial main #article .shopping-heading .shopping-summary {
-  max-width: 84ch;
-  margin: 0 auto 10px;
+  max-width: 64ch;
+  margin: 0 0 12px;
 }
 html body.shopping-editorial main #article .shopping-heading .meta {
   margin-bottom: 0 !important;
 }
-@media (max-width: 600px) {
-  html body.shopping-editorial main #article .shopping-heading { text-align: left; }
-  html body.shopping-editorial main #article .shopping-heading h1 { margin-inline: 0 !important; text-wrap: pretty; }
+@media (min-width: 900px) {
+  html body.shopping-editorial main #article .shopping-hero {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+  html body.shopping-editorial main #article .shopping-banner .cover {
+    height: clamp(280px, 28vw, 420px);
+    object-position: center 52%;
+  }
 }
 
 html body.shopping-editorial main #article .shopping-summary,
