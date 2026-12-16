@@ -15,7 +15,14 @@ body.shopping-editorial {
   background: var(--journal-paper);
   color: var(--journal-ink);
 }
-html body.shopping-editorial main { background: var(--journal-paper) !important; color: var(--journal-ink); }
+html body.shopping-editorial main {
+  display: flow-root;
+  background: var(--journal-paper) !important;
+  color: var(--journal-ink);
+}
+html body.shopping-editorial #lua-page-header {
+  box-shadow: none !important;
+}
 html body.shopping-editorial main > .wrap,
 html body.shopping-editorial main .related > .wrap,
 html body.shopping-editorial main .journal-close > .wrap {
@@ -30,6 +37,7 @@ html body.shopping-editorial main .breadcrumb {
   flex-wrap: wrap;
   justify-content: flex-start;
   text-align: left;
+  background: transparent;
   color: var(--journal-muted) !important;
   font-size: var(--lua-caption) !important;
   margin-top: 18px !important;
