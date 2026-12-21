@@ -6,12 +6,12 @@
 .prose .us-extra .us-card{display:flex;flex-direction:column;align-self:start;background:#f4f6f2;color:inherit;text-decoration:none!important;border:0;min-width:0;overflow:hidden;border-radius:5px}
 .prose .us-extra img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin:0}
 .prose .us-extra figure{margin:0}
-.prose .us-extra figcaption{font-size:14px;margin-top:6px}
-.prose .us-extra .us-copy{display:flex;flex:0 1 auto;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0;gap:6px;padding:15px 18px;line-height:1.4;font-size:15px}
-.prose .us-copy small{font-size:12px;line-height:1.4}
-.prose .us-copy b{font-weight:500;font-size:19px;line-height:1.25}
-.prose .us-copy .us-price{margin-top:5px;padding-top:0}
-.prose .us-copy u{text-underline-offset:4px}
+.prose .us-extra figcaption{font-size:var(--lua-caption);margin-top:6px}
+.prose .us-extra .us-copy{display:flex;flex:0 1 auto;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0;gap:6px;padding:15px 18px;font-family:inherit;line-height:1.65;font-size:var(--lua-body-text)}
+.prose .us-copy small{font-size:var(--lua-caption);line-height:1.4}
+.prose .us-copy b{font-weight:400;font-size:var(--lua-card-title);line-height:1.35}
+.prose .us-copy .us-price{font-size:var(--lua-body-text);margin-top:5px;padding-top:0}
+.prose .us-copy u{font-size:var(--lua-control);line-height:1.35;text-underline-offset:4px}
 .prose .us-extra .us-card:hover u{text-decoration-thickness:2px}
 .prose :is(#journal-pick,#veterans-tour){grid-template-columns:minmax(0,1fr);max-width:740px;margin-inline:auto;min-width:0}
 @media(min-width:761px){
@@ -25,8 +25,7 @@
     grid-column:2;position:relative;padding:16px 18px;gap:6px;
   }
   .prose #trip-options{max-width:840px;margin-inline:auto;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
-  .prose #trip-options .us-copy{padding:13px;font-size:14px}
-  .prose #trip-options .us-copy b{font-size:18px}
+  .prose #trip-options .us-copy{padding:13px}
   .prose #trip-options .us-card > img{aspect-ratio:2/1}
 }
 @media(max-width:760px){
