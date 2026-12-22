@@ -66,3 +66,7 @@ html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lu
 :is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq details > summary > span:first-child{font-size:16px!important}
 
 html body.shopping-editorial main[data-custom-heading-sizes] #article .prose figcaption{color:#6c736d!important}
+
+/* A single reading column; the only general enquiry banner is at the end. */
+html body.shopping-editorial main #article .lua-reading-layout{display:block!important;width:100%;max-width:960px;margin-inline:auto;grid-template-columns:minmax(0,1fr)}
+html body.shopping-editorial main #article .lua-reading-column{width:100%;min-width:0}
