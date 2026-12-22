@@ -55,7 +55,7 @@
     cover.src = article.image;
     const body = element('div', 'card-body');
     body.append(element('span', 'category', article.topic), element('h3', '', article.title),
-      element('p', 'excerpt', article.excerpt), articleDate(article), element('div', 'read', 'Read story'));
+      element('p', 'excerpt', article.excerpt), articleDate(article));
     card.append(cover, body);
     return card;
   }

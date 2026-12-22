@@ -68,7 +68,7 @@ a:focus-visible,button:focus-visible,input:focus-visible { outline:2px solid var
 .search::placeholder { color:var(--muted); opacity:1; }
 .count { color:var(--muted); font-size:13px; margin:16px 0 24px; }
 .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(38px,5vw,68px) clamp(24px,3.4vw,48px); }
-.article { display:flex; flex-direction:column; min-width:0; border-radius:12px; }
+.article { cursor:pointer; display:flex; flex-direction:column; min-width:0; border-radius:12px; }
 .article .thumb {
   border-radius:12px;
   display:block;
@@ -102,16 +102,6 @@ a:focus-visible,button:focus-visible,input:focus-visible { outline:2px solid var
   overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
 }
 .article .meta { color:var(--muted); font-size:13px; margin-top:auto; }
-.article .read {
-  margin-top:9px;
-  color:#43594e;
-  font-size:14px;
-  text-decoration:underline;
-  text-decoration-color:#9daea0;
-  text-underline-offset:5px;
-  text-decoration-thickness:1px;
-}
-.article:is(:hover,:focus-visible) .read { text-decoration-color:currentColor; }
 .pager { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:16px; padding:48px 0 65px; font-size:14px; }
 .pager button { border-radius:999px; border:1px solid var(--line); background:transparent; color:var(--ink); padding:8px 15px; cursor:pointer; }
 .pager button:disabled { opacity:.45; cursor:default; }
@@ -136,7 +126,6 @@ a:focus-visible,button:focus-visible,input:focus-visible { outline:2px solid var
 @media (prefers-reduced-motion:no-preference) {
   .filter,.pager button { transition:background-color 180ms ease,color 180ms ease,border-color 180ms ease; }
   .story-link { transition:border-color 180ms ease; }
-  .article .read { transition:text-decoration-color 180ms ease; }
   .article .thumb { transition:filter 220ms ease; }
   .article:is(:hover,:focus-visible) .thumb { filter:brightness(.96); }
 }
@@ -190,5 +179,5 @@ a:focus-visible,button:focus-visible,input:focus-visible { outline:2px solid var
 
 </div></main>
 <footer><div class="container foot"><a href="index.html"><img src="assets/lua-wellness-wordmark.webp" alt="Lua Wellness Travel"></a><p>© 2026 Lua Wellness Travel · Vietnam</p><a href="contact.html">Get in touch</a></div></footer>
-<script src="assets/journal-index.js?v=20261222-travel-guides" defer></script>
+<script src="assets/journal-index.js?v=20261222-clickable-cards" defer></script>
 </body></html>
