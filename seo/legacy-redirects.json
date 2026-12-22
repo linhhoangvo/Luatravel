@@ -1,0 +1,30 @@
+{
+  "description": "Proposed server-side 301 routes from Search Console 404 samples. Review and deploy at Cloudflare edge; GitHub Pages does not implement server redirects from this file. No wildcard or blanket home redirects. Keep retired login/cart/search/uploads and non-equivalent URLs as real 404/410. Translated legacy pages have English replacement only.",
+  "redirects": {
+    "/en/": "/",
+    "/b172-the-ultimate-luxury-vietnam-itinerary-for-us-travelers-1014-days.html": "/journal-10-or-14-days-in-vietnam-private-luxury-itineraries",
+    "/b120-hoi-an-travel-guide-2026-best-things-to-do-local-tips.html": "/journal-hoi-an-travel-guide-for-first-time-visitors",
+    "/b121-10-most-beautiful-places-in-ninh-binh-you-shouldnt-miss.html": "/journal-ninh-binh-travel-guide-trang-an-tam-coc-and-two-day-plans",
+    "/t1041-hoi-an-local-cocktails-craft-beer-food-experience-trip-code.html": "/tours/hoi-an-secret-cocktail-bars-local-food-experience/",
+    "/t1045-mekong-delta-cultural-immersion-journey.html": "/tours/mekong-delta-private-experience/",
+    "/c345-scarlet-pearl-cruise.html": "/cruise-detail.html?cruise=scarlet-pearl-cruise",
+    "/c340-capella-cruise.html": "/cruise-detail.html?cruise=capella-cruise",
+    "/h618-poulo-condor-boutique-resort-spa-con-dao.html": "/hotel-detail.html?hotel=poulo-condor-boutique-resort-spa-con-ao",
+    "/h620-six-senses-con-dao.html": "/hotel-detail.html?hotel=six-senses-con-ao",
+    "/h623-legacy-mekong-can-tho-autograph-collection.html": "/hotel-detail.html?hotel=legacy-mekong-can-tho-autograph-collection",
+    "/h629-grand-signature-resort-hoi-an-by-m-village.html": "/hotel-detail.html?hotel=grand-signature-resort-hoi-an-by-m-village",
+    "/h588-mai-chau-ecolodge.html": "/hotel-detail.html?hotel=mai-chau-ecolodge",
+    "/h590-jiva-hoa-lu-retreat.html": "/hotel-detail.html?hotel=jiva-hoa-lu-retreat",
+    "/h619-le-champ-tu-le-resort-hot-spring-spa.html": "/hotel-detail.html?hotel=le-champ-tu-le-resort-hot-spring-spa",
+    "/h636-emeralda-resort-ninh-binh.html": "/hotel-detail.html?hotel=emeralda-resort-ninh-binh",
+    "/kr/contact-us.html": "/contact",
+    "/kr/about-us.html": "/about",
+    "/cn/faqs.html": "/faq",
+    "/cn/destinations/vietnam/hanoi": "/journal-hanoi-travel-guide-what-to-do-on-your-first-two-days",
+    "/kr/destinations/vietnam/hanoi": "/journal-hanoi-travel-guide-what-to-do-on-your-first-two-days",
+    "/cn/destinations/vietnam/hoi-an": "/journal-hoi-an-travel-guide-for-first-time-visitors",
+    "/kr/destinations/vietnam/hoi-an": "/journal-hoi-an-travel-guide-for-first-time-visitors",
+    "/cn/destinations/vietnam/ho-chi-minh-city": "/destination-detail.html?place=ho-chi-minh-city",
+    "/kr/h605-an-lam-retreats-ninh-van-bay.html": "/hotel-detail.html?hotel=an-lam-retreats-ninh-van-bay"
+  }
+}

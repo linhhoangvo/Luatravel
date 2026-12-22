@@ -1,13 +1,13 @@
 
 (()=>{'use strict';
-const eventsHref='weddings-private-events.html';
+const eventsHref='/weddings-private-events';
 const eventsLabel='Weddings & Private Events';
 const footerMarkup=`<div class="lua-footer-inner">
 <div class="lua-footer-grid">
-<div class="lua-footer-company"><a href="index.html" aria-label="Lua Wellness Travel homepage"><img class="lua-footer-logo lua-footer-wellness-logo" src="assets/lua-wellness-wordmark.webp" alt="Lua Wellness Travel"></a><p class="lua-footer-address">Group 10, Son Pho 1 Block, Hoi An Dong Ward,<br>Da Nang City, Vietnam</p><a href="mailto:info@luawellnesstravel.com">info@luawellnesstravel.com</a><a href="https://wa.me/84988849593" target="_blank" rel="noopener noreferrer">Phone / WhatsApp: +84 988 849 593</a></div>
-<div><h4>Explore</h4><ul><li><a href="destinations.html">Destinations</a></li><li><a href="tours.html">Our Tours</a></li><li><a href="hotels.html">Hotels</a></li><li><a href="cruise.html">Cruise</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="about.html">About Lúa</a></li><li><a href="blogs.html">Travel Journal</a></li><li><a href="contact.html">Contact us</a></li><li><a href="${eventsHref}">Weddings &amp; Private Events</a></li></ul></div>
-<div><h4>Support</h4><ul><li><a href="faq.html">Vietnam travel FAQ</a></li><li><a href="blogs.html#lua-practical-guides">Vietnam travel guides</a></li><li><a href="contact.html">Send an enquiry</a></li></ul></div></div>
+<div class="lua-footer-company"><a href="/" aria-label="Lua Wellness Travel homepage"><img class="lua-footer-logo lua-footer-wellness-logo" src="assets/lua-wellness-wordmark.webp" alt="Lua Wellness Travel"></a><p class="lua-footer-address">Group 10, Son Pho 1 Block, Hoi An Dong Ward,<br>Da Nang City, Vietnam</p><a href="mailto:info@luawellnesstravel.com">info@luawellnesstravel.com</a><a href="https://wa.me/84988849593" target="_blank" rel="noopener noreferrer">Phone / WhatsApp: +84 988 849 593</a></div>
+<div><h4>Explore</h4><ul><li><a href="/destinations">Destinations</a></li><li><a href="/tours">Our Tours</a></li><li><a href="/hotels">Hotels</a></li><li><a href="/cruise">Cruise</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="/about">About Lúa</a></li><li><a href="/blogs">Travel Journal</a></li><li><a href="/contact">Contact us</a></li><li><a href="${eventsHref}">Weddings &amp; Private Events</a></li></ul></div>
+<div><h4>Support</h4><ul><li><a href="/faq">Vietnam travel FAQ</a></li><li><a href="/blogs#lua-practical-guides">Vietnam travel guides</a></li><li><a href="/contact">Send an enquiry</a></li></ul></div></div>
 
 <div class="lua-footer-base"><div class="lua-footer-social" aria-label="Follow Lua Wellness Travel on social media">
 <a href="https://www.facebook.com/LuaWellnessTravel" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
@@ -34,27 +34,28 @@ function prepare(){
   standardizeTitles();
   const header=document.querySelector('header');
   const nav=header?.querySelector('nav.nav, nav.lj-nav, nav.lc-detail-nav, nav.hc-nav-group, nav#lua-page-nav');
-  if(nav&&!nav.querySelector('a[href="weddings-private-events.html"]')){
+  if(nav){const canonicalNav={'index.html':'/','destinations.html':'/destinations','tours.html':'/tours','hotels.html':'/hotels','cruise.html':'/cruise','about.html':'/about','blogs.html':'/blogs','contact.html':'/contact','weddings-private-events.html':'/weddings-private-events','faq.html':'/faq'};nav.querySelectorAll('a[href]').forEach(a=>{const key=a.getAttribute('href');if(canonicalNav[key])a.setAttribute('href',canonicalNav[key]);});}
+  if(nav&&!nav.querySelector('a[href="/weddings-private-events"]')){
     const link=document.createElement('a');link.href=eventsHref;link.textContent=eventsLabel;
-    if(location.pathname.endsWith('/'+eventsHref))link.setAttribute('aria-current','page');
+    if(location.pathname===eventsHref || location.pathname===eventsHref+'.html')link.setAttribute('aria-current','page');
     const cta=nav.querySelector('.nav-cta,.hc-enquire,.lua-page-plan')||[...nav.querySelectorAll('a')].find(a=>/plan your trip|enquire/i.test(a.textContent));
     if(cta)nav.insertBefore(link,cta);else nav.append(link);
   }
-  if(nav && !nav.querySelector('a[href="blogs.html"]')){
+  if(nav && !nav.querySelector('a[href="/blogs"]')){
     const journal=document.createElement('a');
-    journal.href='blogs.html';
+    journal.href='/blogs';
     journal.textContent='Travel Journal';
     journal.className='lua-journal-nav';
-    const eventsLink=nav.querySelector('a[href="weddings-private-events.html"]');
+    const eventsLink=nav.querySelector('a[href="/weddings-private-events"]');
     if(eventsLink)nav.insertBefore(journal,eventsLink);
     else nav.append(journal);
   }
-  const cruiseLink=nav?.querySelector('a[href="cruise.html"]');
+  const cruiseLink=nav?.querySelector('a[href="/cruise"]');
   const eventsLink=nav?.querySelector(`a[href="${eventsHref}"]`);
   if(cruiseLink && eventsLink)cruiseLink.after(eventsLink);
 
   if(nav){
-    const labels={'destinations.html':'Destinations','tours.html':'Our Tours','hotels.html':'Hotels','cruise.html':'Cruise','about.html':'About Lúa','blogs.html':'Travel Journal',[eventsHref]:eventsLabel};
+    const labels={'/destinations':'Destinations','/tours':'Our Tours','/hotels':'Hotels','/cruise':'Cruise','/about':'About Lúa','/blogs':'Travel Journal',[eventsHref]:eventsLabel};
     nav.querySelectorAll('a').forEach(link=>{
       const label=labels[link.getAttribute('href')];
       if(label && link.childElementCount===0)link.textContent=label;
