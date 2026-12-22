@@ -33,6 +33,20 @@ html body.shopping-editorial #article .prose .lua-vn2027-photos figcaption{font-
 html body.shopping-editorial #article .prose .lua-vn2027-wide{grid-template-columns:minmax(0,1fr)}
 html body.shopping-editorial #article .prose .lua-vn2027-wide img{aspect-ratio:16/9}
 @media(max-width:600px){html body.shopping-editorial #article .prose .lua-vn2027-photos{grid-template-columns:minmax(0,1fr);gap:18px;margin:20px 0 24px}}
+
+/* Match Lúa's standard editorial typography without changing colours. */
+html body.shopping-editorial main[data-custom-heading-sizes]{
+  --lua-page-title:22px;
+  --lua-section-title:22px;
+  --lua-card-title:22px;
+  --lua-small-title:22px;
+  --lua-body-text:14px;
+  --lua-control:14px;
+  font-family:"Lua Spectral",Georgia,serif;
+  font-size:14px;
+}
+html body.shopping-editorial main[data-custom-heading-sizes] :is(.shopping-links a,.shopping-plan a,.journal-enquire-link,.rel-card-description){font-size:14px!important}
+
 </style>
 </head><body class="journal-editorial shopping-editorial journal-format">
 <header id="lua-page-header">
