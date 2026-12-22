@@ -69,6 +69,25 @@ html body.shopping-editorial main[data-custom-heading-sizes] :is(#article,.relat
 }
 
 html body.shopping-editorial main[data-custom-heading-sizes] :is(.breadcrumb,.breadcrumb a){color:#6c736d!important}
+
+/* A compact, native FAQ accordion; no grid lines or decorative borders. */
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq{margin:36px 0 40px;max-width:960px}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq h2{margin:0 0 18px;scroll-margin-top:24px}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-list{display:flex;flex-direction:column;gap:8px}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq details{margin:0;padding:0;border:0!important;box-shadow:none!important;border-radius:0;background:#f4f5f1}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary{display:flex;align-items:center;justify-content:space-between;gap:18px;list-style:none;cursor:pointer;margin:0;padding:14px 20px;min-height:48px;color:#223c32!important;font-size:18px!important;font-weight:400;line-height:1.4!important}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary::-webkit-details-marker{display:none}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary::marker{content:""}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary:hover{background:#e9eee7}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary:focus-visible{outline:2px solid #223c32;outline-offset:2px}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-toggle{position:relative;display:block;flex:none;width:15px;height:15px;color:#223c32}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-toggle::before,html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-toggle::after{content:"";position:absolute;top:50%;left:50%;width:13px;height:1px;background:currentColor;transform:translate(-50%,-50%)}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-toggle::after{transform:translate(-50%,-50%) rotate(90deg)}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq details[open] .lua-vn-faq-toggle::after{display:none}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-answer{padding:0 20px 16px;max-width:760px}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-answer p{margin:0;font-size:14px!important;color:#717a72!important;line-height:1.65!important}
+@media(max-width:600px){html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary{padding:12px 14px;gap:12px}html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-answer{padding:0 14px 14px}}
+
 </style>
 </head><body class="journal-editorial shopping-editorial journal-format">
 <header id="lua-page-header">
@@ -147,13 +166,17 @@ html body.shopping-editorial main[data-custom-heading-sizes] :is(.breadcrumb,.br
 <p>When comparing quotes, check breakfast, porterage where relevant, hotel room categories, local admissions, private drivers, guide language, transfers, taxes and cancellation terms. A clearly itemised proposal helps you compare like for like. Our <a href="journal-vietnam-holiday-cost.html">Vietnam holiday cost guide</a> explains the main budget choices.</p>
 <h2 id="section-5">What to pack and plan before your trip</h2>
 <ul><li>Breathable clothes, comfortable walking shoes, sun protection and a light layer for air-conditioned rooms or the northern highlands.</li><li>Clothes that cover shoulders and knees when visiting religious sites, plus rain protection suited to your travel season.</li><li>Passport copies, travel insurance details, offline maps and a local SIM or suitable roaming plan.</li><li>Some Vietnamese dong for small purchases; confirm payment options at your hotel and rural stops.</li><li>Review your government's current travel advice and any relevant health guidance before departure. Read our <a href="journal-is-vietnam-safe-for-international-travellers.html">Vietnam travel safety guide</a>.</li></ul>
+<section class="lua-vn-faq" aria-labelledby="quick-questions">
 <h2 id="quick-questions">Frequently asked questions</h2>
-<h3>How long should a first trip be?</h3><p>Ten days covers two regions comfortably; fourteen days allows a southern extension or a more leisurely coastal finish.</p>
-<h3>Can I travel without a group tour?</h3><p>Yes. A private route offers flexible departure times, guiding where useful and independent time.</p>
-<h3>Is the e-visa the same as visa-free entry?</h3><p>No. Check your nationality and itinerary before choosing the correct entry mechanism.</p>
-<h3>Should I start in Hanoi or Ho Chi Minh City?</h3><p>Either works. For a first north-to-south journey, Hanoi is a natural starting point; choose the reverse route if flights or seasonal conditions suit it better.</p>
-<h3>Can I combine Vietnam with a beach holiday?</h3><p>Yes. Add three or four nights on the central coast, at Ninh Van Bay or on a southern island, choosing the coast according to the season.</p>
-<h3>Is Vietnam suitable for families?</h3><p>Yes. Fewer hotel changes, shorter excursions, pool time and private transfers can make a family itinerary more comfortable. Check age limits for particular activities and room occupancy policies.</p>
+<div class="lua-vn-faq-list">
+<details open><summary><span>How long should a first trip be?</span><span class="lua-vn-faq-toggle" aria-hidden="true"></span></summary><div class="lua-vn-faq-answer"><p>Ten days covers two regions comfortably; fourteen days allows a southern extension or a more leisurely coastal finish.</p></div></details>
+<details><summary><span>Can I travel without a group tour?</span><span class="lua-vn-faq-toggle" aria-hidden="true"></span></summary><div class="lua-vn-faq-answer"><p>Yes. A private route offers flexible departure times, guiding where useful and independent time.</p></div></details>
+<details><summary><span>Is the e-visa the same as visa-free entry?</span><span class="lua-vn-faq-toggle" aria-hidden="true"></span></summary><div class="lua-vn-faq-answer"><p>No. Check your nationality and itinerary before choosing the correct entry mechanism.</p></div></details>
+<details><summary><span>Should I start in Hanoi or Ho Chi Minh City?</span><span class="lua-vn-faq-toggle" aria-hidden="true"></span></summary><div class="lua-vn-faq-answer"><p>Either works. For a first north-to-south journey, Hanoi is a natural starting point; choose the reverse route if flights or seasonal conditions suit it better.</p></div></details>
+<details><summary><span>Can I combine Vietnam with a beach holiday?</span><span class="lua-vn-faq-toggle" aria-hidden="true"></span></summary><div class="lua-vn-faq-answer"><p>Yes. Add three or four nights on the central coast, at Ninh Van Bay or on a southern island, choosing the coast according to the season.</p></div></details>
+<details><summary><span>Is Vietnam suitable for families?</span><span class="lua-vn-faq-toggle" aria-hidden="true"></span></summary><div class="lua-vn-faq-answer"><p>Yes. Fewer hotel changes, shorter excursions, pool time and private transfers can make a family itinerary more comfortable. Check age limits for particular activities and room occupancy policies.</p></div></details>
+</div>
+</section>
 <h2 id="plan-it-with-us">Plan your Vietnam holiday with Lúa</h2>
 <p>Our team in Hoi An designs private journeys around your dates, the places you want to discover and the time you want to spend in each. Whether you are planning your first Vietnam holiday, a honeymoon or a slower journey with family, we can help you choose the route, accommodation and experiences that suit you.</p>
 <p>Explore our <a href="tours.html">private Vietnam journeys</a> or <a href="contact.html">request a personalised itinerary</a>.</p>
