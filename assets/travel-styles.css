@@ -1,0 +1,39 @@
+/* Lua Travel style collections */
+.ls-page,.ls-collection{--ls-ink:#243e33;--ls-muted:#58665d;--ls-line:#d7dbd1;color:var(--ls-ink)}
+.ls-shell{width:min(1110px,calc(100% - 80px));margin:0 auto}
+.ls-page{background:#faf9f6}
+.ls-breadcrumb{display:flex;flex-wrap:wrap;gap:9px;align-items:center;font:400 12px/1.6 Jost,Arial,sans-serif;padding:24px 0;color:var(--ls-muted)}
+.ls-breadcrumb a{text-decoration:underline;text-underline-offset:3px;color:inherit}
+.ls-page .ls-hero{display:grid;grid-template-columns:minmax(0, .95fr) minmax(0,1.05fr);gap:clamp(26px,5vw,68px);align-items:center;padding:24px 0 44px}
+.ls-hero-photo{aspect-ratio:5/4;overflow:hidden;border-radius:9px;background:#e5e8e1}
+.ls-page .ls-hero-photo img,.ls-photo img{display:block;width:100%!important;height:100%!important;object-fit:cover}
+.ls-page h1{font:400 clamp(30px,4vw,49px)/1.12 Spectral,Georgia,serif!important;letter-spacing:-.015em!important;color:var(--ls-ink)!important;margin:0 0 20px!important}
+.ls-page h2,.ls-collection h2{font:400 clamp(24px,2.5vw,33px)/1.2 Spectral,Georgia,serif!important;letter-spacing:0!important;color:var(--ls-ink)!important;margin:0 0 20px!important;text-align:left}
+.ls-page h3,.ls-collection h3{font:400 clamp(17px,1.7vw,23px)/1.28 Spectral,Georgia,serif!important;color:var(--ls-ink)!important;letter-spacing:0!important;margin:12px 0 8px!important;text-align:left}
+.ls-page p,.ls-collection p{font:400 16px/1.65 Spectral,Georgia,serif!important;color:var(--ls-muted)!important;margin:0 0 14px!important}
+.ls-page .ls-intro p{font-size:18px!important}
+.ls-button{display:inline-flex;align-items:center;justify-content:center;background:#243e33;color:#fff!important;text-decoration:none!important;padding:13px 22px;min-height:44px;border-radius:2px;font:400 12px/1.5 Jost,Arial,sans-serif!important;letter-spacing:.12em;text-transform:uppercase;gap:9px}
+.ls-button:hover{background:#3d5a48}
+.ls-page .ls-block{padding:42px 0;border-top:1px solid var(--ls-line)}
+.ls-page .ls-copy{max-width:760px}
+.ls-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px}
+.ls-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ls-card{display:block;min-width:0;text-decoration:none!important;color:var(--ls-ink)!important}
+.ls-photo{aspect-ratio:3/2;overflow:hidden;border-radius:8px;background:#e5e8e1}
+.ls-card small{display:block;margin-top:11px;font:400 11px/1.5 Jost,Arial,sans-serif;color:#58665d;letter-spacing:.08em}
+.ls-card small+h3{margin-top:5px!important}
+.ls-card p{font-size:15px!important}
+.ls-collection{padding:30px 0 42px}
+.ls-collection .ls-card h3{margin-top:10px!important;font-size:clamp(16px,1.5vw,21px)!important}
+.ls-page .ls-ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ls-page .ls-ideas>div{border-top:1px solid var(--ls-line);padding:6px 0}
+.ls-page details{border-bottom:1px solid var(--ls-line);padding:17px 0}
+.ls-page summary{cursor:pointer;color:var(--ls-ink);font:400 19px/1.4 Spectral,Georgia,serif;padding:2px 0}
+.ls-page details p{margin:12px 0 2px!important;max-width:730px}
+.ls-page .ls-close{padding:38px 28px;background:#eef0e8;text-align:center;margin:0 0 34px;border-radius:8px}
+.ls-page .ls-close h2{text-align:center!important}
+.ls-page .ls-related{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;padding:0;margin:0 0 20px}
+.ls-page .ls-related a,.ls-page .ls-reading{color:var(--ls-ink);text-decoration:underline;text-underline-offset:4px;font:400 15px/1.5 Spectral,Georgia,serif}
+.ls-page a:focus-visible,.ls-collection a:focus-visible,.ls-page summary:focus-visible{outline:2px solid #243e33;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){.ls-photo img{transition:transform .3s,filter .3s}.ls-card:is(:hover,:focus-visible) img{transform:scale(1.025);filter:brightness(.96)}}
+@media(max-width:850px){.ls-shell{width:calc(100% - 36px)}.ls-page .ls-hero{grid-template-columns:1fr;gap:22px;padding:15px 0 30px}.ls-hero-photo{aspect-ratio:3/2}.ls-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.ls-page .ls-grid-3,.ls-page .ls-ideas{grid-template-columns:1fr}.ls-page .ls-block{padding:30px 0}.ls-page h1{font-size:32px!important}.ls-collection{padding:24px 0 32px}}
