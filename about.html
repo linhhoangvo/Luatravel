@@ -1049,6 +1049,19 @@ html body #lua-ab-page .lua-ab-wellness .lua-ab-points li{padding-top:5px}
 html body #lua-ab-page .lua-ab-story-wellness{gap:clamp(24px,3vw,40px)}
 @media(max-width:820px){html body #lua-ab-page .lua-ab-wellness{grid-template-columns:minmax(0,1fr);gap:22px}html body #lua-ab-page .lua-ab-wellness-photo{max-height:260px!important}}
 @media(max-width:560px){html body #lua-ab-page .lua-ab-wellness .lua-ab-points{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}}
+</style><style id="lua-about-story-editorial-20261222">
+html body #lua-ab-page .lua-ab-story-editorial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;gap:clamp(28px,5vw,66px)}
+html body #lua-ab-page .lua-ab-story-intro{min-width:0}
+html body #lua-ab-page .lua-ab-story-intro .lua-ab-eyebrow{color:#243e33;margin-bottom:8px}
+html body #lua-ab-page .lua-ab-story-intro .lua-ab-prose{margin-top:18px;max-width:62ch}
+html body #lua-ab-page .lua-ab-story-intro .lua-ab-prose p+p{margin-top:14px}
+html body #lua-ab-page .lua-ab-story-quote{min-width:0;margin:0;display:flex;flex-direction:column;justify-content:center;background:#f5f5f2;padding:clamp(24px,3.6vw,49px);border:0!important}
+html body #lua-ab-page .lua-ab-story-quote blockquote{padding:0!important;margin:0!important;border:0!important;color:#243e33!important;font-family:"Lua Spectral",Spectral,Georgia,serif!important;font-size:clamp(17px,1.5vw,20px)!important;font-style:italic!important;font-weight:400!important;line-height:1.6!important;background:transparent!important}
+html body #lua-ab-page .lua-ab-story-founder{display:flex;gap:14px;align-items:center;margin-top:22px;text-align:left}
+html body #lua-ab-page .lua-ab-story-founder img{width:56px;height:56px;object-fit:cover;object-position:center 30%;border-radius:50%;flex:none}
+html body #lua-ab-page .lua-ab-story-founder strong{display:block;font-family:inherit;font-size:15px;font-weight:400;color:#243e33;line-height:1.4}
+html body #lua-ab-page .lua-ab-story-founder small{display:block;font-family:inherit;font-size:12px;color:#555a58;line-height:1.5}
+@media(max-width:820px){html body #lua-ab-page .lua-ab-story-editorial{grid-template-columns:minmax(0,1fr);gap:26px}html body #lua-ab-page .lua-ab-story-intro .lua-ab-prose{max-width:unset}}
 </style></head><body><header id="lua-page-header">
   <div class="lua-page-header-inner">
     <a class="lua-page-home" href="index.html" aria-label="Lua Wellness Travel home"><img src="assets/lua-wellness-wordmark.webp" alt="Lua Wellness Travel home" width="334" height="164"></a>
@@ -1081,21 +1094,21 @@ html body #lua-ab-page .lua-ab-story-wellness{gap:clamp(24px,3vw,40px)}
 </section>
 
 <div class="lua-ab-section lua-ab-story-wellness">
-  <section class="lua-ab-container lua-ab-split" aria-labelledby="lua-ab-story">
-    <div>
-      <span class="lua-ab-eyebrow">OUR STORY</span>
-<h2 id="lua-ab-story">Rooted in Vietnam.</h2>
-      <figure class="lua-ab-quote">
-        <blockquote>“When friends visit me in Hội An, I take them to the market I shop at and the places I go for lunch. We take our time, and I introduce them to people I know along the way. That’s how I like to share Vietnam with our guests, too.”</blockquote>
-        <figcaption>— Rosie Hoa Duong, founder</figcaption>
-      </figure>
-    </div>
+  <section class="lua-ab-container lua-ab-story-editorial" aria-labelledby="lua-ab-story">
+  <div class="lua-ab-story-intro">
+    <span class="lua-ab-eyebrow">Our story</span>
+    <h2 id="lua-ab-story">Rooted in Vietnam.</h2>
     <div class="lua-ab-prose">
       <p><span lang="vi">Lúa</span> means “rice” in Vietnamese. We chose the name for its place in daily life, from the fields that shape the landscape to the meals people share.</p>
       <p>Rosie Hoa Duong started her career as a local guide. In 2022, she founded Lua Wellness Travel in Hoi An to share the Vietnam she knows with visitors from around the world.</p>
       <p>Based in Hoi An, our team plans private journeys across Vietnam for couples, honeymooners, small groups of friends and travellers who want more time to rest and explore. We also work with travel agents who need a Vietnam ground partner.</p>
     </div>
-  </section>
+  </div>
+  <figure class="lua-ab-story-quote">
+    <blockquote>“When friends visit me in Hội An, I take them to the market I shop at and the places I go for lunch. We take our time, and I introduce them to people I know along the way. That’s how I like to share Vietnam with our guests, too.”</blockquote>
+    <figcaption class="lua-ab-story-founder"><img src="assets/team-rosie-hoa-duong.webp" width="84" height="84" loading="lazy" decoding="async" alt="Rosie Hoa Duong"><span><strong>Rosie Hoa Duong</strong><small>Founder, Lua Wellness Travel</small></span></figcaption>
+  </figure>
+</section>
   <section class="lua-ab-container lua-ab-split lua-ab-wellness" id="wellness" aria-labelledby="lua-ab-wellness">
     <figure class="lua-ab-photo lua-ab-wellness-photo">
       <img src="mai%20chau.jpg" alt="Golden rice terraces and village houses beneath misty hills in Vietnam" width="1199" height="694" loading="lazy" decoding="async">
