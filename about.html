@@ -1026,7 +1026,21 @@ html body main .lua-sw .lua-sw-intro {
   .lua-ab .lua-ab-facts > div { padding: 10px 8px; }
 }
 </style>
-<link rel="icon" type="image/png" sizes="128x128" href="/assets/lua-tab-v1.png"></head><body><header id="lua-page-header">
+<link rel="icon" type="image/png" sizes="128x128" href="/assets/lua-tab-v1.png"><style id="lua-about-values-editorial-20261222">
+html body #lua-ab-page .lua-ab-values-section{background:var(--lua-ab-tint,#f5f5f2)!important}
+html body #lua-ab-page .lua-ab-values-heading{text-align:center;max-width:62ch;margin:0 auto clamp(36px,5vw,60px)}
+html body #lua-ab-page .lua-ab-values-heading p{margin:12px auto 0}
+html body #lua-ab-page .lua-ab-values-grid{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:0;padding:0}
+html body #lua-ab-page .lua-ab-values-grid>li{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px clamp(16px,3vw,40px) 34px;margin:0;position:relative}
+html body #lua-ab-page .lua-ab-values-grid>li:nth-child(-n+3){border-bottom:1px solid #d8dbd7}
+html body #lua-ab-page .lua-ab-values-grid>li:not(:nth-child(3n)){border-right:1px solid #d8dbd7}
+html body #lua-ab-page .lua-ab-value-icon{width:44px;height:44px;color:#243e33;display:block;flex:none;margin:0 0 17px}
+html body #lua-ab-page .lua-ab-values-grid h3{color:#243e33;font-weight:400!important;margin:0 0 9px;letter-spacing:0}
+html body #lua-ab-page .lua-ab-values-grid p{margin:0;max-width:35ch;line-height:1.7!important}
+html body #lua-ab-page .lua-ab-values-section .lua-ab-facts{border-top:1px solid #d8dbd7;padding-top:25px;margin-top:clamp(28px,4vw,44px)}
+@media(max-width:860px){html body #lua-ab-page .lua-ab-values-grid{grid-template-columns:repeat(2,minmax(0,1fr))}html body #lua-ab-page .lua-ab-values-grid>li:nth-child(n){border-right:0;border-bottom:0}html body #lua-ab-page .lua-ab-values-grid>li:nth-child(odd){border-right:1px solid #d8dbd7}html body #lua-ab-page .lua-ab-values-grid>li:nth-child(-n+4){border-bottom:1px solid #d8dbd7}}
+@media(max-width:500px){html body #lua-ab-page .lua-ab-values-grid{grid-template-columns:1fr}html body #lua-ab-page .lua-ab-values-grid>li:nth-child(n){border-right:0;border-bottom:1px solid #d8dbd7;padding:25px 12px 27px}html body #lua-ab-page .lua-ab-values-grid>li:last-child{border-bottom:0}html body #lua-ab-page .lua-ab-values-heading{margin-bottom:16px}}
+</style></head><body><header id="lua-page-header">
   <div class="lua-page-header-inner">
     <a class="lua-page-home" href="index.html" aria-label="Lua Wellness Travel home"><img src="assets/lua-wellness-wordmark.webp" alt="Lua Wellness Travel home" width="334" height="164"></a>
     <button class="lua-page-menu" type="button" aria-expanded="false" aria-controls="lua-page-nav" hidden>Menu</button>
@@ -1106,33 +1120,12 @@ html body main .lua-sw .lua-sw-intro {
   </section>
 </div>
 
-<section class="lua-ab-section lua-ab-tint" aria-labelledby="lua-ab-why">
-  <div class="lua-ab-container">
-    <div class="lua-ab-split lua-ab-why">
-      <div>
-<h2 id="lua-ab-why">Why travel with us</h2>
-        <p>We plan a small number of private journeys so our Hoi An team can give each itinerary the attention it needs.</p>
-        
-        <ol class="lua-ab-numbered">
-          <li><span class="lua-ab-number" aria-hidden="true">01</span><h3>Private by design</h3><p>We plan around who is travelling, what you want to see and how much you want to do each day. A honeymoon and a first visit to Vietnam can call for very different routes.</p></li>
-          <li><span class="lua-ab-number" aria-hidden="true">02</span><h3>Local knowledge, local support</h3><p>Our Hoi An team coordinates trips with Vietnamese guides, drivers, family-run restaurants and craft workshops. We arrange village and homestay visits in small groups, on our hosts’ terms, so more of what guests spend stays in the communities they visit.</p></li>
-          <li><span class="lua-ab-number" aria-hidden="true">03</span><h3>Slower travel, lighter footprint</h3><p>Rosie’s sustainable tourism studies at Monash University shape how we plan. We favour longer stays and fewer flights and transfers, provide refillable water on every tour and avoid single-use plastic where we can.</p></li>
-          <li><span class="lua-ab-number" aria-hidden="true">04</span><h3>Licensed and accountable</h3><p>We are operated by Pacific World Co. and hold a Vietnam inbound tour operator licence, so guests and travel agents know exactly who is responsible on the ground.</p></li>
-        </ol>
-      </div>
-      <figure class="lua-ab-photo lua-ab-why-photo">
-  
-  <img src="hoi%20an%205.jpg" alt="A man rests on a motorbike beside a yellow wall with a blue shutter in Hoi An" width="700" height="462" loading="lazy">
-</figure>
-    </div>
-    <dl class="lua-ab-facts">
+<section class="lua-ab-section lua-ab-tint lua-ab-values-section" aria-labelledby="lua-ab-why"><div class="lua-ab-container"><div class="lua-ab-values-heading"><h2 id="lua-ab-why">Why travel with us</h2><p>We plan a small number of private journeys so our Hoi An team can give each itinerary the attention it needs.</p></div><ul class="lua-ab-values-grid"><li><svg class="lua-ab-value-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M24 5 35 13l-4 14-7 16-7-16-4-14Z"/><path d="m13 13 11 7 11-7M24 20v23"/></svg><h3>Private by design</h3><p>Each journey is shaped around your interests, travel dates and preferred pace. No two itineraries need to be alike.</p></li><li><svg class="lua-ab-value-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12 17 6l14 6 12-6v30l-12 6-14-6-12 6zM17 6v30m14-24v30"/><path d="m10 25 7-4 14 6 7-4" stroke-dasharray="2 3"/></svg><h3>Rooted in Vietnam</h3><p>Based in Hoi An, we draw on local knowledge and trusted Vietnamese guides to show you the places and stories that matter.</p></li><li><svg class="lua-ab-value-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M24 37 8 23C0 14 13 4 24 16c11-12 24-2 16 7L24 37Z"/></svg><h3>Meaningful experiences</h3><p>Meet artisans, share local food and spend time in villages and family-run businesses, always with respect for our hosts.</p></li><li><svg class="lua-ab-value-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22 24 7l18 15M10 19v21h28V19M18 40V28h12v12"/><path d="M20 19h8M24 15v8"/></svg><h3>Exceptional stays</h3><p>We look for hotels and retreats with a sense of place, genuine hospitality and room to slow down.</p></li><li><svg class="lua-ab-value-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 25v-4a16 16 0 0 1 32 0v4M8 21h5v13H8a3 3 0 0 1-3-3v-7a3 3 0 0 1 3-3Zm32 0h-5v13h5a3 3 0 0 0 3-3v-7a3 3 0 0 0-3-3Zm0 13c0 6-7 7-13 7"/><path d="M23 39h5v4h-5z"/></svg><h3>Personal support</h3><p>Our local team coordinates your guides, drivers and arrangements, with someone on hand throughout your journey.</p></li><li><svg class="lua-ab-value-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 37C12 19 24 9 40 7c0 18-9 31-24 31"/><path d="M8 42 32 18M18 31l-1-10m9 2 9-1"/></svg><h3>Responsible travel</h3><p>We favour longer stays, fewer unnecessary transfers and thoughtful local partnerships. We are a licensed Vietnam inbound tour operator.</p></li></ul><dl class="lua-ab-facts">
       <div><dt>Since 2022</dt><dd>Founded in March</dd></div>
       <div><dt>15 years</dt><dd>Rosie’s tourism experience</dd></div>
       <div><dt>Licensed</dt><dd>Vietnam inbound operator</dd></div>
       <div><dt>Hoi An</dt><dd>Where we’re based</dd></div>
-    </dl>
-  </div>
-</section>
+    </dl></div></section>
 
 
 
