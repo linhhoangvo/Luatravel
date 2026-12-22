@@ -1,5 +1,275 @@
 window.LUA_BLOG_ARCHIVE=[
   {
+    "id": 218,
+    "title": "Vietnam Travel Guide for Canadian Travellers",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-vietnam-travel-guide-for-canadian-travellers.html",
+    "image": "ha%20noi%203.jpg",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "Vietnam trip planning from Canada: flight connections, passport and visa checks, 10–14 day routes, budgeting and the best seasons.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 217,
+    "title": "Vietnam Holidays from Australia: A First-Timer’s Guide",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-vietnam-holidays-from-australia.html",
+    "image": "hoi%20an5.avif",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "Plan a Vietnam holiday from Australia with flight routing, visa checks, 7–14 day itineraries and seasonal beach options.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 216,
+    "title": "Phu Quoc vs Con Dao: Which Island Is Better?",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Southern & Beaches",
+    "url": "journal-phu-quoc-vs-con-dao.html",
+    "image": "assets/hotel-galleries/jw-marriott-phu-quoc-emerald-bay-resort-spa/01.jpg",
+    "categories": [
+      "Southern & Beaches"
+    ],
+    "excerpt": "Compare Vietnam's two distinctive southern island escapes by weather, resort styles, access, nature and holiday plans.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 215,
+    "title": "Sapa vs Ha Giang: Which Should You Visit?",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Northern Vietnam",
+    "url": "journal-sapa-vs-ha-giang.html",
+    "image": "Ha%20Giang.jpg",
+    "categories": [
+      "Northern Vietnam"
+    ],
+    "excerpt": "Compare Sapa and Ha Giang for a northern Vietnam itinerary: scenery, trekking, road journeys, seasons and comfort.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 214,
+    "title": "A 14-Day Luxury Vietnam Honeymoon Itinerary",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Honeymoon & Couples",
+    "url": "journal-14-day-luxury-vietnam-honeymoon-itinerary.html",
+    "image": "assets/hotel-galleries/six-senses-ninh-van-bay/03.jpg",
+    "categories": [
+      "Honeymoon & Couples"
+    ],
+    "excerpt": "Plan a private two-week Vietnam honeymoon: Hanoi, limestone bay cruise, Hoi An cultural days and a secluded beach or wellness retreat.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 213,
+    "title": "Most Romantic Places in Vietnam",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Honeymoon & Couples",
+    "url": "journal-most-romantic-places-in-vietnam.html",
+    "image": "assets/hoi-an-beach-wedding.jpg",
+    "categories": [
+      "Honeymoon & Couples"
+    ],
+    "excerpt": "Discover romantic Vietnam destinations for couples, from lantern-lit Hoi An and Ninh Binh to secluded coastal stays.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 212,
+    "title": "Vietnam vs Thailand for a Honeymoon",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Honeymoon & Couples",
+    "url": "journal-vietnam-vs-thailand-for-a-honeymoon.html",
+    "image": "assets/honeymoon-tour/4.jpg",
+    "categories": [
+      "Honeymoon & Couples"
+    ],
+    "excerpt": "Compare Vietnam and Thailand for a honeymoon by travel pace, beaches, cultural experiences, season and accommodation.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 211,
+    "title": "How to Plan a Luxury Vietnam Holiday",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-how-to-plan-a-luxury-vietnam-holiday.html",
+    "image": "assets/hotel-galleries/namia-river-retreat/03.jpg",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "A practical guide to luxury travel in Vietnam, choosing private guides, bespoke itineraries, meaningful experiences and exceptional stays.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 210,
+    "title": "Vietnam’s Best Wellness Retreats",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Wellness",
+    "url": "journal-vietnam-best-wellness-retreats.html",
+    "image": "assets/hotel-galleries/tia-wellness-resort/01.jpg",
+    "categories": [
+      "Wellness"
+    ],
+    "excerpt": "Compare wellness-inclusive resorts, mountain escapes and private spa villas in Vietnam; choose the right programme for your holiday.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 209,
+    "title": "Best Private Pool Villas in Vietnam",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Honeymoon & Couples",
+    "url": "journal-best-private-pool-villas-in-vietnam.html",
+    "image": "assets/hotel-galleries/six-senses-ninh-van-bay/02.jpg",
+    "categories": [
+      "Honeymoon & Couples"
+    ],
+    "excerpt": "Find and compare private pool villas in Vietnam by location, privacy, room type, access and suitability for couples or families.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 208,
+    "title": "15 Best Luxury Resorts in Vietnam",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Wellness",
+    "url": "journal-best-luxury-resorts-in-vietnam.html",
+    "image": "assets/hotel-galleries/four-seasons-resort-the-nam-hai/02.jpg",
+    "categories": [
+      "Wellness"
+    ],
+    "excerpt": "Compare 15 exceptional Vietnam resorts, from mountain retreats and Hoi An wellness villas to secluded coastal hideaways.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 207,
+    "title": "Three Weeks in Vietnam: A Slow Travel Guide",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-three-weeks-in-vietnam.html",
+    "image": "assets/pu-luong-tour/rice-fields.webp",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "Plan 21 days in Vietnam, balancing northern mountain scenery, historic cities, Hoi An, the Mekong and a restful finish.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 206,
+    "title": "14 Days in Vietnam: A Local Expert’s Itinerary",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-14-days-in-vietnam.html",
+    "image": "sapa%20m%E1%BB%9Bi.jpg",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "A balanced 14-day Vietnam route through Hanoi, Ninh Binh, Ha Long Bay, Hue, Hoi An, Saigon and the Mekong Delta.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 205,
+    "title": "10-Day Vietnam Itinerary: North to South",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-10-day-vietnam-itinerary.html",
+    "image": "ha%20noi%202.jpg",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "A ten-day north-to-south private Vietnam itinerary with Hanoi, Ninh Binh, a bay cruise, Hoi An and Ho Chi Minh City.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 204,
+    "title": "7 Days in Vietnam: The Perfect First Trip",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-7-days-in-vietnam.html",
+    "image": "Ha%20Long%20Bay%20hero%20m%E1%BB%9Bi.jpg",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "A realistic seven-day Vietnam itinerary for first-time visitors, with Hanoi, an overnight bay cruise and three nights in Hoi An.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 203,
+    "title": "Is Vietnam Safe for International Travellers?",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-is-vietnam-safe-for-international-travellers.html",
+    "image": "ha%20noi%201.jpg",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "Practical Vietnam travel safety guidance covering road travel, petty theft, weather, health preparation and reliable official advice.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 202,
+    "title": "How Much Does a Vietnam Holiday Cost?",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-vietnam-holiday-cost.html",
+    "image": "ninh%20binh.jpg",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "Understand Vietnam holiday costs with transparent sample budgets, private tour inclusions and tips for choosing hotels and transport.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
+    "id": 201,
+    "title": "Vietnam Travel Guide 2027: Everything You Need to Know",
+    "date": "22 Dec 2026",
+    "author": "Lua Wellness Travel team",
+    "topic": "Planning & Practical",
+    "url": "journal-vietnam-travel-guide-2027.html",
+    "image": "ha%20noi%204.jpg",
+    "categories": [
+      "Planning & Practical"
+    ],
+    "excerpt": "Plan a first Vietnam holiday in 2027: where to go, when to travel, visa checks, transport, trip length and private journeys.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22"
+  },
+  {
     "id": 183,
     "title": "What to Buy in Hoi An: Handmade Souvenirs and Local Crafts",
     "date": "30 Oct 2026",
@@ -143,7 +413,7 @@ window.LUA_BLOG_ARCHIVE=[
   },
   {
     "id": 174,
-    "title": "Vietnam Travel Guide for US Travelers: First-Trip Planning",
+    "title": "Vietnam Travel Guide for US Travellers: First-Trip Planning",
     "date": "30 Sep 2026",
     "author": "Nhu Y",
     "url": "journal-vietnam-travel-guide-for-us-travelers-first-trip-planning.html",
@@ -152,9 +422,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Plan a first Vietnam trip from the US, from choosing a route to arranging flights and local transfers.",
+    "excerpt": "Plan a first Vietnam holiday from the US with entry checks, flights, 10- and 14-day routes and private travel costs.",
     "published": "2026-09-30",
-    "updated": "2026-12-09"
+    "updated": "2026-12-22"
   },
   {
     "id": 173,
@@ -204,7 +474,7 @@ window.LUA_BLOG_ARCHIVE=[
   },
   {
     "id": 170,
-    "title": "Vietnam from the UK: A First Luxury Trip of 10–14 Days",
+    "title": "Planning a Vietnam Holiday from the UK: 10–14 Days",
     "date": "29 Sep 2026",
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-vietnam-from-the-uk-a-first-luxury-trip-of-10-14-days.html",
@@ -213,9 +483,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Plan a 10- to 14-day Vietnam trip from the UK with advice on flights, hotel budgets and routing.",
+    "excerpt": "Plan Vietnam holidays from the UK with flight routing, entry checks, itineraries, hotel choices and private travel costs.",
     "published": "2026-09-29",
-    "updated": "2026-12-09"
+    "updated": "2026-12-22"
   },
   {
     "id": 169,
@@ -622,7 +892,7 @@ window.LUA_BLOG_ARCHIVE=[
   },
   {
     "id": 142,
-    "title": "Ha Long Bay, Lan Ha or Bai Tu Long: Which Cruise Route?",
+    "title": "Ha Long Bay vs Lan Ha Bay: Which Cruise Route Is Best?",
     "date": "23 Jul 2026",
     "author": "Nguyễn Thị Phương Thảo",
     "url": "journal-ha-long-bay-lan-ha-or-bai-tu-long-which-cruise-route.html",
@@ -631,9 +901,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Compare overnight cruises in Ha Long, Lan Ha and Bai Tu Long by route, activities and time on the water.",
+    "excerpt": "Compare Ha Long Bay, Lan Ha Bay and Bai Tu Long Bay for overnight cabins, scenery, activities and cruise logistics.",
     "published": "2026-07-23",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "id": 140,
@@ -668,7 +938,7 @@ window.LUA_BLOG_ARCHIVE=[
   },
   {
     "id": 128,
-    "title": "Is Vietnam a Good Honeymoon Destination? Routes for Couples",
+    "title": "The Ultimate Vietnam Honeymoon Guide",
     "date": "13 Jul 2026",
     "author": "Hoang Linh",
     "url": "journal-is-vietnam-a-good-honeymoon-destination-routes-for-couples.html",
@@ -677,9 +947,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Honeymoon & Couples"
     ],
-    "excerpt": "Explore Vietnam honeymoon routes that balance time together, private experiences and a slower beach stay.",
+    "excerpt": "Plan a Vietnam honeymoon with romantic routes, seasonal beach ideas, private villas, culture and practical booking advice.",
     "published": "2026-07-13",
-    "updated": "2026-12-21"
+    "updated": "2026-12-22"
   },
   {
     "id": 127,
@@ -790,15 +1060,15 @@ window.LUA_BLOG_ARCHIVE=[
   },
   {
     "url": "best-time-to-visit-vietnam.html",
-    "title": "Best time to visit Vietnam by region",
+    "title": "Best Time to Visit Vietnam: Month-by-Month Guide",
     "topic": "Planning & Practical",
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Compare the best months to visit northern, central and southern Vietnam, with seasonal advice for hiking, beaches and cruises.",
+    "excerpt": "Compare Vietnam weather month by month and choose the best season for Hanoi, Sapa, Hoi An, Hue, the Mekong Delta and Phu Quoc.",
     "image": "sapa%20m%E1%BB%9Bi.jpg",
     "published": "2026-12-09",
-    "updated": "2026-12-09",
+    "updated": "2026-12-22",
     "author": "Lúa Wellness Travel"
   },
   {
@@ -816,16 +1086,16 @@ window.LUA_BLOG_ARCHIVE=[
   },
   {
     "url": "hoi-an-vs-da-nang.html",
-    "title": "Hoi An or Da Nang: where should you stay?",
+    "title": "Hoi An vs Da Nang: Where Should You Stay?",
     "topic": "Hoi An & Central",
     "categories": [
       "Hoi An & Central",
       "Planning & Practical"
     ],
-    "excerpt": "Compare Hoi An and Da Nang for walkable evenings, countryside outings, city beaches and airport access.",
+    "excerpt": "Compare Hoi An and Da Nang for beaches, heritage, hotels, nightlife, airport transfers and the best holiday base.",
     "image": "%C4%90%C3%A0%20N%E1%BA%B5ng%201.jpg",
     "published": "2026-12-09",
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "author": "Lúa Wellness Travel"
   }
 ];

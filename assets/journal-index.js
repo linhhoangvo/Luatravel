@@ -12,7 +12,7 @@
     'Wellness', 'Honeymoon & Couples', 'Planning & Practical', 'Food & Culture',
   ];
   const pageSize = 9;
-  const featuredIds = [174, 173, 172, 171, 170, 169, 168, 167, 166];
+  const featuredIds = [201, 202, 206, 208, 210, 214, 205, 217, 218];
   const priority = new Map(featuredIds.map((id, index) => [id, index]));
   function showFeaturedFirst() {
     articles.sort((a, b) => (priority.get(a.id) ?? featuredIds.length) - (priority.get(b.id) ?? featuredIds.length));
