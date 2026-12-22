@@ -75,7 +75,7 @@ html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lu
 html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq h2{margin:0 0 18px;scroll-margin-top:24px}
 html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-list{display:flex;flex-direction:column;gap:8px}
 html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq details{margin:0;padding:0;border:0!important;box-shadow:none!important;border-radius:0;background:#f4f5f1}
-html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary{display:flex;align-items:center;justify-content:space-between;gap:18px;list-style:none;cursor:pointer;margin:0;padding:14px 20px;min-height:48px;color:#223c32!important;font-size:18px!important;font-weight:400;line-height:1.4!important}
+html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary{display:flex;align-items:center;justify-content:space-between;gap:18px;list-style:none;cursor:pointer;margin:0;padding:14px 20px;min-height:48px;color:#223c32!important;font-size:16px!important;font-weight:400;line-height:1.4!important}
 html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary::-webkit-details-marker{display:none}
 html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary::marker{content:""}
 html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary:hover{background:#e9eee7}
@@ -88,6 +88,9 @@ html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lu
 html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-answer p{margin:0;font-size:14px!important;color:#717a72!important;line-height:1.65!important}
 @media(max-width:600px){html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq summary{padding:12px 14px;gap:12px}html body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq-answer{padding:0 14px 14px}}
 
+/* The summary is a control rather than a page title. Keep its size independent of the heading tokens. */
+:is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq details > summary,
+:is(html,#lua-type-priority#lua-type-priority#lua-type-priority) body.shopping-editorial main[data-custom-heading-sizes] #article .prose .lua-vn-faq details > summary > span:first-child{font-size:16px!important}
 </style>
 </head><body class="journal-editorial shopping-editorial journal-format">
 <header id="lua-page-header">
