@@ -25,7 +25,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Practical first-trip planning for Australians, from flights and visas to routes and beach seasons.",
+    "excerpt": "Visa fees, flight gateways, 7–14-day holiday routes and the best beach seasons for Australian travellers.",
     "published": "2026-12-22",
     "updated": "2026-12-30"
   },
