@@ -205,7 +205,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Understand sample Vietnam holiday budgets and what to compare in a private tour quotation.",
+    "excerpt": "A confirmed two-week AUD planning budget, official entry fees and tips for comparing private Vietnam tour quotes.",
     "published": "2026-12-22",
     "updated": "2026-12-30"
   },
