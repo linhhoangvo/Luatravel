@@ -753,7 +753,7 @@ window.LUA_BLOG_ARCHIVE=[
     "id": 133,
     "title": "How to Choose a Luxury Ha Long Bay Cruise",
     "date": "18 Jul 2026",
-    "author": "Lúa Wellness Travel",
+    "author": "Lua Wellness Travel team",
     "url": "/journal-how-to-choose-a-luxury-ha-long-bay-cruise",
     "topic": "Northern Vietnam",
     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ha_Long_bay.jpg",
@@ -855,7 +855,7 @@ window.LUA_BLOG_ARCHIVE=[
     "image": "Hero%20page%20ao%20dai%20moi.png",
     "published": "2026-12-09",
     "updated": "2026-12-09",
-    "author": "Lúa Wellness Travel"
+    "author": "Lua Wellness Travel team"
   },
   {
     "url": "/best-time-to-visit-vietnam",
@@ -868,7 +868,7 @@ window.LUA_BLOG_ARCHIVE=[
     "image": "sapa%20m%E1%BB%9Bi.jpg",
     "published": "2026-12-09",
     "updated": "2026-12-22",
-    "author": "Lúa Wellness Travel"
+    "author": "Lua Wellness Travel team"
   },
   {
     "url": "/vietnam-first-trip-itineraries",
@@ -881,7 +881,7 @@ window.LUA_BLOG_ARCHIVE=[
     "image": "ninh%20binh.jpg",
     "published": "2026-12-09",
     "updated": "2026-12-30",
-    "author": "Lúa Wellness Travel"
+    "author": "Lua Wellness Travel team"
   },
   {
     "url": "/hoi-an-vs-da-nang",
@@ -895,6 +895,6 @@ window.LUA_BLOG_ARCHIVE=[
     "image": "%C4%90%C3%A0%20N%E1%BA%B5ng%201.jpg",
     "published": "2026-12-09",
     "updated": "2026-12-30",
-    "author": "Lúa Wellness Travel"
+    "author": "Lua Wellness Travel team"
   }
 ];

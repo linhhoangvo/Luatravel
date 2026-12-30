@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 SITE_ORIGIN = "https://luawellnesstravel.com"
 PAGES_ORIGIN = "https://linhhoangvo.github.io/Luatravel"
-BRAND = "Lúa Wellness Travel"
+BRAND = "Lua Wellness Travel"
 JOURNAL = "Travel Journal"
 REDIRECTS = {
     "journal-ninh-binh-attractions-what-to-combine-in-one-or-two-days.html":
@@ -268,7 +268,7 @@ def main():
     archive += [refresh_guide(path, guide) for path, guide in GUIDES.items()]
     write("assets/blog-archive.js", "window.LUA_BLOG_ARCHIVE=" + json.dumps(archive, ensure_ascii=False, indent=2) + ";\n")
     source = read("blogs.html").replace("Lua Wellness Travel", BRAND)
-    description = "Explore Vietnam travel guides and stories from Lúa Wellness Travel, from local food and culture to wellness escapes and private journeys."
+    description = "Explore Vietnam travel guides and stories from Lua Wellness Travel, from local food and culture to wellness escapes and private journeys."
     write("blogs.html", update_head(source, "blogs.html", JOURNAL + " | " + BRAND, description,
                                    archive[0]["image"], [breadcrumbs("blogs.html", JOURNAL)], "website"))
     for old_path, new_path in REDIRECTS.items():
