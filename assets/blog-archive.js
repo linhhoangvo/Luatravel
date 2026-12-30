@@ -10,9 +10,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Vietnam trip planning from Canada: flight connections, passport and visa checks, 10–14 day routes, budgeting and the best seasons.",
+    "excerpt": "Plan a Vietnam holiday from Canada with flight connections, routes, seasons and budgeting.",
     "published": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 217,
@@ -25,7 +25,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Plan Vietnam holidays from Australia with flight and visa checks, 7–14-day routes, seasonal beaches, family travel, honeymoon and wellness options.",
+    "excerpt": "Practical first-trip planning for Australians, from flights and visas to routes and beach seasons.",
     "published": "2026-12-22",
     "updated": "2026-12-30"
   },
@@ -40,7 +40,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Southern & Beaches"
     ],
-    "excerpt": "Compare Vietnam's two distinctive southern island escapes by weather, resort styles, access, nature and holiday plans.",
+    "excerpt": "Choose between Phu Quoc’s resort comforts and Con Dao’s quieter island pace.",
     "published": "2026-12-22",
     "updated": "2026-12-22"
   },
@@ -55,13 +55,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Compare Sapa and Ha Giang for a northern Vietnam itinerary: scenery, trekking, road journeys, seasons and comfort.",
+    "excerpt": "Choose between Sapa’s walking base and Ha Giang’s mountain road journey.",
     "published": "2026-12-22",
     "updated": "2026-12-22"
   },
   {
     "id": 214,
-    "title": "A 14-Day Luxury Vietnam Honeymoon Itinerary",
+    "title": "14-Day Luxury Vietnam Honeymoon Itinerary",
     "date": "22 Dec 2026",
     "author": "Lua Wellness Travel team",
     "topic": "Honeymoon & Couples",
@@ -70,7 +70,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Honeymoon & Couples"
     ],
-    "excerpt": "Plan a private two-week Vietnam honeymoon: Hanoi, limestone bay cruise, Hoi An cultural days and a secluded beach or wellness retreat.",
+    "excerpt": "A two-week honeymoon route with cultural days, a bay cruise and a restful finale.",
     "published": "2026-12-22",
     "updated": "2026-12-22"
   },
@@ -85,9 +85,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Honeymoon & Couples"
     ],
-    "excerpt": "Compare Vietnam and Thailand for a honeymoon by travel pace, beaches, cultural experiences, season and accommodation.",
+    "excerpt": "Compare Vietnam and Thailand for a honeymoon based on seasons, beaches, culture and pace.",
     "published": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 211,
@@ -100,9 +100,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "A practical guide to luxury travel in Vietnam, choosing private guides, bespoke itineraries, meaningful experiences and exceptional stays.",
+    "excerpt": "Choose stays, experiences and a private itinerary that reflect what luxury means to you.",
     "published": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 210,
@@ -115,7 +115,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Wellness"
     ],
-    "excerpt": "Compare wellness retreats, spa hotels and structured programmes in Vietnam by resort location, treatment inclusions, quote checks and travel logistics.",
+    "excerpt": "Compare retreat styles, spa inclusions and destinations before choosing a wellness holiday.",
     "published": "2026-12-22",
     "updated": "2026-12-30"
   },
@@ -130,9 +130,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Honeymoon & Couples"
     ],
-    "excerpt": "Find and compare private pool villas in Vietnam by location, privacy, room type, access and suitability for couples or families.",
+    "excerpt": "Find the right villa by comparing privacy, pool access, room layouts and location.",
     "published": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 208,
@@ -145,9 +145,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Wellness"
     ],
-    "excerpt": "Compare 15 exceptional Vietnam resorts, from mountain retreats and Hoi An wellness villas to secluded coastal hideaways.",
+    "excerpt": "Compare distinctive luxury resorts from the northern mountains to Vietnam’s islands.",
     "published": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 207,
@@ -160,9 +160,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Plan 21 days in Vietnam, balancing northern mountain scenery, historic cities, Hoi An, the Mekong and a restful finish.",
+    "excerpt": "A slower 21-day Vietnam route with space for the mountains, heritage, food and rest.",
     "published": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 206,
@@ -175,7 +175,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Compare a balanced 14-day Vietnam itinerary with slower heritage and southbound alternatives, plus private hotel, cruise and transfer booking advice.",
+    "excerpt": "Compare a north-to-south fortnight with quieter heritage and southbound alternatives.",
     "published": "2026-12-22",
     "updated": "2026-12-30"
   },
@@ -190,9 +190,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Practical Vietnam travel safety guidance covering road travel, petty theft, weather, health preparation and reliable official advice.",
+    "excerpt": "Prepare for travel in Vietnam with guidance on everyday risks, transport and official advice.",
     "published": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 202,
@@ -205,13 +205,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Understand Vietnam holiday costs with transparent sample budgets, private tour inclusions and tips for choosing hotels and transport.",
+    "excerpt": "Understand sample Vietnam holiday budgets and what to compare in a private tour quotation.",
     "published": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 201,
-    "title": "Vietnam Travel Guide 2027: Everything You Need to Know",
+    "title": "Vietnam Travel Guide 2027: Itineraries, Visa & Costs",
     "date": "22 Dec 2026",
     "author": "Lua Wellness Travel team",
     "topic": "Planning & Practical",
@@ -220,13 +220,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Plan a first Vietnam holiday in 2027: where to go, when to travel, visa checks, transport, trip length and private journeys.",
+    "excerpt": "A first-trip planning guide covering Vietnam’s regions, routes, seasons, costs and visas.",
     "published": "2026-12-22",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 183,
-    "title": "What to Buy in Hoi An: Handmade Souvenirs and Local Crafts",
+    "title": "What to Buy in Hoi An: Lanterns, Pottery and Textiles",
     "date": "30 Oct 2026",
     "author": "Nhu Y",
     "topic": "Food & Culture",
@@ -236,7 +236,7 @@ window.LUA_BLOG_ARCHIVE=[
       "Food & Culture",
       "Hoi An & Central"
     ],
-    "excerpt": "Find handmade souvenirs in Hoi An, from folding lanterns to Thanh Ha pottery. Learn where to shop, what village entry costs and how to spot local work.",
+    "excerpt": "Find useful handmade souvenirs in Hoi An and learn how to spot local craftsmanship.",
     "published": "2026-10-30",
     "updated": "2026-12-09"
   },
@@ -252,13 +252,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Food & Culture",
       "Hoi An & Central"
     ],
-    "excerpt": "Plan an evening in Hoi An around local food, the night market and a riverside walk.",
+    "excerpt": "Build a relaxed Hoi An evening around dinner, river walks, markets and quiet bars.",
     "published": "2026-10-29",
     "updated": "2026-12-21"
   },
   {
     "id": 181,
-    "title": "Thu Bon River in Hoi An: Where to Walk and How to Explore",
+    "title": "Thu Bon River in Hoi An: Where to Walk and Explore",
     "date": "28 Oct 2026",
     "author": "Nhu Y",
     "topic": "Hoi An & Central",
@@ -267,7 +267,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Hoi An & Central"
     ],
-    "excerpt": "Follow the Thu Bon waterfront in Hoi An and decide where to walk or take a short boat ride.",
+    "excerpt": "Choose between a short waterfront stroll and a longer countryside river outing.",
     "published": "2026-10-28",
     "updated": "2026-12-21"
   },
@@ -283,7 +283,7 @@ window.LUA_BLOG_ARCHIVE=[
       "Hoi An & Central",
       "Food & Culture"
     ],
-    "excerpt": "Plan a Hội An countryside morning with cycling routes through Trà Quế, Cẩm Kim and Trà Nhiêu, Cẩm Thanh basket boats, local food and booking tips.",
+    "excerpt": "Compare village cycling routes, garden visits, crafts and local food outside Hoi An.",
     "published": "2026-10-26",
     "updated": "2026-12-15"
   },
@@ -299,7 +299,7 @@ window.LUA_BLOG_ARCHIVE=[
       "Food & Culture",
       "Hoi An & Central"
     ],
-    "excerpt": "Plan a morning food tour in Hoi An with time for the market, local dishes and Vietnamese coffee.",
+    "excerpt": "Combine breakfast, market browsing and Vietnamese coffee in a relaxed morning.",
     "published": "2026-10-25",
     "updated": "2026-12-21"
   },
@@ -315,13 +315,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Food & Culture",
       "Hoi An & Central"
     ],
-    "excerpt": "Learn how Vietnamese phin coffee is brewed and what to order in Hoi An and beyond.",
+    "excerpt": "Order Vietnamese coffee with confidence, with an introduction to phin brewing and local drinks.",
     "published": "2026-10-24",
     "updated": "2026-12-21"
   },
   {
     "id": 177,
-    "title": "Vietnamese Calligraphy: Meaning, Materials and Workshop Tips",
+    "title": "Vietnamese Calligraphy: Meaning, Materials and Workshops",
     "date": "24 Oct 2026",
     "author": "Nhu Y",
     "url": "/journal-vietnamese-calligraphy-meaning-materials-and-workshop-tips",
@@ -330,13 +330,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Food & Culture"
     ],
-    "excerpt": "Learn what Vietnamese calligraphy characters mean and what to expect in a hands-on workshop.",
+    "excerpt": "Understand Vietnamese calligraphy and what to expect from a hands-on workshop.",
     "published": "2026-10-24",
-    "updated": "2026-12-21"
+    "updated": "2026-12-30"
   },
   {
     "id": 176,
-    "title": "Hoi An Calligraphy and Tea: A Two-Hour Cultural Experience",
+    "title": "Hoi An Calligraphy and Tea: A Cultural Experience",
     "date": "16 Oct 2026",
     "author": "Nhu Y",
     "url": "/journal-hoi-an-calligraphy-and-tea-a-two-hour-cultural-experience",
@@ -346,7 +346,7 @@ window.LUA_BLOG_ARCHIVE=[
       "Food & Culture",
       "Hoi An & Central"
     ],
-    "excerpt": "Find out what a two-hour calligraphy and tea experience in Hoi An includes and who it suits.",
+    "excerpt": "A beginner-friendly brushwork and tea experience for a quieter Hoi An afternoon.",
     "published": "2026-10-16",
     "updated": "2026-12-21"
   },
@@ -361,7 +361,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Plan a first Vietnam trip from the US with flight and entry guidance, 10–14-day routes, travel logistics and a slower 12-day wellness itinerary.",
+    "excerpt": "Plan a first Vietnam vacation from the US with visa, flight, itinerary and seasonal advice.",
     "published": "2026-09-30",
     "updated": "2026-12-30"
   },
@@ -376,13 +376,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Plan a Vietnam trip from Europe, with advice on flight routes, entry requirements and pacing a two-week itinerary.",
+    "excerpt": "Plan a European departure, sensible Vietnam route and seasonal choices for your first trip.",
     "published": "2026-09-29",
-    "updated": "2026-12-09"
+    "updated": "2026-12-17"
   },
   {
     "id": 170,
-    "title": "Planning a Vietnam Holiday from the UK: 10–14 Days",
+    "title": "Vietnam Holidays from the UK: 10–14 Day Itineraries",
     "date": "29 Sep 2026",
     "author": "Nguyen Thao",
     "url": "/journal-vietnam-from-the-uk-a-first-luxury-trip-of-10-14-days",
@@ -391,7 +391,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Plan Vietnam holidays from the UK with flight routing, entry checks, itineraries, hotel choices and private travel costs.",
+    "excerpt": "Plan a first Vietnam trip from the UK with comfortable routes, hotels and travel practicalities.",
     "published": "2026-09-29",
     "updated": "2026-12-22"
   },
@@ -407,9 +407,9 @@ window.LUA_BLOG_ARCHIVE=[
       "Food & Culture",
       "Hoi An & Central"
     ],
-    "excerpt": "Decide whether to visit Khe Sanh coffee country from Hue and how to build the stop into your route.",
+    "excerpt": "Plan a coffee-focused trip from Hue into the landscapes of western Quang Tri.",
     "published": "2026-08-30",
-    "updated": "2026-12-21"
+    "updated": "2026-12-30"
   },
   {
     "id": 165,
@@ -423,13 +423,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Hoi An & Central",
       "Food & Culture"
     ],
-    "excerpt": "Explore Quang Tri through historic sites, local food and coffee stops that fit into a Central Vietnam route.",
+    "excerpt": "Compare coastal history and inland coffee routes for a thoughtful Quang Tri visit.",
     "published": "2026-08-30",
     "updated": "2026-12-21"
   },
   {
     "id": 164,
-    "title": "7 Days in Central Vietnam for Couples: Da Nang, Hoi An and Hue",
+    "title": "7 Days in Central Vietnam for Couples",
     "date": "30 Aug 2026",
     "author": "Nhu Y",
     "url": "/journal-7-days-in-central-vietnam-for-couples-da-nang-hoi-an-and-hue",
@@ -439,7 +439,7 @@ window.LUA_BLOG_ARCHIVE=[
       "Honeymoon & Couples",
       "Hoi An & Central"
     ],
-    "excerpt": "Plan a seven-day Central Vietnam trip for couples through Da Nang, Hoi An and Hue.",
+    "excerpt": "A seven-day couples’ itinerary through Hoi An, Hue and Da Nang, with a slower option.",
     "published": "2026-08-30",
     "updated": "2026-12-21"
   },
@@ -455,7 +455,7 @@ window.LUA_BLOG_ARCHIVE=[
       "Hoi An & Central",
       "Food & Culture"
     ],
-    "excerpt": "Plan a stay in Hue around imperial sites, local dishes and the right neighbourhood for your trip.",
+    "excerpt": "Plan Hue around its imperial heritage, distinctive food and Perfume River.",
     "published": "2026-08-30",
     "updated": "2026-12-21"
   },
@@ -470,7 +470,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Find out whether Pu Luong is worth visiting, compare Mai Chau and Pu Luong by season, homestay or lodge, village walks and two-night itineraries.",
+    "excerpt": "Compare Pu Luong and Mai Chau for countryside stays, seasons and easy village walks.",
     "published": "2026-08-30",
     "updated": "2026-12-30"
   },
@@ -485,13 +485,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Plan three days in Mu Cang Chai around rice terraces, scenic routes and the best time for your visit.",
+    "excerpt": "A three-day mountain itinerary focused on rice terraces, viewpoints and villages.",
     "published": "2026-08-30",
     "updated": "2026-12-21"
   },
   {
     "id": 160,
-    "title": "Phong Nha Travel Guide: Caves, Lodges and a Two-Night Plan",
+    "title": "Phong Nha Travel Guide: Caves and a Two-Night Plan",
     "date": "29 Aug 2026",
     "author": "Nhu Y",
     "url": "/journal-phong-nha-travel-guide-caves-lodges-and-a-two-night-plan",
@@ -500,9 +500,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Hoi An & Central"
     ],
-    "excerpt": "Plan two nights in Phong Nha and compare cave visits, lodge locations and travel times.",
+    "excerpt": "Choose cave visits, a countryside base and a realistic two-night stay in Phong Nha.",
     "published": "2026-08-29",
-    "updated": "2026-12-21"
+    "updated": "2026-12-30"
   },
   {
     "id": 159,
@@ -516,7 +516,7 @@ window.LUA_BLOG_ARCHIVE=[
       "Wellness",
       "Hoi An & Central"
     ],
-    "excerpt": "Build a quieter Hoi An stay around spa time, countryside outings and a base that fits your plans.",
+    "excerpt": "Choose a base for spa treatments, gentle cultural outings and restful Hoi An days.",
     "published": "2026-08-30",
     "updated": "2026-12-21"
   },
@@ -532,13 +532,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Hoi An & Central",
       "Southern & Beaches"
     ],
-    "excerpt": "Compare private pool villas in Da Nang and Hoi An by beach access, room details and daily travel time.",
+    "excerpt": "Decide which coastal base and villa layout suit your private pool holiday.",
     "published": "2026-08-29",
     "updated": "2026-12-21"
   },
   {
     "id": 157,
-    "title": "Moc Chau Travel Guide: Tea Hills, Farms and a Two-Night Stay",
+    "title": "Moc Chau Travel Guide: Tea Hills and a Two-Night Stay",
     "date": "29 Aug 2026",
     "author": "Nguyen Thao",
     "url": "/journal-moc-chau-travel-guide-tea-hills-farms-and-a-two-night-stay",
@@ -547,13 +547,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Plan two nights in Moc Chau with time for tea hills, farms and seasonal flowers or strawberries.",
+    "excerpt": "Explore Moc Chau’s tea landscapes and farms without rushing the drive from Hanoi.",
     "published": "2026-08-29",
-    "updated": "2026-12-21"
+    "updated": "2026-12-30"
   },
   {
     "id": 156,
-    "title": "7 Days in Northern Vietnam for Couples: Hanoi, Ninh Binh and Ha Long",
+    "title": "7 Days in Northern Vietnam for Couples",
     "date": "29 Aug 2026",
     "author": "Nguyen Thao",
     "url": "/journal-7-days-in-northern-vietnam-for-couples-hanoi-ninh-binh-and-ha-long",
@@ -563,13 +563,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Honeymoon & Couples",
       "Northern Vietnam"
     ],
-    "excerpt": "Plan a seven-day northern Vietnam trip for couples through Hanoi, Ninh Binh and Ha Long Bay.",
+    "excerpt": "A week for two in Hanoi, Ninh Binh and the limestone bays.",
     "published": "2026-08-29",
-    "updated": "2026-12-21"
+    "updated": "2026-12-30"
   },
   {
     "id": 155,
-    "title": "Where to Stay in Mu Cang Chai: Views, Comfort and Access",
+    "title": "Where to Stay in Mu Cang Chai: Views and Access",
     "date": "29 Aug 2026",
     "author": "Nguyen Thao",
     "url": "/journal-where-to-stay-in-mu-cang-chai-views-comfort-and-access",
@@ -578,13 +578,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Find where to stay in Mu Cang Chai by comparing terrace views, room comfort and road access.",
+    "excerpt": "Choose a Mu Cang Chai stay by rice terrace views, road access and practical comfort.",
     "published": "2026-08-29",
     "updated": "2026-12-21"
   },
   {
     "id": 153,
-    "title": "Mai Chau, Pu Luong or Sapa: Which Hanoi Getaway Fits Your Trip?",
+    "title": "Mai Chau vs Pu Luong vs Sapa: Which Should You Visit?",
     "date": "29 Aug 2026",
     "author": "Nguyen Thao",
     "url": "/journal-mai-chau-pu-luong-or-sapa-which-hanoi-getaway-fits-your-trip",
@@ -593,7 +593,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Compare Mai Chau, Pu Luong and Sapa by travel time, walking options and how well each fits a short trip from Hanoi.",
+    "excerpt": "Compare three northern getaways by scenery, walking, access and the time available.",
     "published": "2026-08-29",
     "updated": "2026-12-21"
   },
@@ -609,13 +609,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Food & Culture",
       "Hoi An & Central"
     ],
-    "excerpt": "Plan a visit to Thanh Ha Pottery Village, from seeing clay shaped by hand to deciding whether to add the pottery park.",
+    "excerpt": "Plan a working pottery village visit, including demonstrations and handmade souvenirs.",
     "published": "2026-07-20",
     "updated": "2026-12-21"
   },
   {
     "id": 150,
-    "title": "Cam Thanh Coconut Forest: How to Choose a Basket Boat Ride",
+    "title": "Cam Thanh Coconut Forest: Choosing a Basket Boat Ride",
     "date": "20 Jul 2026",
     "author": "Nguyen Thao",
     "url": "/journal-cam-thanh-coconut-forest-how-to-choose-a-basket-boat-ride",
@@ -624,7 +624,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Hoi An & Central"
     ],
-    "excerpt": "Compare Cam Thanh basket boat rides by route, noise and what to ask before booking a family outing.",
+    "excerpt": "Choose a Cam Thanh basket boat ride that matches your interests and travel pace.",
     "published": "2026-07-20",
     "updated": "2026-12-21"
   },
@@ -639,13 +639,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Hoi An & Central"
     ],
-    "excerpt": "Spend two days in Hue with time for the Imperial City, a royal tomb and local food.",
+    "excerpt": "A realistic two-day Hue itinerary with imperial sites, royal tombs and time to eat.",
     "published": "2026-07-31",
     "updated": "2026-12-21"
   },
   {
     "id": 148,
-    "title": "Nha Trang Travel Guide: Beach, Islands and Where to Stay",
+    "title": "Nha Trang Travel Guide: Beaches, Islands and Where to Stay",
     "date": "31 Jul 2026",
     "author": "Nhu Y",
     "url": "/journal-nha-trang-travel-guide-beach-islands-and-where-to-stay",
@@ -654,7 +654,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Southern & Beaches"
     ],
-    "excerpt": "Plan a Nha Trang stay around city beaches, island boat trips and the right area for your hotel.",
+    "excerpt": "Balance Nha Trang’s beach time with island outings and cultural sights.",
     "published": "2026-07-31",
     "updated": "2026-12-21"
   },
@@ -670,13 +670,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Hoi An & Central",
       "Southern & Beaches"
     ],
-    "excerpt": "Plan two days in Da Nang with beach time, city sights and ideas for nearby day trips.",
+    "excerpt": "A practical guide to Da Nang’s beaches, neighbourhoods and nearby day trips.",
     "published": "2026-07-30",
     "updated": "2026-12-21"
   },
   {
     "id": 146,
-    "title": "Ha Giang Travel Guide: Planning a Mountain Road Trip",
+    "title": "Ha Giang Travel Guide: A Mountain Road Trip",
     "date": "17 Jul 2026",
     "author": "Nguyen Thao",
     "url": "/journal-ha-giang-travel-guide-planning-a-mountain-road-trip",
@@ -685,9 +685,9 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Plan a Ha Giang mountain road trip with advice on the route, transport and where to allow more time.",
+    "excerpt": "Plan a northern mountain road trip with realistic driving, scenic stops and flexible days.",
     "published": "2026-07-17",
-    "updated": "2026-12-21"
+    "updated": "2026-12-30"
   },
   {
     "id": 144,
@@ -700,13 +700,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Plan one or two days in Ninh Binh with a comparison of Trang An and Tam Coc, ticket prices, countryside hotels and routes from Hanoi.",
+    "excerpt": "Compare Trang An and Tam Coc and build a one- or two-day Ninh Binh itinerary.",
     "published": "2026-07-25",
-    "updated": "2026-12-09"
+    "updated": "2026-12-30"
   },
   {
     "id": 143,
-    "title": "Hanoi Travel Guide: What to Do on Your First Two Days",
+    "title": "Hanoi Travel Guide: Your First Two Days",
     "date": "24 Jul 2026",
     "author": "Nguyen Thao",
     "url": "/journal-hanoi-travel-guide-what-to-do-on-your-first-two-days",
@@ -715,13 +715,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Plan your first two days in Hanoi around the Old Quarter, cultural sights and time to explore on foot.",
+    "excerpt": "Explore Hanoi’s Old Quarter, coffee culture and heritage at a comfortable two-day pace.",
     "published": "2026-07-24",
     "updated": "2026-12-21"
   },
   {
     "id": 142,
-    "title": "Ha Long Bay vs Lan Ha Bay: Which Cruise Route Is Best?",
+    "title": "Ha Long Bay vs Lan Ha Bay vs Bai Tu Long",
     "date": "23 Jul 2026",
     "author": "Nguyen Thao",
     "url": "/journal-ha-long-bay-lan-ha-or-bai-tu-long-which-cruise-route",
@@ -730,13 +730,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Northern Vietnam"
     ],
-    "excerpt": "Compare Ha Long Bay, Lan Ha Bay and Bai Tu Long Bay for overnight cabins, scenery, activities and cruise logistics.",
+    "excerpt": "Compare three bay routes and choose the overnight cruise that fits your trip.",
     "published": "2026-07-23",
-    "updated": "2026-12-22"
+    "updated": "2026-12-30"
   },
   {
     "id": 140,
-    "title": "Where to Base Yourself in Hoi An: Town, River or Beach?",
+    "title": "Where to Stay in Hoi An: Town, River or Beach?",
     "date": "30 Jul 2026",
     "author": "Nhu Y",
     "url": "/journal-where-to-base-yourself-in-hoi-an-town-river-or-beach",
@@ -745,7 +745,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Hoi An & Central"
     ],
-    "excerpt": "Find the right Hoi An base by comparing the Ancient Town, riverside hotels and beach stays.",
+    "excerpt": "Pick a Hoi An hotel base according to the way you want to spend your days and evenings.",
     "published": "2026-07-30",
     "updated": "2026-12-21"
   },
@@ -761,13 +761,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Northern Vietnam",
       "Planning & Practical"
     ],
-    "excerpt": "Compare luxury Ha Long Bay cruises by cabin, boat size, route and what the fare includes.",
+    "excerpt": "Learn how to compare luxury cruises by itinerary, cabin and what the price includes.",
     "published": "2026-07-18",
-    "updated": "2026-12-21"
+    "updated": "2026-12-30"
   },
   {
     "id": 128,
-    "title": "The Ultimate Vietnam Honeymoon Guide",
+    "title": "Is Vietnam a Good Honeymoon Destination?",
     "date": "13 Jul 2026",
     "author": "Linh Vo",
     "url": "/journal-is-vietnam-a-good-honeymoon-destination-routes-for-couples",
@@ -776,13 +776,13 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Honeymoon & Couples"
     ],
-    "excerpt": "Plan a Vietnam honeymoon with 7-, 10- and 14-day routes, romantic destinations, seasonal beach resorts, private villa checks and practical transfer advice.",
+    "excerpt": "Choose a Vietnam honeymoon route around romance, culture, beaches and quiet time.",
     "published": "2026-07-13",
     "updated": "2026-12-30"
   },
   {
     "id": 127,
-    "title": "Hoi An Boutique Hotels and Wellness Resorts: What to Compare",
+    "title": "Hoi An Boutique Hotels vs Wellness Resorts",
     "date": "11 Jul 2026",
     "author": "Nhu Y",
     "url": "/journal-hoi-an-boutique-hotels-and-wellness-resorts-what-to-compare",
@@ -792,7 +792,7 @@ window.LUA_BLOG_ARCHIVE=[
       "Wellness",
       "Hoi An & Central"
     ],
-    "excerpt": "Compare Hoi An boutique hotels and wellness resorts by location, spa facilities and how you want to spend your days.",
+    "excerpt": "Find the right Hoi An stay by comparing boutique hotels, riverside retreats and resorts.",
     "published": "2026-07-11",
     "updated": "2026-12-21"
   },
@@ -808,13 +808,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Hoi An & Central",
       "Planning & Practical"
     ],
-    "excerpt": "Plan a first Hoi An visit with time for the Ancient Town, the countryside and the beach.",
+    "excerpt": "A first-visit guide to balancing Hoi An’s Ancient Town, villages and beaches.",
     "published": "2026-04-04",
     "updated": "2026-12-21"
   },
   {
     "id": 118,
-    "title": "Slow Travel in Hoi An: Tea, Spa and Easy Countryside Days",
+    "title": "Slow Travel in Hoi An: Tea, Spa and Countryside Days",
     "date": "3 Apr 2026",
     "author": "Nguyen Thao",
     "url": "/journal-slow-travel-in-hoi-an-tea-spa-and-easy-countryside-days",
@@ -824,13 +824,13 @@ window.LUA_BLOG_ARCHIVE=[
       "Wellness",
       "Hoi An & Central"
     ],
-    "excerpt": "Plan a slower Hoi An stay with a tea stop, a spa visit and easy countryside outings.",
+    "excerpt": "A gentle four-night Hoi An itinerary with tea, spa time and countryside outings.",
     "published": "2026-04-03",
     "updated": "2026-12-21"
   },
   {
     "id": 117,
-    "title": "Northern Vietnam Wellness Getaways: Mountains, Rice Fields and Slow Stays",
+    "title": "Northern Vietnam Wellness Getaways: Mountains & Rice Fields",
     "date": "2 Apr 2026",
     "author": "Nguyen Thao",
     "url": "/journal-northern-vietnam-wellness-getaways-mountains-rice-fields-and-slow-stays",
@@ -840,21 +840,21 @@ window.LUA_BLOG_ARCHIVE=[
       "Wellness",
       "Northern Vietnam"
     ],
-    "excerpt": "Compare northern Vietnam wellness getaways for mountain views, rice fields and time to rest.",
+    "excerpt": "Compare northern countryside getaways for gentle walks, quiet lodges and downtime.",
     "published": "2026-04-02",
     "updated": "2026-12-21"
   },
   {
     "url": "/vietnam-visa-guide",
-    "title": "Vietnam visa and e-visa guide",
+    "title": "Vietnam Visa and E-Visa Guide | Fees & Entry Rules",
     "topic": "Planning & Practical",
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Check Vietnam visa and e-visa requirements before booking, including passport eligibility, stay length and re-entry.",
+    "excerpt": "Check the visa application process, entry points and requirements for your nationality.",
     "image": "Hero%20page%20ao%20dai%20moi.png",
     "published": "2026-12-09",
-    "updated": "2026-12-09",
+    "updated": "2026-12-17",
     "author": "Lua Wellness Travel team"
   },
   {
@@ -864,7 +864,7 @@ window.LUA_BLOG_ARCHIVE=[
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Compare Vietnam weather month by month and choose the best season for Hanoi, Sapa, Hoi An, Hue, the Mekong Delta and Phu Quoc.",
+    "excerpt": "Compare Vietnam’s seasons by region, including beaches, mountains and a first north-to-south trip.",
     "image": "sapa%20m%E1%BB%9Bi.jpg",
     "published": "2026-12-09",
     "updated": "2026-12-22",
@@ -872,12 +872,12 @@ window.LUA_BLOG_ARCHIVE=[
   },
   {
     "url": "/vietnam-first-trip-itineraries",
-    "title": "Vietnam itineraries for 7, 10 or 14 days",
+    "title": "Vietnam Itineraries for 7, 10 or 14 Days",
     "topic": "Planning & Practical",
     "categories": [
       "Planning & Practical"
     ],
-    "excerpt": "Compare Vietnam routes for 7, 10 or 14 days, including a northern cruise alternative, a north-to-south route and realistic flight and transfer planning.",
+    "excerpt": "Compare seven-, ten- and fourteen-day routes for a first Vietnam holiday.",
     "image": "ninh%20binh.jpg",
     "published": "2026-12-09",
     "updated": "2026-12-30",
@@ -891,7 +891,7 @@ window.LUA_BLOG_ARCHIVE=[
       "Hoi An & Central",
       "Planning & Practical"
     ],
-    "excerpt": "Compare Hoi An and Da Nang for beaches, heritage, accommodation, airport access and romantic stays, with practical sample plans by trip length.",
+    "excerpt": "Choose between Hoi An’s heritage and Da Nang’s beach hotels, or plan a split stay.",
     "image": "%C4%90%C3%A0%20N%E1%BA%B5ng%201.jpg",
     "published": "2026-12-09",
     "updated": "2026-12-30",
